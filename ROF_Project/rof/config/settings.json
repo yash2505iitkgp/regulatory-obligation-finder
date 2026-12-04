@@ -1,0 +1,13 @@
+{
+  "_doc": "FR-18 role -> named owner mapping. Edit here or pass --settings. Unmapped roles are shown as the role name.",
+  "owners": {},
+  "reminder_offsets_days": [30, 14, 7],
+  "stale_after_days": 365,
+  "disclaimer": "This output is a planning aid based on the profile provided and a curated knowledge base verified as of [date]. It does not constitute legal advice and is not a filing. Confirm applicability, due dates, formats, and submission channels with counsel and the relevant regulator.",
+  "ai_notice": "AI-assisted, not legal advice. Confirm applicability with counsel and the relevant regulator.",
+  "owner_synonyms": {
+    "controller": "Controller", "cro": "Chief Risk Officer", "corp sec": "Corporate Secretary / Legal",
+    "corporate secretary": "Corporate Secretary / Legal", "ciso": "CISO", "tax": "Tax",
+    "compliance": "Compliance", "claims": "Claims Operations", "claims ops": "Claims Operations", "product": "Product / Filings"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "documents": [
+    {
+      "as_of": null,
+      "bytes": 1351,
+      "detected_type": "licensing_matrix",
+      "detection": "headers contain ['license_type', 'lines_authorized', 'state', 'status']",
+      "injection_attempts": 0,
+      "name": "01_licensing_matrix.csv",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/01_licensing_matrix.csv",
+      "role": "source",
+      "sha256": "364bd81c226a625f3369128065144dafd7b2315e76ff68baf249514c3914af9c",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "bytes": 653,
+      "detected_type": "dwp_extract",
+      "detection": "headers contain ['fiscal_year', 'state', 'state_total']",
+      "injection_attempts": 0,
+      "name": "02_dwp_by_state_line_FY2025.csv",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/02_dwp_by_state_line_FY2025.csv",
+      "role": "source",
+      "sha256": "9c54daad16477f7fb8cbe1d923e14aae937a6ad42c569312fcb782651ff8134e",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "bytes": 624,
+      "detected_type": "legal_roster",
+      "detection": "headers contain ['domicile', 'entity_id', 'entity_type', 'legal_name']",
+      "injection_attempts": 0,
+      "name": "03_legal_entity_roster.csv",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/03_legal_entity_roster.csv",
+      "role": "source",
+      "sha256": "1f8ec2f0faac11438895a7ff6b9afd687654e75132e8b03de20ef7b90a72862d",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": "12/31/2025",
+      "bytes": 680,
+      "detected_type": "org_chart",
+      "detection": "1 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "04_org_chart_schedule_Y_style.txt",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/04_org_chart_schedule_Y_style.txt",
+      "role": "source",
+      "sha256": "067b81afd7f811432f2a80598970791c90f63f7add790d8ec8db255e5f0e957d",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "bytes": 977,
+      "detected_type": "rrg_tracker",
+      "detection": "headers contain ['entity', 'registration_type', 'state', 'status']",
+      "injection_attempts": 0,
+      "name": "05_rrg_state_registrations.csv",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/05_rrg_state_registrations.csv",
+      "role": "source",
+      "sha256": "4de22bd21a25b5f3692547cc6519e261b7fc42ca49276e4c69da0aca91c2dd8c",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": "2026-11-12",
+      "bytes": 2041,
+      "detected_type": "questionnaire",
+      "detection": "1 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "06_compliance_intake_questionnaire.txt",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/06_compliance_intake_questionnaire.txt",
+      "role": "source",
+      "sha256": "7f9470f5a4f10540e60a55b0d172fa844a239ae6691ad3158f3c9ad2e8177d4f",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": "Mon, 16 Nov 2026 08:42",
+      "bytes": 1236,
+      "detected_type": "email",
+      "detection": "3 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "07_cco_request_email.txt",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/07_cco_request_email.txt",
+      "role": "source",
+      "sha256": "b5dba32fce108b36b2a26272eb0c02ee2bb8f6866776f642f4e2a5488e2faf66",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "bytes": 678,
+      "detected_type": "legacy_calendar",
+      "detection": "headers contain ['due_as_entered', 'item', 'owner_as_entered']",
+      "injection_attempts": 0,
+      "name": "08_legacy_calendar_2026.csv",
+      "path": "/home/user/rakesh_sample_project/samples_bench001/08_legacy_calendar_2026.csv",
+      "role": "comparison_only",
+      "sha256": "1beda53e12c315b60e1c812bdf4ba51c806f92c95f217ba97b1f781bf7a29ae8",
+      "uploaded_at": "2026-12-02T07:31:54+00:00",
+      "usage": "comparison_only"
+    }
+  ],
+  "injection_attempts": [],
+  "rejected_documents": [],
+  "rejected_files": [],
+  "rejected_values": [],
+  "unknown_types": [],
+  "warnings": [
+    {
+      "code": "SRC-5",
+      "message": "Documents carry different as-of dates: 04_org_chart_schedule_Y_style.txt=12/31/2025; 06_compliance_intake_questionnaire.txt=2026-11-12; 07_cco_request_email.txt=Mon, 16 Nov 2026 08:42"
+    }
+  ]
+}

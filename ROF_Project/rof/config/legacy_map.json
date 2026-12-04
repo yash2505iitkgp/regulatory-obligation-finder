@@ -1,0 +1,9 @@
+{
+  "_doc": "EX-15: maps legacy-calendar item names to KB ids ONLY for comparison and owner-name suggestions. No date, owner or citation is copied into results.",
+  "map": [
+    {"match": "annual statement", "kb": "FIN-AS"}, {"match": "quarterly", "kb": "FIN-QS"}, {"match": "audited", "kb": "FIN-AFR"},
+    {"match": "orsa", "kb": "GOV-ORSA-ENT"}, {"match": "form b", "kb": "HC-FORMB"}, {"match": "nydfs", "kb": "CY-NYDFS-CERT"},
+    {"match": "cyber|data security", "kb": "CY-668-CERT"}, {"match": "premium tax", "kb": "TAX-PREM"}, {"match": "mcas|market conduct", "kb": "MC-MCAS-HO"},
+    {"match": "section 111", "kb": "FED-S111"}, {"match": "wyo", "kb": "FED-WYO"}, {"match": "rate .* form", "kb": "LS-RATEFORM"}
+  ]
+}

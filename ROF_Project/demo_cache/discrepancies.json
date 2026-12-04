@@ -1,0 +1,431 @@
+[
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D13",
+    "fields": [
+      "lines_authorized"
+    ],
+    "id": "DSC-15c8ca46",
+    "kind": "LICENSE_VS_PREMIUM_LINE",
+    "message": "Licensing matrix lists 'HO MP; CPP; WC' for MI; label(s) ['CPP'] are ambiguous and were not mapped. Finance extract shows commercial_auto premium 15,000,000.",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "Licensing to confirm authorized lines",
+      "value": null
+    },
+    "question": "Is commercial_auto authorized in MI?",
+    "resolution": null,
+    "scope": "MI",
+    "severity": "high",
+    "sources": [
+      {
+        "document": "01_licensing_matrix.csv",
+        "locator": "row 6",
+        "value": "HO MP; CPP; WC"
+      },
+      {
+        "document": "02_dwp_by_state_line_FY2025.csv",
+        "locator": "row 6",
+        "value": {
+          "commercial_auto": 15000000
+        }
+      }
+    ],
+    "status": "open",
+    "title": "MI: premium in commercial_auto but the licensing matrix does not clearly authorize it"
+  },
+  {
+    "affects": [
+      "holdings_domicile"
+    ],
+    "blocking": true,
+    "code": "D1",
+    "fields": [
+      "holdings_domicile"
+    ],
+    "id": "DSC-e820cbbc",
+    "kind": "FIELD_CONFLICT",
+    "message": "3 source statements for 'holdings_domicile' do not agree. Nothing was auto-corrected.",
+    "proposed": {
+      "action": "accept",
+      "rationale": "highest-precedence exact value (RC-4)",
+      "value": "OH"
+    },
+    "question": "Which value is correct for 'holdings_domicile'?",
+    "resolution": null,
+    "scope": null,
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "03_legal_entity_roster.csv",
+        "locator": "row 3 domicile",
+        "note": "rank 2, exact",
+        "value": "OH"
+      },
+      {
+        "document": "04_org_chart_schedule_Y_style.txt",
+        "locator": "line 4",
+        "note": "rank 2, exact",
+        "value": "OH"
+      },
+      {
+        "document": "07_cco_request_email.txt",
+        "locator": "sentence: \"Holdings is the parent - I think it's a Delaware company but...\"",
+        "note": "approximate",
+        "value": "DE"
+      }
+    ],
+    "status": "open",
+    "title": "Sources disagree on 'holdings_domicile'"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D10",
+    "fields": [
+      "mga_program"
+    ],
+    "id": "DSC-156858a3",
+    "kind": "MGA_PROGRAM",
+    "message": "Share: <5%. Review flag for market conduct; no determination is made.",
+    "proposed": {
+      "action": "accept",
+      "rationale": "review only",
+      "value": null
+    },
+    "question": "Does the MGA/program business change market conduct reporting?",
+    "resolution": null,
+    "scope": null,
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "06_compliance_intake_questionnaire.txt",
+        "locator": "line 16 (B3)",
+        "value": "<5%"
+      }
+    ],
+    "status": "open",
+    "title": "MGA / program business stated"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D11",
+    "fields": [
+      "entity_type"
+    ],
+    "id": "DSC-4c324c13",
+    "kind": "CONTROL_BASIS",
+    "message": "Roster shows a mutual insurer ('Alder Ridge Mutual Insurance Company') with parent 'Alder Ridge Holdings, Inc.'. Roster control basis: Policyholder-owned; relationship to Holdings per Form B (Legal to confirm). Legal to confirm the control basis.",
+    "proposed": {
+      "action": "accept",
+      "rationale": "review flag only",
+      "value": null
+    },
+    "question": "Legal: confirm the control structure (mutual holding company, stock parent, or other).",
+    "resolution": null,
+    "scope": null,
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "03_legal_entity_roster.csv",
+        "locator": "row 2",
+        "value": "Policyholder-owned; relationship to Holdings per Form B (Legal to confirm)"
+      },
+      {
+        "document": "03_legal_entity_roster.csv",
+        "locator": "row 3",
+        "value": "Ultimate controlling person"
+      }
+    ],
+    "status": "open",
+    "title": "Mutual company with a stock-style parent"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D13",
+    "fields": [
+      "lines_authorized"
+    ],
+    "id": "DSC-7f6b2252",
+    "kind": "AMBIGUOUS_LABEL",
+    "message": "CPP (Commercial Package Policy) bundles several commercial lines and does not map to exactly one annual-statement line. It was not mapped to a line (EX-6).",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "never guess an ambiguous label",
+      "value": null
+    },
+    "question": "What lines does 'CPP' authorize in MI?",
+    "resolution": null,
+    "scope": null,
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "01_licensing_matrix.csv",
+        "locator": "row 6",
+        "value": "CPP"
+      }
+    ],
+    "status": "open",
+    "title": "Ambiguous label 'CPP' (MI)"
+  },
+  {
+    "affects": [
+      "scope_rrg"
+    ],
+    "blocking": false,
+    "code": "D4",
+    "fields": [
+      "rrg_separate_filer"
+    ],
+    "id": "DSC-5e3b4446",
+    "kind": "SEPARATE_FILER_UNKNOWN",
+    "message": "Stated as TBD / unsure. The RRG calendar scope is shown as pending and its obligations stay 'Insufficient information' (FR-2).",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "do not assume",
+      "value": null
+    },
+    "question": "Does Lakeshore Contractors Risk Retention Group, Inc. file its own regulatory calendar items (yes/no)?",
+    "resolution": null,
+    "scope": "Lakeshore Contractors Risk Retention Group, Inc.",
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "06_compliance_intake_questionnaire.txt",
+        "locator": "line 34 (D6)",
+        "value": "TBD - confirm with RRG manager"
+      }
+    ],
+    "status": "open",
+    "title": "Lakeshore Contractors Risk Retention Group, Inc.: separate-filer status unknown"
+  },
+  {
+    "affects": [
+      "open_item:market_conduct_data_call"
+    ],
+    "blocking": false,
+    "code": "D9",
+    "fields": [],
+    "id": "DSC-549ce47b",
+    "kind": "OPEN_ITEM",
+    "message": "Related obligations are set to 'Insufficient information' until the state is identified (RC-7).",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "never guess",
+      "value": null
+    },
+    "question": "Which state sent the market conduct data call?",
+    "resolution": null,
+    "scope": null,
+    "severity": "medium",
+    "sources": [
+      {
+        "document": "07_cco_request_email.txt",
+        "locator": "sentence: \"Also - we got a note from a state about market conduct data \"",
+        "value": "Also - we got a note from a state about market conduct data call last year, not sure which state."
+      }
+    ],
+    "status": "open",
+    "title": "Market conduct data call from an unknown state"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D12",
+    "fields": [
+      "premium"
+    ],
+    "id": "DSC-a040fc15",
+    "kind": "COMBINED_LINE",
+    "message": "Line-level thresholds that depend on the split cannot be tested precisely; the combined figure is used and the result is marked for review.",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "finance to provide split",
+      "value": null
+    },
+    "question": "Please provide the commercial_auto split (commercial_auto_liability / commercial_auto_physical_damage) by state.",
+    "resolution": null,
+    "scope": null,
+    "severity": "low",
+    "sources": [
+      {
+        "document": "02_dwp_by_state_line_FY2025.csv",
+        "locator": "column commercial_auto",
+        "value": null
+      }
+    ],
+    "status": "open",
+    "title": "commercial_auto premium is reported combined (commercial_auto_liability + commercial_auto_physical_damage)"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D2",
+    "fields": [
+      "group_premium"
+    ],
+    "id": "DSC-1a8be7c4",
+    "kind": "AMBIGUOUS_UNIT",
+    "message": "no unit stated for '$890'. The raw statement is kept as a lower-confidence note; no value was derived from it. Suggested reading (NOT applied): 890,000,000. It does not block the run.",
+    "proposed": {
+      "action": "unknown",
+      "rationale": "never infer a unit; confirm with the author",
+      "value": null
+    },
+    "question": "What amount and unit does '$890-ish' mean for group_premium?",
+    "resolution": null,
+    "scope": null,
+    "severity": "low",
+    "sources": [
+      {
+        "document": "07_cco_request_email.txt",
+        "locator": "sentence: \"Group is \"$890-ish\" with Lakeshore, our RRG in Vermont - con...\"",
+        "value": "$890-ish"
+      }
+    ],
+    "status": "open",
+    "title": "'$890-ish' for 'group_premium' has no usable unit"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D5",
+    "fields": [
+      "runoff"
+    ],
+    "id": "DSC-8eb3a4a2",
+    "kind": "RUNOFF",
+    "message": "Stays in scope with a review flag (RC-8). License stated to remain active until runoff completes.",
+    "proposed": null,
+    "question": null,
+    "resolution": null,
+    "scope": "GA",
+    "severity": "low",
+    "sources": [
+      {
+        "document": "06_compliance_intake_questionnaire.txt",
+        "locator": "Section E",
+        "value": "GA homeowners is in non-renewal runoff"
+      }
+    ],
+    "status": "info",
+    "title": "GA homeowners is in runoff"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "OPEN_ITEM",
+    "fields": [],
+    "id": "DSC-8056b207",
+    "kind": "OPEN_ITEM",
+    "message": "Does the MGA program change anything for market conduct reporting?",
+    "proposed": null,
+    "question": null,
+    "resolution": null,
+    "scope": null,
+    "severity": "low",
+    "sources": [
+      {
+        "document": "06_compliance_intake_questionnaire.txt",
+        "locator": "Section E",
+        "value": "Need to confirm whether the MGA program changes anything for market conduct reporting."
+      }
+    ],
+    "status": "info",
+    "title": "Open question: does the MGA program change market conduct reporting?"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D3",
+    "fields": [
+      "premium_basis_year",
+      "reporting_year_premium_estimate"
+    ],
+    "id": "DSC-0436739e",
+    "kind": "BASIS_YEAR",
+    "message": "KB size-trigger rules use 'latest filed fiscal year' (KB-8), so FY2025 filed premium is used. A hedged estimate (875,500,000) exists and is never used for size triggers.",
+    "proposed": {
+      "action": "accept",
+      "rationale": "KB rule fixes the basis year to the latest filed fiscal year",
+      "value": 2025
+    },
+    "question": "Confirm that FY2025 filed premium is the basis year to test thresholds against.",
+    "resolution": null,
+    "scope": null,
+    "severity": "info",
+    "sources": [
+      {
+        "document": "07_cco_request_email.txt",
+        "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+        "value": 875500000
+      },
+      {
+        "document": "02_dwp_by_state_line_FY2025.csv",
+        "locator": "column fiscal_year",
+        "value": 2025
+      },
+      {
+        "document": "03_legal_entity_roster.csv",
+        "locator": "header dwp_fy2025_usd",
+        "value": 2025
+      },
+      {
+        "document": "07_cco_request_email.txt",
+        "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+        "value": 2025
+      }
+    ],
+    "status": "info",
+    "title": "Premium basis year is FY2025; a reporting-year estimate was also given"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "D8",
+    "fields": [],
+    "id": "DSC-7f0d431b",
+    "kind": "LICENSE_RENEWAL_PENDING",
+    "message": "KY stays licensed (status 'Active - renewal pending'); renewal due 2026-12-31.",
+    "proposed": null,
+    "question": null,
+    "resolution": null,
+    "scope": "KY",
+    "severity": "info",
+    "sources": [
+      {
+        "document": "01_licensing_matrix.csv",
+        "locator": "row 4",
+        "value": "Active - renewal pending"
+      }
+    ],
+    "status": "info",
+    "title": "KY: license renewal pending"
+  },
+  {
+    "affects": [],
+    "blocking": false,
+    "code": "DRAFT_SOURCE",
+    "fields": [],
+    "id": "DSC-c77279ad",
+    "kind": "DRAFT_SOURCE",
+    "message": "Org chart is marked DRAFT; values treated as unconfirmed corroboration",
+    "proposed": null,
+    "question": null,
+    "resolution": null,
+    "scope": null,
+    "severity": "info",
+    "sources": [
+      {
+        "document": "04_org_chart_schedule_Y_style.txt",
+        "locator": "header",
+        "value": null
+      }
+    ],
+    "status": "info",
+    "title": "Source marked DRAFT"
+  }
+]

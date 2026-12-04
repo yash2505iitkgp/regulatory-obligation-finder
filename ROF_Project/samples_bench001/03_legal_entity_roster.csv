@@ -1,0 +1,4 @@
+entity_id,legal_name,naic_company_code,naic_group_code,fein,entity_type,domicile,relationship_to_group,control_basis,files_own_annual_statement,dwp_fy2025_usd,sec_registrant
+E1,Alder Ridge Mutual Insurance Company,SYN-00001,SYN-0100,00-0000001,Mutual P&C,OH,Lead insurer,Policyholder-owned; relationship to Holdings per Form B (Legal to confirm),Yes,850000000,No
+E2,"Alder Ridge Holdings, Inc.",,,00-0000002,Non-insurer holding company,OH,Ultimate controlling person,Parent,No,0,No
+E3,"Lakeshore Contractors Risk Retention Group, Inc.",SYN-00002,SYN-0100,00-0000003,RRG,VT,Affiliate,Management agreement,Yes,42000000,No

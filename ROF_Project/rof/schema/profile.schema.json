@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rof/profile.schema.json",
+  "title": "Regulatory Obligation Finder canonical profile",
+  "description": "EX-2: versioned JSON Schema. Footing/reconciliation problems are flags, not schema failures.",
+  "type": "object",
+  "required": ["schema_version", "profile_id", "profile_version", "profile_state", "data_classification", "extraction", "fields", "sources"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "profile_id": {"type": "string", "pattern": "^PRF-[0-9a-f]{10}$"},
+    "profile_version": {"type": "integer", "minimum": 1},
+    "profile_state": {"enum": ["candidate", "confirmed"]}, "currency": {"const": "USD"},
+    "data_classification": {"type": "string"},
+    "extraction": {"type": "object", "required": ["backend", "prompt_version", "kb_version"],
+      "properties": {"backend": {"type": "string"}, "model": {"type": ["string", "null"]}, "prompt_version": {"type": "string"}, "kb_version": {"type": "string"}}},
+    "fields": {
+      "type": "object",
+      "required": ["legal_entity_name", "entity_type", "domiciliary_state", "licensed_states", "lines_of_business", "total_dwp", "premium_basis_year", "public_company", "reporting_year"],
+      "additionalProperties": {"$ref": "#/$defs/field"},
+      "properties": {
+        "total_dwp": {"$ref": "#/$defs/moneyField"}, "assumed_premium": {"$ref": "#/$defs/moneyField"}, "group_premium": {"$ref": "#/$defs/moneyField"}, "reporting_year_premium_estimate": {"$ref": "#/$defs/moneyField"},
+        "premium_basis_year": {"$ref": "#/$defs/intField"}, "reporting_year": {"$ref": "#/$defs/intField"},
+        "public_company": {"$ref": "#/$defs/boolField"}, "writes_variable_products": {"$ref": "#/$defs/boolField"}, "writes_aml_products": {"$ref": "#/$defs/boolField"},
+        "participates_wyo": {"$ref": "#/$defs/boolField"}, "participates_crop": {"$ref": "#/$defs/boolField"}, "participates_section111": {"$ref": "#/$defs/boolField"},
+        "group_affiliation": {"$ref": "#/$defs/boolField"}, "rrg_separate_filer": {"$ref": "#/$defs/boolField"}, "attested_nydfs_500": {"$ref": "#/$defs/boolField"},
+        "writes_surplus_lines": {"$ref": "#/$defs/boolField"}, "mga_program": {"$ref": "#/$defs/boolField"},
+        "licensed_states": {"$ref": "#/$defs/stateListField"}, "lines_of_business": {"$ref": "#/$defs/listField"},
+        "domiciliary_state": {"$ref": "#/$defs/stateField"},
+        "entity_type": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"enum": ["stock", "mutual", "reciprocal", "rrg", "captive", "surplus_lines", "other", null]}}}]}
+      }
+    },
+    "sources": {"type": "array", "items": {"type": "object", "required": ["name", "sha256", "detected_type"], "properties": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}},
+    "licenses": {"type": "array"}, "premium": {"type": "object"}, "entities": {"type": "array"}, "affiliates": {"type": "array"}
+  },
+  "$defs": {
+    "status": {"enum": ["extracted", "normalized", "derived", "conflicted", "approximate", "missing"]},
+    "field": {
+      "type": "object", "required": ["value", "status", "provenance"],
+      "properties": {"value": {}, "status": {"$ref": "#/$defs/status"},
+        "provenance": {"type": "array", "items": {"type": "object", "required": ["source_document", "locator", "method"], "properties": {"method": {"enum": ["parser", "rule", "llm", "derived", "user"]}}}},
+        "alternatives": {"type": "array"}, "discrepancy_ids": {"type": "array", "items": {"type": "string"}}},
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "missing"}}}, "then": {"properties": {"value": {"type": "null"}}}},
+        {"if": {"properties": {"status": {"enum": ["extracted", "normalized", "derived", "approximate"]}}}, "then": {"properties": {"provenance": {"minItems": 1}}}}
+      ]
+    },
+    "moneyField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["integer", "null"], "minimum": 0}}}]},
+    "intField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["integer", "null"], "minimum": 1900, "maximum": 2200}}}]},
+    "boolField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["boolean", "null"]}}}]},
+    "listField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["array", "null"], "items": {"type": "string"}}}}]},
+    "stateField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"}}}]},
+    "stateListField": {"allOf": [{"$ref": "#/$defs/field"}, {"properties": {"value": {"type": ["array", "null"], "items": {"type": "string", "pattern": "^[A-Z]{2}$"}}}}]}
+  }
+}

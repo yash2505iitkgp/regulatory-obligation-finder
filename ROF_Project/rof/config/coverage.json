@@ -1,0 +1,15 @@
+{
+  "_doc": "FR-35 coverage scope. 'not_assessed' lists areas the KB does not cover so the output is not read as complete.",
+  "not_assessed": [
+    {"area": "Health insurance obligations", "reason": "Out of scope (SRS 1.3)"},
+    {"area": "Life, annuity and title-specific obligations", "reason": "Extensibility only; no KB entries in this release (SRS 1.2)"},
+    {"area": "Preparing, drafting or submitting filings", "reason": "Out of scope; all items are Track only (FR-22)"},
+    {"area": "Real-time monitoring of regulatory changes", "reason": "Future feature (Template 3)"},
+    {"area": "Producer / agency licensing and appointments", "reason": "No KB category in this release"},
+    {"area": "Unclaimed property / escheat", "reason": "No KB category in this release"},
+    {"area": "Surplus lines tax and stamping-office filings", "reason": "Entity states it writes no surplus lines; KB has no surplus-lines entries"},
+    {"area": "State-by-state rate/form filing deadlines, WC bureau specifics and state premium-tax dates", "reason": "Shown as ongoing / verify items, not state-level calendars"},
+    {"area": "Scanned PDF / OCR sources", "reason": "Decision pending (OQ-6)"}
+  ],
+  "kb_categories": ["statutory_financial", "supplements", "governance_orsa", "holding_company", "market_conduct", "cyber_privacy", "aml_ofac", "federal_tax", "federal_programs", "state_line_specific", "sec", "state_tax"]
+}

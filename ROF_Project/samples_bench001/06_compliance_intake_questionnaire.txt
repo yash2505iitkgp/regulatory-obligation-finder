@@ -1,0 +1,39 @@
+ALDER RIDGE INSURANCE GROUP
+ANNUAL REGULATORY COMPLIANCE INTAKE QUESTIONNAIRE
+Planning year: 2027        Completed by: D. Whitfield, CCO        Date: 2026-11-12
+
+SECTION A - ENTITY
+A1. Legal name ............................ Alder Ridge Mutual Insurance Company
+A2. Entity type ........................... Mutual
+A3. State of domicile ..................... Ohio
+A4. Fiscal year end ....................... December 31
+A5. Approx. employees ..................... 1,150
+A6. Independent auditor ................... Synthetic & Partners LLP
+
+SECTION B - BUSINESS
+B1. Lines written ......................... Homeowners; Commercial Auto; Workers' Comp
+B2. Write surplus lines business? ......... No
+B3. Write via MGAs / program business? .... Yes - small commercial auto program (<5% of premium)
+B4. Claims handling ....................... In-house, except WC medical bill review (TPA)
+
+SECTION C - CAPITAL MARKETS / FEDERAL
+C1. Publicly traded or SEC registrant? .... No
+C2. Issue variable or registered products?  No
+C3. Write AML-covered products (life/annuity)?  No
+C4. Participate in NFIP Write-Your-Own (WYO) flood?  Yes
+C5. Participate in crop insurance? ........ No
+C6. Medicare Secondary Payer (Section 111) RRE?  Yes - RRE ID SYN-RRE-77120
+C7. Subject to NYDFS cybersecurity regulation (23 NYCRR 500)?  Yes, per NY license
+
+SECTION D - GROUP
+D1. Member of an insurance holding company system?  Yes
+D2. Group name ............................ Alder Ridge Insurance Group
+D3. Ultimate controlling person ........... Alder Ridge Holdings, Inc.
+D4. Other insurance affiliates ............ Lakeshore Contractors RRG (VT)
+D5. Combined group DWP, FY2025 ............ $892,000,000
+D6. Does Lakeshore file its own regulatory calendar items?  TBD - confirm with RRG manager
+
+SECTION E - OPEN ITEMS (free text)
+Crop answer confirmed "No". Need to confirm whether the MGA program changes anything
+for market conduct reporting. GA homeowners is in non-renewal runoff; license stays
+active until runoff completes.

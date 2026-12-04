@@ -1,0 +1,13 @@
+state,license_type,authority_number,status,original_issue_date,renewal_due,lines_authorized,domestic_or_foreign
+OH,Certificate of Authority,SYN-OH-100234,Active,02-01-1958,30-06-2027,HO MP; Comm Auto,Domestic
+IN,Certificate of Authority,SYN-IN-204411,Active,20-05-1963,30-06-2027,HO MP; Comm Auto; WC,Foreign
+KY,Certificate of Authority,SYN-KY-310872,Active - renewal pending,12-09-1966,31-12-2026,Homeowners; Commercial Auto; Workers Comp,Foreign
+PA,Certificate of Authority,SYN-PA-402190,Active,08-02-1971,31-03-2027,HO MP; Comm Auto; WC,Foreign
+MI,Certificate of Authority,SYN-MI-518803,Active,01-07-1974,30-06-2027,HO MP; CPP; WC,Foreign
+WV,Certificate of Authority,SYN-WV-606125,Active,15-10-1979,30-06-2027,HO MP; Comm Auto; Workers Comp,Foreign
+IL,Certificate of Authority,SYN-IL-713340,Active,22-04-1983,31-03-2027,HO MP; Comm Auto; WC,Foreign
+TN,Certificate of Authority,SYN-TN-821567,Active,03-03-1988,30-04-2027,HO MP; Comm Auto; WC,Foreign
+GA,Certificate of Authority,SYN-GA-934402,Active,14-08-1995,31-03-2027,HO MP; Comm Auto; WC,Foreign
+NC,Certificate of Authority,SYN-NC-1045918,Active,30-11-1999,31-05-2027,HO MP; Comm Auto; WC,Foreign
+FL,Certificate of Authority,SYN-FL-1150772,Active,18-05-2006,01-03-2027,HO MP; Comm Auto; WC,Foreign
+NY,License,SYN-NY-1267310,Active,09-09-2014,30-06-2027,HO MP; Comm Auto; WC,Foreign

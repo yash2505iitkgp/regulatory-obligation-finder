@@ -1,0 +1,21 @@
+{
+  "_doc": "SRC-7: document-type map. Add a document type here (plus a handler name) without touching the detection code.",
+  "types": [
+    {"id": "dwp_extract", "label": "Premium extract by state and line", "format": "csv",
+     "required_headers": ["fiscal_year", "state", "state_total"], "handler": "dwp_extract", "precedence_key": "finance_extract", "role": "source"},
+    {"id": "licensing_matrix", "label": "Licensing matrix", "format": "csv",
+     "required_headers": ["state", "license_type", "status", "lines_authorized"], "handler": "licensing_matrix", "precedence_key": "licensing_matrix", "role": "source"},
+    {"id": "legal_roster", "label": "Legal entity roster", "format": "csv",
+     "required_headers": ["entity_id", "legal_name", "entity_type", "domicile"], "handler": "legal_roster", "precedence_key": "legal_roster", "role": "source"},
+    {"id": "rrg_tracker", "label": "RRG state registration tracker", "format": "csv",
+     "required_headers": ["entity", "state", "registration_type", "status"], "handler": "rrg_tracker", "precedence_key": "licensing_matrix", "role": "source"},
+    {"id": "legacy_calendar", "label": "Legacy internal calendar", "format": "csv",
+     "required_headers": ["item", "owner_as_entered", "due_as_entered"], "handler": "legacy_calendar", "precedence_key": null, "role": "comparison_only"},
+    {"id": "org_chart", "label": "Org chart (Schedule Y style)", "format": "text",
+     "markers": ["ORGANIZATIONAL CHART", "SCHEDULE Y"], "handler": "org_chart", "precedence_key": "legal_roster", "role": "source"},
+    {"id": "questionnaire", "label": "Compliance intake questionnaire", "format": "text",
+     "markers": ["INTAKE QUESTIONNAIRE"], "handler": "questionnaire", "precedence_key": "questionnaire", "role": "source"},
+    {"id": "email", "label": "Request email / free text", "format": "text",
+     "markers": ["^From:", "^Subject:", "^To:"], "min_markers": 2, "handler": "email", "precedence_key": "email", "role": "source"}
+  ]
+}

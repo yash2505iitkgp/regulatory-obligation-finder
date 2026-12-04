@@ -1,0 +1,5 @@
+# TLS termination in front of the app. Replace the domain. Caddy obtains and renews certificates automatically (free).
+rof.example.com {
+    reverse_proxy app:8080
+    header Strict-Transport-Security "max-age=31536000"
+}

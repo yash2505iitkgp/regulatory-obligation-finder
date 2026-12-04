@@ -1,0 +1,98 @@
+[
+  {
+    "due_as_entered": "03-Jan",
+    "item": "Annual statement",
+    "notes": "",
+    "owner_as_entered": "Controller",
+    "row": 2,
+    "status": "Done"
+  },
+  {
+    "due_as_entered": "5/15, 8/15, 11/15",
+    "item": "Quarterly statements",
+    "notes": "",
+    "owner_as_entered": "Controller",
+    "row": 3,
+    "status": "Ongoing"
+  },
+  {
+    "due_as_entered": "06-Jan",
+    "item": "Audited financials",
+    "notes": "",
+    "owner_as_entered": "Controller",
+    "row": 4,
+    "status": "Done"
+  },
+  {
+    "due_as_entered": "Q4?",
+    "item": "ORSA summary report",
+    "notes": "confirm w/ lead state",
+    "owner_as_entered": "CRO",
+    "row": 5,
+    "status": "Open"
+  },
+  {
+    "due_as_entered": "6/30?",
+    "item": "Form B / holding co",
+    "notes": "Legal said different last yr, check",
+    "owner_as_entered": "Corp Sec",
+    "row": 6,
+    "status": "Open"
+  },
+  {
+    "due_as_entered": "Apr-15",
+    "item": "NYDFS cyber cert",
+    "notes": "",
+    "owner_as_entered": "CISO",
+    "row": 7,
+    "status": "Done"
+  },
+  {
+    "due_as_entered": "Feb?",
+    "item": "OH cyber / data security",
+    "notes": "",
+    "owner_as_entered": "CISO",
+    "row": 8,
+    "status": "Unknown"
+  },
+  {
+    "due_as_entered": "3/1 + quarterly est.",
+    "item": "Premium tax",
+    "notes": "",
+    "owner_as_entered": "Tax",
+    "row": 9,
+    "status": "Ongoing"
+  },
+  {
+    "due_as_entered": "",
+    "item": "Market conduct (MCAS)",
+    "notes": "not sure which states",
+    "owner_as_entered": "Compliance",
+    "row": 10,
+    "status": "Unknown"
+  },
+  {
+    "due_as_entered": "per RRE schedule",
+    "item": "Section 111 reporting",
+    "notes": "",
+    "owner_as_entered": "Claims",
+    "row": 11,
+    "status": "Ongoing"
+  },
+  {
+    "due_as_entered": "monthly",
+    "item": "WYO flood reporting",
+    "notes": "",
+    "owner_as_entered": "Claims Ops",
+    "row": 12,
+    "status": "Ongoing"
+  },
+  {
+    "due_as_entered": "ongoing",
+    "item": "Rate & form filings",
+    "notes": "",
+    "owner_as_entered": "Product",
+    "row": 13,
+    "status": "Ongoing"
+  }
+]

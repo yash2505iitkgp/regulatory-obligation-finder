@@ -1,0 +1,6 @@
+{
+  "_doc": "EX-13 demo-mode guard. Heuristic only: flags names of well-known real insurers and non-synthetic markers. Extend as data.",
+  "real_company_names": ["state farm", "allstate", "geico", "progressive", "travelers", "liberty mutual", "nationwide", "farmers insurance", "usaa", "chubb", "aig", "american international group", "hartford", "cincinnati financial", "erie insurance", "westfield", "auto-owners", "american family", "mapfre", "berkshire hathaway", "zurich", "markel", "w. r. berkley", "kemper", "hanover insurance", "state auto", "grange", "donegal", "selective insurance", "cna financial", "the cincinnati insurance", "sentry insurance", "amtrust"],
+  "synthetic_email_domain": ".example",
+  "synthetic_code_prefix": "SYN-"
+}

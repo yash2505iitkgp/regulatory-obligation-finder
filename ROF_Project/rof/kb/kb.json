@@ -1,0 +1,3727 @@
+{
+  "entries": [
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Statement Instructions - Property/Casualty; state insurance codes (state cites: verify)",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Annual Statement (P&C blank)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FIN-AS",
+      "jurisdiction": "State",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Annual Statement (P&C blank)",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC (copy to each licensed state)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Property/Casualty; state insurance codes (state cites: verify)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Quarterly Statement Instructions - Property/Casualty",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Quarterly Statements (Q1-Q3)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            5,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Quarterly",
+      "id": "FIN-QS",
+      "jurisdiction": "State",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Quarterly Statements (Q1-Q3)",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Quarterly Statement Instructions - Property/Casualty",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Weekend/holiday rollover is not stated in the KB; confirm with the domiciliary regulator.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Financial Reporting Model Regulation (#205), s. 4 (Model Audit Rule)",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Annual Audited Financial Report (CPA audit)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            6,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FIN-AFR",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Annual Audited Financial Report (CPA audit)",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Financial Reporting Model Regulation (#205), s. 4 (Model Audit Rule)",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Financial Reporting Model Regulation (#205), s. 16 (premium >= $500M)",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Management's Report of Internal Control over Financial Reporting",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            6,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FIN-ICFR",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Management's Report of Internal Control over Financial Reporting",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "entity",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 500000000
+      },
+      "source": {
+        "citation": "NAIC Annual Financial Reporting Model Regulation (#205), s. 16 (premium >= $500M)",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Threshold and due date per model; confirm domiciliary state adoption.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Statement Instructions - Management's Discussion and Analysis",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Management's Discussion and Analysis",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FIN-MDA",
+      "jurisdiction": "State",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Management's Discussion and Analysis",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Management's Discussion and Analysis",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Risk-Based Capital for Insurers Model Act (#312); P&C RBC Report Including Overview and Instructions",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Risk-Based Capital (RBC) Report",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SUP-RBC",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "supplements",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Risk-Based Capital (RBC) Report",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Risk-Based Capital for Insurers Model Act (#312); P&C RBC Report Including Overview and Instructions",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Statement Instructions - Statement of Actuarial Opinion",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Statement of Actuarial Opinion",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SUP-SAO",
+      "jurisdiction": "State",
+      "kb_category": "supplements",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Statement of Actuarial Opinion",
+      "output_category": "financial",
+      "owner_role": "Chief Actuary",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead",
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Statement of Actuarial Opinion",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specific / NAIC filing channel (verify)",
+      "citation": "NAIC Annual Statement Instructions - Actuarial Opinion Summary",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Actuarial Opinion Summary (AOS)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SUP-AOS",
+      "jurisdiction": "State",
+      "kb_category": "supplements",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Actuarial Opinion Summary (AOS)",
+      "output_category": "financial",
+      "owner_role": "Chief Actuary",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner (confidential)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Actuarial Opinion Summary",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Some states exempt small insurers or set a different date - verify.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Statement Instructions - Insurance Expense Exhibit",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Insurance Expense Exhibit (IEE)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SUP-IEE",
+      "jurisdiction": "State",
+      "kb_category": "supplements",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Insurance Expense Exhibit (IEE)",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Insurance Expense Exhibit",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NAIC electronic filing (annual statement filing system)",
+      "citation": "NAIC Annual Statement Instructions - Supplemental Investment Risks Interrogatories",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Supplemental Investment Risks Interrogatories",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SUP-SIRI",
+      "jurisdiction": "State",
+      "kb_category": "supplements",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Supplemental Investment Risks Interrogatories",
+      "output_category": "financial",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary state regulator and NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Annual Statement Instructions - Supplemental Investment Risks Interrogatories",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State portal / mail (verify per state)",
+      "citation": "Liability Risk Retention Act, 15 U.S.C. s. 3902(d) [verify]; state RRG registration statutes",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "RRG: copy of annual statement and actuarial opinion to each state where registered",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            3,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FIN-RRG-COPY",
+      "jurisdiction": "Federal",
+      "kb_category": "statutory_financial",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "RRG: copy of annual statement and actuarial opinion to each state where registered",
+      "output_category": "financial",
+      "owner_role": "RRG Manager",
+      "prep_class": "Track only",
+      "recipient": "Insurance commissioner of each registered state",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "entity_type",
+        "op": "in",
+        "value": [
+          "rrg"
+        ]
+      },
+      "scopes": [
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Liability Risk Retention Act, 15 U.S.C. s. 3902(d) [verify]; state RRG registration statutes",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "registered",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State portal (verify)",
+      "citation": "State premium tax statutes; Liability Risk Retention Act, 15 U.S.C. s. 3902(a)(1) [verify]",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "RRG: state premium tax returns in registered states",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Varies by state (commonly Mar 1 annual with quarterly estimates) - verify per state",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual / quarterly (varies)",
+      "id": "TAX-RRG-PREM",
+      "jurisdiction": "State",
+      "kb_category": "state_tax",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "RRG: state premium tax returns in registered states",
+      "output_category": "tax",
+      "owner_role": "RRG Manager",
+      "prep_class": "Track only",
+      "recipient": "State departments of insurance / revenue",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "entity_type",
+        "op": "in",
+        "value": [
+          "rrg"
+        ]
+      },
+      "scopes": [
+        "rrg"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State premium tax statutes; Liability Risk Retention Act, 15 U.S.C. s. 3902(a)(1) [verify]",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "registered",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_505",
+      "channel": "State-specified (NAIC ORSA guidance manual)",
+      "citation": "NAIC Risk Management and Own Risk and Solvency Assessment Model Act (#505): $500M individual insurer premium threshold",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "ORSA Summary Report (entity-level trigger)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Annual; date set by the lead state / domiciliary commissioner (not fixed in the model)",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "GOV-ORSA-ENT",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "governance_orsa",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "ORSA Summary Report (entity-level trigger)",
+      "output_category": "financial",
+      "owner_role": "Chief Risk Officer",
+      "prep_class": "Track only",
+      "recipient": "Lead-state commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "entity",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 500000000
+      },
+      "source": {
+        "citation": "NAIC Risk Management and Own Risk and Solvency Assessment Model Act (#505): $500M individual insurer premium threshold",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "ORSA filing date is lead-state specific; confirm date with the lead state.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_305",
+      "channel": "State-specified",
+      "citation": "NAIC Corporate Governance Annual Disclosure Model Act (#305) and Regulation (#306): $500M individual insurer premium threshold",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Corporate Governance Annual Disclosure (CGAD) (entity-level trigger)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            6,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "GOV-CGAD-ENT",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "governance_orsa",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Corporate Governance Annual Disclosure (CGAD) (entity-level trigger)",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "entity",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 500000000
+      },
+      "source": {
+        "citation": "NAIC Corporate Governance Annual Disclosure Model Act (#305) and Regulation (#306): $500M individual insurer premium threshold",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Due date and state adoption vary (model default June 1) - verify.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_505",
+      "channel": "State-specified (NAIC ORSA guidance manual)",
+      "citation": "NAIC Risk Management and Own Risk and Solvency Assessment Model Act (#505): $1B group premium threshold",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "ORSA Summary Report (group-level trigger)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Annual; date set by the lead state / domiciliary commissioner (not fixed in the model)",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "GOV-ORSA-GRP",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "governance_orsa",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "ORSA Summary Report (group-level trigger)",
+      "output_category": "financial",
+      "owner_role": "Chief Risk Officer",
+      "prep_class": "Track only",
+      "recipient": "Lead-state commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "group"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "group",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 1000000000
+      },
+      "source": {
+        "citation": "NAIC Risk Management and Own Risk and Solvency Assessment Model Act (#505): $1B group premium threshold",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "ORSA filing date is lead-state specific; confirm date with the lead state.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_305",
+      "channel": "State-specified",
+      "citation": "NAIC Corporate Governance Annual Disclosure Model Act (#305) and Regulation (#306): $1B group premium threshold",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Corporate Governance Annual Disclosure (CGAD) (group-level trigger)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            6,
+            1
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "GOV-CGAD-GRP",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "governance_orsa",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Corporate Governance Annual Disclosure (CGAD) (group-level trigger)",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "group"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "group",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 1000000000
+      },
+      "source": {
+        "citation": "NAIC Corporate Governance Annual Disclosure Model Act (#305) and Regulation (#306): $1B group premium threshold",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Due date and state adoption vary (model default June 1) - verify.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_440_GCC",
+      "channel": "NAIC GCC template / state-specified",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4 (GCC amendments); exemption for groups under $1B premium",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Group Capital Calculation (GCC)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Annual, filed by the ultimate controlling person; date per lead state (commonly with the Form B cycle) - verify",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "GOV-GCC",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "governance_orsa",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Group Capital Calculation (GCC)",
+      "output_category": "financial",
+      "owner_role": "Chief Risk Officer",
+      "prep_class": "Track only",
+      "recipient": "Lead-state commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "all": [
+          {
+            "fact": "group_member",
+            "op": "true",
+            "value": null
+          },
+          {
+            "size": true
+          }
+        ]
+      },
+      "scopes": [
+        "group"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "group",
+        "premium_definition": "Annual direct written plus assumed premium (profile holds DWP only; unaffiliated assumed premium not captured - verify)",
+        "requires_assumed_premium": true,
+        "threshold_usd": 1000000000
+      },
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4 (GCC amendments); exemption for groups under $1B premium",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Exemption conditions beyond the premium threshold (e.g., US-only operations) need Legal review.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specified / NAIC filing system",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4; Model Regulation (#450)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Form B Insurance Holding Company System Annual Registration Statement",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "days": 120,
+        "type": "days_after_fye"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "HC-FORMB",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "holding_company",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Form B Insurance Holding Company System Annual Registration Statement",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner (and NAIC IRIS/OFS where required)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "group_member",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4; Model Regulation (#450)",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Model: 120 days after FYE; some states differ (legacy sources disagreed). Confirm with the domiciliary regulator.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specified",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4(L); Form F",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Form F Enterprise Risk Report",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "days": 120,
+        "type": "days_after_fye"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "HC-FORMF",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "holding_company",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Form F Enterprise Risk Report",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Lead-state commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "group_member",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "ucp"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4(L); Form F",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Filed by the ultimate controlling person; timing varies by lead state - verify.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specified",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4(C) [verify]",
+      "confidence": "verify",
+      "deadline": "Within 15 days after the end of the month in which the change occurs (model default; verify)",
+      "description": "Form B amendment for material changes",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "HC-AMEND",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "holding_company",
+      "kind": "event",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Form B amendment for material changes",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "group_member",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 4(C) [verify]",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": "Material change to the registration statement (e.g., change in controlling person, officers)",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specified",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 5; Form D",
+      "confidence": "medium",
+      "deadline": "Notice at least 30 days before the transaction (unless disapproved)",
+      "description": "Form D prior notice of affiliate transactions",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "HC-FORMD",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "holding_company",
+      "kind": "event",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Form D prior notice of affiliate transactions",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "group_member",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 5; Form D",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": "Material transaction with an affiliate (e.g., management agreement, cost-sharing, reinsurance, loans above thresholds)",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State-specified",
+      "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 3; Form A",
+      "confidence": "medium",
+      "deadline": "Prior approval required before closing",
+      "description": "Form A prior approval of acquisition of control",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "HC-FORMA",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "holding_company",
+      "kind": "event",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Form A prior approval of acquisition of control",
+      "output_category": "financial",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "group_member",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Holding Company System Model Act (#440), s. 3; Form A",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": "Proposed acquisition or change of control of the domestic insurer",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MCAS",
+      "channel": "NAIC MCAS electronic filing",
+      "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Market Conduct Annual Statement - Homeowners",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            30
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "MC-MCAS-HO",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "market_conduct",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": "homeowners",
+      "name": "Market Conduct Annual Statement - Homeowners",
+      "output_category": "market conduct",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "State insurance departments participating in MCAS",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "has_line",
+        "op": "eq",
+        "value": "homeowners"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "state_line",
+        "line": "homeowners",
+        "premium_definition": "State direct written premium in the MCAS line (state thresholds vary; $50,000 is the commonly used default - verify)",
+        "threshold_usd": 50000
+      },
+      "source": {
+        "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "MCAS participation, lines and thresholds are state-specific; confirm each state's bulletin. Date shown is a typical NAIC deadline.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MCAS",
+      "channel": "NAIC MCAS electronic filing",
+      "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Market Conduct Annual Statement - Commercial Auto",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            30
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "MC-MCAS-CA",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "market_conduct",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": "commercial_auto",
+      "name": "Market Conduct Annual Statement - Commercial Auto",
+      "output_category": "market conduct",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "State insurance departments participating in MCAS",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "has_line",
+        "op": "eq",
+        "value": "commercial_auto"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "state_line",
+        "line": "commercial_auto",
+        "premium_definition": "State direct written premium in the MCAS line (state thresholds vary; $50,000 is the commonly used default - verify)",
+        "threshold_usd": 50000
+      },
+      "source": {
+        "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "MCAS participation, lines and thresholds are state-specific; confirm each state's bulletin. Date shown is a typical NAIC deadline.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MCAS",
+      "channel": "NAIC MCAS electronic filing",
+      "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Market Conduct Annual Statement - Workers' Compensation",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            30
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "MC-MCAS-WC",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "market_conduct",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": "workers_comp",
+      "name": "Market Conduct Annual Statement - Workers' Compensation",
+      "output_category": "market conduct",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "State insurance departments participating in MCAS",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "has_line",
+        "op": "eq",
+        "value": "workers_comp"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "state_line",
+        "line": "workers_comp",
+        "premium_definition": "State direct written premium in the MCAS line (state thresholds vary; $50,000 is the commonly used default - verify)",
+        "threshold_usd": 50000
+      },
+      "source": {
+        "citation": "NAIC Market Conduct Annual Statement blanks and state bulletins; NAIC Market Regulation Handbook",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "MCAS participation, lines and thresholds are state-specific; confirm each state's bulletin. Date shown is a typical NAIC deadline.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Per data call instructions",
+      "citation": "State market conduct statutes and examination authority (state specific)",
+      "confidence": "verify",
+      "deadline": "As stated in the request (state-specific)",
+      "description": "State market conduct data call (ad hoc)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "MC-DATACALL",
+      "jurisdiction": "State",
+      "kb_category": "market_conduct",
+      "kind": "event",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "State market conduct data call (ad hoc)",
+      "output_category": "market conduct",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "Requesting state insurance department",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "open_item": "market_conduct_data_call"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State market conduct statutes and examination authority (state specific)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": "Receipt of a state market conduct data call or exam letter",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Applicability depends on an unresolved open item (which state issued the data call).",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NYDFS Portal",
+      "citation": "23 NYCRR 500.17(b)",
+      "confidence": "high",
+      "deadline": null,
+      "description": "NYDFS Cybersecurity annual certification (Part 500)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-NYDFS-CERT",
+      "jurisdiction": "State",
+      "kb_category": "cyber_privacy",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "NYDFS Cybersecurity annual certification (Part 500)",
+      "output_category": "cyber",
+      "owner_role": "CISO",
+      "prep_class": "Track only",
+      "recipient": "NY Department of Financial Services",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "licensed_in",
+        "op": "in",
+        "value": [
+          "NY"
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "23 NYCRR 500.17(b)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "states:NY",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NYDFS Portal",
+      "citation": "23 NYCRR 500.17(a)",
+      "confidence": "high",
+      "deadline": "As promptly as possible, within 72 hours of determination",
+      "description": "NYDFS cybersecurity event notice (72 hours)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-NYDFS-72H",
+      "jurisdiction": "State",
+      "kb_category": "cyber_privacy",
+      "kind": "event",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "NYDFS cybersecurity event notice (72 hours)",
+      "output_category": "cyber",
+      "owner_role": "CISO",
+      "prep_class": "Track only",
+      "recipient": "NY Department of Financial Services",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "licensed_in",
+        "op": "in",
+        "value": [
+          "NY"
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "23 NYCRR 500.17(a)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "states:NY",
+      "superseded_in_states": {},
+      "trigger": "Cybersecurity event meeting Part 500 notice criteria",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NYDFS Portal",
+      "citation": "23 NYCRR 500.17(c)",
+      "confidence": "medium",
+      "deadline": "Notice within 24 hours; written explanation within 30 days",
+      "description": "NYDFS extortion payment notice and 30-day explanation",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-NYDFS-RANSOM",
+      "jurisdiction": "State",
+      "kb_category": "cyber_privacy",
+      "kind": "event",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "NYDFS extortion payment notice and 30-day explanation",
+      "output_category": "cyber",
+      "owner_role": "CISO",
+      "prep_class": "Track only",
+      "recipient": "NY Department of Financial Services",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "licensed_in",
+        "op": "in",
+        "value": [
+          "NY"
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "23 NYCRR 500.17(c)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "states:NY",
+      "superseded_in_states": {},
+      "trigger": "Extortion payment made in connection with a cybersecurity event",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_668",
+      "channel": "State-specified (verify)",
+      "citation": "NAIC Insurance Data Security Model Law (#668), s. 4(I); Ohio R.C. ch. 3965 (verify section)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Insurance Data Security annual certification to commissioner",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            2,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-668-CERT",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "cyber_privacy",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Insurance Data Security annual certification to commissioner",
+      "output_category": "cyber",
+      "owner_role": "CISO",
+      "prep_class": "Track only",
+      "recipient": "Domiciliary commissioner",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Data Security Model Law (#668), s. 4(I); Ohio R.C. ch. 3965 (verify section)",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "domicile",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Applies only where the domiciliary state adopted #668; date varies (Feb 15 in many adopting states).",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "MODEL_668",
+      "channel": "State-specified",
+      "citation": "NAIC Insurance Data Security Model Law (#668), s. 6",
+      "confidence": "verify",
+      "deadline": "Model: within 72 hours (some states differ, e.g., 3 business days) - verify per state",
+      "description": "Cybersecurity event notice to commissioner (Model #668 states)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-668-EVENT",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "cyber_privacy",
+      "kind": "event",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "Cybersecurity event notice to commissioner (Model #668 states)",
+      "output_category": "cyber",
+      "owner_role": "CISO",
+      "prep_class": "Track only",
+      "recipient": "Commissioner of domiciliary and affected states",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NAIC Insurance Data Security Model Law (#668), s. 6",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {
+        "NY": "CY-NYDFS-72H"
+      },
+      "trigger": "Cybersecurity event meeting the state notification criteria",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Per state statute",
+      "citation": "State data breach notification statutes (all states; deadlines and thresholds vary)",
+      "confidence": "verify",
+      "deadline": "State-specific (commonly 30-60 days; verify per state)",
+      "description": "State consumer data-breach notification",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "CY-BREACH",
+      "jurisdiction": "State",
+      "kb_category": "cyber_privacy",
+      "kind": "event",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "State consumer data-breach notification",
+      "output_category": "cyber",
+      "owner_role": "Chief Privacy Officer / Legal",
+      "prep_class": "Track only",
+      "recipient": "Affected consumers and state attorneys general / regulators",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State data breach notification statutes (all states; deadlines and thresholds vary)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": "Unauthorized acquisition of personal information of residents",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Mail / electronic delivery",
+      "citation": "Gramm-Leach-Bliley Act, 15 U.S.C. s. 6801 et seq.; NAIC Privacy of Consumer Financial and Health Information Regulation (#672)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Consumer privacy notices (GLBA / NAIC privacy model)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "At relationship start and annually unless the exception applies",
+      "id": "CY-PRIVACY",
+      "jurisdiction": "Federal",
+      "kb_category": "cyber_privacy",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Consumer privacy notices (GLBA / NAIC privacy model)",
+      "output_category": "cyber",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "Consumers (initial and annual notice); opt-out handling",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Gramm-Leach-Bliley Act, 15 U.S.C. s. 6801 et seq.; NAIC Privacy of Consumer Financial and Health Information Regulation (#672)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EDGAR",
+      "citation": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.310; Regulation S-K (incl. Item 106 cybersecurity)",
+      "confidence": "high",
+      "deadline": null,
+      "description": "SEC Form 10-K annual report",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "60/75/90 days after fiscal year end depending on filer status (e.g., Mar 1 / Mar 16 / Mar 31 for calendar-year filers) - verify filer status",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SEC-10K",
+      "jurisdiction": "Federal",
+      "kb_category": "sec",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "SEC Form 10-K annual report",
+      "output_category": "federal",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "U.S. SEC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "public_company",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.310; Regulation S-K (incl. Item 106 cybersecurity)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EDGAR",
+      "citation": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.308a",
+      "confidence": "high",
+      "deadline": null,
+      "description": "SEC Form 10-Q quarterly reports",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "40/45 days after quarter end depending on filer status",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Quarterly",
+      "id": "SEC-10Q",
+      "jurisdiction": "Federal",
+      "kb_category": "sec",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "SEC Form 10-Q quarterly reports",
+      "output_category": "federal",
+      "owner_role": "Controller",
+      "prep_class": "Track only",
+      "recipient": "U.S. SEC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "public_company",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.308a",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EDGAR",
+      "citation": "17 CFR 249.308 (Form 8-K, Item 1.05)",
+      "confidence": "high",
+      "deadline": "Within 4 business days after the materiality determination",
+      "description": "SEC Form 8-K Item 1.05 material cybersecurity incident disclosure",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SEC-8K-CYBER",
+      "jurisdiction": "Federal",
+      "kb_category": "sec",
+      "kind": "event",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "SEC Form 8-K Item 1.05 material cybersecurity incident disclosure",
+      "output_category": "federal",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "U.S. SEC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "public_company",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "17 CFR 249.308 (Form 8-K, Item 1.05)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": "Determination that a cybersecurity incident is material",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EDGAR",
+      "citation": "17 CFR 249.308 (Form 8-K)",
+      "confidence": "high",
+      "deadline": "Generally within 4 business days of the event",
+      "description": "SEC Form 8-K current reports (other items)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "SEC-8K",
+      "jurisdiction": "Federal",
+      "kb_category": "sec",
+      "kind": "event",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "SEC Form 8-K current reports (other items)",
+      "output_category": "federal",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "U.S. SEC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "public_company",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "17 CFR 249.308 (Form 8-K)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": "Specified material events (e.g., agreements, officer changes, results)",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EDGAR / FINRA systems",
+      "citation": "Securities Act of 1933; Investment Company Act of 1940; FINRA rules (verify applicable forms)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Registered / variable product filings (SEC and FINRA)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Varies by product",
+      "id": "SEC-VP",
+      "jurisdiction": "Federal",
+      "kb_category": "sec",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Registered / variable product filings (SEC and FINRA)",
+      "output_category": "federal",
+      "owner_role": "Corporate Secretary / Legal",
+      "prep_class": "Track only",
+      "recipient": "U.S. SEC and FINRA",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "writes_variable_products",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Securities Act of 1933; Investment Company Act of 1940; FINRA rules (verify applicable forms)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Internal program; no filing",
+      "citation": "31 CFR 1025.210 (insurance company AML program)",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "AML program for covered insurance products",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Ongoing; independent testing periodically",
+      "id": "AML-PROGRAM",
+      "jurisdiction": "Federal",
+      "kb_category": "aml_ofac",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "AML program for covered insurance products",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "FinCEN (examined by IRS/regulators)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "writes_aml_products",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "31 CFR 1025.210 (insurance company AML program)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "BSA E-Filing",
+      "citation": "31 CFR 1025.320",
+      "confidence": "high",
+      "deadline": "Within 30 calendar days of initial detection (60 if no suspect identified)",
+      "description": "Suspicious Activity Report (SAR)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "AML-SAR",
+      "jurisdiction": "Federal",
+      "kb_category": "aml_ofac",
+      "kind": "event",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Suspicious Activity Report (SAR)",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "FinCEN",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "writes_aml_products",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "31 CFR 1025.320",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": "Detection of a reportable suspicious transaction involving covered products",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "OFAC Reporting System",
+      "citation": "31 CFR 501.603",
+      "confidence": "high",
+      "deadline": "Within 10 business days of blocking",
+      "description": "OFAC blocked-property report",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "OFAC-BLOCK",
+      "jurisdiction": "Federal",
+      "kb_category": "aml_ofac",
+      "kind": "event",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "OFAC blocked-property report",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "OFAC (U.S. Treasury)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "31 CFR 501.603",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": "Property blocked under OFAC sanctions programs",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "OFAC Reporting System",
+      "citation": "31 CFR 501.603(b)(2)",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "OFAC annual report of blocked property",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            9,
+            30
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "OFAC-ANNUAL",
+      "jurisdiction": "Federal",
+      "kb_category": "aml_ofac",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "OFAC annual report of blocked property",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "OFAC (U.S. Treasury)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "review": "Applies only if blocked property is held as of June 30; the profile does not record this"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "31 CFR 501.603(b)(2)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Applies only if blocked property is held as of June 30; profile does not record this - confirm.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "OFAC Reporting System",
+      "citation": "31 CFR 501.604",
+      "confidence": "high",
+      "deadline": "Within 10 business days of the rejection",
+      "description": "OFAC rejected-transaction report",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "OFAC-REJECT",
+      "jurisdiction": "Federal",
+      "kb_category": "aml_ofac",
+      "kind": "event",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "OFAC rejected-transaction report",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "OFAC (U.S. Treasury)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "31 CFR 501.604",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": "Transaction rejected because of an OFAC sanctions prohibition",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "IRS e-file (MeF)",
+      "citation": "IRC ss. 831, 6072(a); Form 1120-PC instructions",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Federal income tax return - Form 1120-PC",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "TAX-1120PC",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_tax",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Federal income tax return - Form 1120-PC",
+      "output_category": "tax",
+      "owner_role": "Tax",
+      "prep_class": "Track only",
+      "recipient": "IRS",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": true,
+      "rollover_policy": {
+        "calendar": "us_federal",
+        "policy": "next_business_day",
+        "source": "IRC s. 7503"
+      },
+      "rule": {
+        "fact": "entity_type",
+        "op": "in",
+        "value": [
+          "stock",
+          "mutual",
+          "reciprocal",
+          "other"
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "IRC ss. 831, 6072(a); Form 1120-PC instructions",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Calendar-year taxpayer; extension (Form 7004) shifts the filing date, not the payment date.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "EFTPS",
+      "citation": "IRC s. 6655",
+      "confidence": "high",
+      "deadline": null,
+      "description": "Federal estimated tax installments (Form 1120-W)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            4,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Quarterly",
+      "id": "TAX-EST",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_tax",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Federal estimated tax installments (Form 1120-W)",
+      "output_category": "tax",
+      "owner_role": "Tax",
+      "prep_class": "Track only",
+      "recipient": "IRS",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": true,
+      "rollover_policy": {
+        "calendar": "us_federal",
+        "policy": "next_business_day",
+        "source": "IRC s. 7503"
+      },
+      "rule": {
+        "fact": "entity_type",
+        "op": "in",
+        "value": [
+          "stock",
+          "mutual",
+          "reciprocal",
+          "other"
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "IRC s. 6655",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "IRS FIRE/IRIS",
+      "citation": "IRC ss. 6041, 6051, 6071; 1099-NEC / W-2 deadlines (other 1099 types differ)",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Information returns (Forms 1099 / W-2)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            1,
+            31
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "TAX-INFO",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_tax",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Information returns (Forms 1099 / W-2)",
+      "output_category": "tax",
+      "owner_role": "Tax",
+      "prep_class": "Track only",
+      "recipient": "IRS and recipients",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": true,
+      "rollover_policy": {
+        "calendar": "us_federal",
+        "policy": "next_business_day",
+        "source": "IRC s. 7503"
+      },
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "IRC ss. 6041, 6051, 6071; 1099-NEC / W-2 deadlines (other 1099 types differ)",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "State portals",
+      "citation": "State premium tax statutes (state-specific; verify)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "State premium tax returns and prepayments",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Varies by state (commonly Mar 1 annual return with quarterly estimates) - verify per state",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual / quarterly (varies)",
+      "id": "TAX-PREM",
+      "jurisdiction": "State",
+      "kb_category": "state_tax",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "State premium tax returns and prepayments",
+      "output_category": "tax",
+      "owner_role": "Tax",
+      "prep_class": "Track only",
+      "recipient": "State departments of insurance / revenue",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State premium tax statutes (state-specific; verify)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "NFIP bureau / WYO systems",
+      "citation": "44 CFR Part 62, App. A (WYO Arrangement); NFIP Transaction Record Reporting and Processing (TRRP) Plan",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "NFIP Write-Your-Own: financial and transaction reporting",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Monthly (deadlines per TRRP Plan - verify)",
+      "id": "FED-WYO",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_programs",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "NFIP Write-Your-Own: financial and transaction reporting",
+      "output_category": "federal",
+      "owner_role": "Claims Operations",
+      "prep_class": "Track only",
+      "recipient": "FEMA / NFIP Bureau",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "participates_wyo",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "44 CFR Part 62, App. A (WYO Arrangement); NFIP Transaction Record Reporting and Processing (TRRP) Plan",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Section 111 COBSW",
+      "citation": "42 U.S.C. s. 1395y(b)(8); CMS Section 111 NGHP User Guide",
+      "confidence": "medium",
+      "deadline": null,
+      "description": "Medicare Section 111 mandatory reporting (RRE)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "text": "Quarterly file submission in the window assigned to the RRE - verify with the CMS COBSW schedule",
+        "type": "no_nominal_date"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Quarterly",
+      "id": "FED-S111",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_programs",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Medicare Section 111 mandatory reporting (RRE)",
+      "output_category": "federal",
+      "owner_role": "Claims Operations",
+      "prep_class": "Track only",
+      "recipient": "CMS Benefits Coordination & Recovery Center",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "participates_section111",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "42 U.S.C. s. 1395y(b)(8); CMS Section 111 NGHP User Guide",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "RMA systems",
+      "citation": "7 CFR Part 400; Standard Reinsurance Agreement",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Federal crop insurance reporting (FCIC SRA)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Per SRA schedule",
+      "id": "FED-CROP",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_programs",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Federal crop insurance reporting (FCIC SRA)",
+      "output_category": "federal",
+      "owner_role": "Claims Operations",
+      "prep_class": "Track only",
+      "recipient": "USDA Risk Management Agency",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "participates_crop",
+        "op": "true",
+        "value": null
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "7 CFR Part 400; Standard Reinsurance Agreement",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Treasury data call portal",
+      "citation": "Terrorism Risk Insurance Act of 2002, as amended; 31 CFR Part 50",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Terrorism Risk Insurance Act data call / policyholder disclosures",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual data call (date set by Treasury each year) and policy disclosures",
+      "id": "FED-TRIA",
+      "jurisdiction": "Federal",
+      "kb_category": "federal_programs",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "federal",
+      "line": null,
+      "name": "Terrorism Risk Insurance Act data call / policyholder disclosures",
+      "output_category": "federal",
+      "owner_role": "Compliance",
+      "prep_class": "Track only",
+      "recipient": "U.S. Treasury (Federal Insurance Office)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "any": [
+          {
+            "fact": "has_line",
+            "op": "eq",
+            "value": "commercial_auto"
+          },
+          {
+            "fact": "has_line",
+            "op": "eq",
+            "value": "workers_comp"
+          },
+          {
+            "fact": "has_line",
+            "op": "eq",
+            "value": "commercial_multi_peril"
+          }
+        ]
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "Terrorism Risk Insurance Act of 2002, as amended; 31 CFR Part 50",
+        "jurisdiction_level": "federal",
+        "url": null
+      },
+      "state_scope": "none",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": "CLIMATE_SURVEY",
+      "channel": "NAIC survey platform",
+      "citation": "NAIC Climate Risk Disclosure Survey (participating states); threshold: $100M national premium",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "NAIC Climate Risk Disclosure Survey",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "dates": [
+          [
+            8,
+            31
+          ]
+        ],
+        "type": "fixed"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "FED-CLIMATE",
+      "jurisdiction": "NAIC model (state adoption varies)",
+      "kb_category": "federal_programs",
+      "kind": "recurring",
+      "last_verified": null,
+      "level": "naic_model",
+      "line": null,
+      "name": "NAIC Climate Risk Disclosure Survey",
+      "output_category": "financial",
+      "owner_role": "Chief Risk Officer",
+      "prep_class": "Track only",
+      "recipient": "Participating state insurance departments via NAIC",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "size": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": {
+        "basis_year_rule": "latest_filed_fy",
+        "comparator": "gte",
+        "level": "entity",
+        "premium_definition": "Prior-year national direct written premium (verify definition)",
+        "threshold_usd": 100000000
+      },
+      "source": {
+        "citation": "NAIC Climate Risk Disclosure Survey (participating states); threshold: $100M national premium",
+        "jurisdiction_level": "naic_model",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": "Participating states, threshold and date must be confirmed against the current NAIC survey notice.",
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "SERFF",
+      "citation": "State rate and form filing statutes by line (prior-approval / file-and-use varies by state and line)",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Rate and form filings (SERFF)",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Before use / on change",
+      "id": "LS-RATEFORM",
+      "jurisdiction": "State",
+      "kb_category": "state_line_specific",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "state",
+      "line": null,
+      "name": "Rate and form filings (SERFF)",
+      "output_category": "line-specific",
+      "owner_role": "Product / Filings",
+      "prep_class": "Track only",
+      "recipient": "State insurance departments",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "always": true
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State rate and form filing statutes by line (prior-approval / file-and-use varies by state and line)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "IAIABC EDI / state portal",
+      "citation": "State workers' compensation statutes and regulations (deadlines vary)",
+      "confidence": "verify",
+      "deadline": "State-specific (commonly 7-14 days; verify per state)",
+      "description": "Workers' compensation First Report of Injury",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "event"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Annual",
+      "id": "LS-FROI",
+      "jurisdiction": "State",
+      "kb_category": "state_line_specific",
+      "kind": "event",
+      "last_verified": null,
+      "level": "state",
+      "line": "workers_comp",
+      "name": "Workers' compensation First Report of Injury",
+      "output_category": "line-specific",
+      "owner_role": "Claims Operations",
+      "prep_class": "Track only",
+      "recipient": "State workers' compensation agencies",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "has_line",
+        "op": "eq",
+        "value": "workers_comp"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "State workers' compensation statutes and regulations (deadlines vary)",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed_with_line:workers_comp",
+      "superseded_in_states": {},
+      "trigger": "Notice or knowledge of a work-related injury claim",
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "adoption": null,
+      "channel": "Bureau EDI",
+      "citation": "NCCI Statistical Plan; independent bureau plans (e.g., state-specific) - verify bureau by state",
+      "confidence": "verify",
+      "deadline": null,
+      "description": "Workers' compensation unit statistical reports",
+      "drafted_on": "2026-11-20",
+      "due": {
+        "type": "ongoing"
+      },
+      "effective_from": null,
+      "effective_to": null,
+      "frequency": "Per policy: 18-, 30-, 42-month reports (verify)",
+      "id": "LS-WC-STAT",
+      "jurisdiction": "State",
+      "kb_category": "state_line_specific",
+      "kind": "ongoing",
+      "last_verified": null,
+      "level": "state",
+      "line": "workers_comp",
+      "name": "Workers' compensation unit statistical reports",
+      "output_category": "line-specific",
+      "owner_role": "Chief Actuary",
+      "prep_class": "Track only",
+      "recipient": "State rating bureaus (NCCI or independent bureau)",
+      "review": {
+        "evidence": null,
+        "reviewed_on": null,
+        "reviewer": null,
+        "status": "draft"
+      },
+      "rollover": false,
+      "rollover_policy": null,
+      "rule": {
+        "fact": "has_line",
+        "op": "eq",
+        "value": "workers_comp"
+      },
+      "scopes": [
+        "lead"
+      ],
+      "size_trigger": null,
+      "source": {
+        "citation": "NCCI Statistical Plan; independent bureau plans (e.g., state-specific) - verify bureau by state",
+        "jurisdiction_level": "state",
+        "url": null
+      },
+      "state_scope": "licensed_with_line:workers_comp",
+      "superseded_in_states": {},
+      "trigger": null,
+      "verifier": "DRAFT - unreviewed (SME sign-off pending, KB-6)",
+      "verify_note": null,
+      "version": 1,
+      "version_history": [
+        {
+          "author": "developer",
+          "change": "initial draft (developer-authored, not SME-reviewed)",
+          "date": "2026-11-20",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "change": "effective/verified dates cleared (were placeholders); review workflow added; adoption moved to adoption.json",
+      "date": "2026-11-20",
+      "version": "0.2.0-draft"
+    }
+  ],
+  "kb_date": "2026-11-20",
+  "kb_version": "0.2.0-draft",
+  "release_approved_by": null,
+  "stale_after_days": 365,
+  "status": "DRAFT - not approved by a named reviewer (KB-6)"
+}

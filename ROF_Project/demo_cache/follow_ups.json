@@ -1,0 +1,74 @@
+[
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-15c8ca46",
+    "field": "lines_authorized",
+    "id": "Q-66fc98",
+    "reason": "discrepancy",
+    "text": "Is commercial_auto authorized in MI?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-e820cbbc",
+    "field": "holdings_domicile",
+    "id": "Q-6f1eb0",
+    "reason": "discrepancy",
+    "text": "Which value is correct for 'holdings_domicile'?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-156858a3",
+    "field": "mga_program",
+    "id": "Q-4397dc",
+    "reason": "discrepancy",
+    "text": "Does the MGA/program business change market conduct reporting?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-4c324c13",
+    "field": "entity_type",
+    "id": "Q-82181b",
+    "reason": "discrepancy",
+    "text": "Legal: confirm the control structure (mutual holding company, stock parent, or other)."
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-7f6b2252",
+    "field": "lines_authorized",
+    "id": "Q-8697d8",
+    "reason": "discrepancy",
+    "text": "What lines does 'CPP' authorize in MI?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-5e3b4446",
+    "field": "rrg_separate_filer",
+    "id": "Q-501136",
+    "reason": "discrepancy",
+    "text": "Does Lakeshore Contractors Risk Retention Group, Inc. file its own regulatory calendar items (yes/no)?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-549ce47b",
+    "field": null,
+    "id": "Q-a87524",
+    "reason": "discrepancy",
+    "text": "Which state sent the market conduct data call?"
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-a040fc15",
+    "field": "premium",
+    "id": "Q-e569ab",
+    "reason": "discrepancy",
+    "text": "Please provide the commercial_auto split (commercial_auto_liability / commercial_auto_physical_damage) by state."
+  },
+  {
+    "answer_type": "text",
+    "discrepancy_id": "DSC-1a8be7c4",
+    "field": "group_premium",
+    "id": "Q-4c3e56",
+    "reason": "discrepancy",
+    "text": "What amount and unit does '$890-ish' mean for group_premium?"
+  }
+]

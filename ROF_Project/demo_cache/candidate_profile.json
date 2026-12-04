@@ -1,0 +1,2295 @@
+{
+  "affiliate_match_suggestions": [],
+  "affiliates": [
+    {
+      "control_basis": "Management agreement",
+      "domicile": "VT",
+      "dwp": 42000000,
+      "email_claims": {
+        "domicile": "VT",
+        "dwp": 42000000,
+        "registered_states": [
+          "OH",
+          "IN",
+          "KY",
+          "PA",
+          "MI"
+        ]
+      },
+      "entity_id": "E3",
+      "entity_type": "rrg",
+      "files_own_annual_statement": true,
+      "key": "lakeshore",
+      "lines": [
+        "commercial_auto",
+        "other_liability"
+      ],
+      "match_methods": [
+        {
+          "method": "naic_code",
+          "source": "org_chart"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "normalized_name",
+          "source": "rrg_tracker"
+        },
+        {
+          "method": "unique_token_subset+domicile",
+          "source": "email"
+        }
+      ],
+      "naic_company_code": "SYN-00002",
+      "name": "Lakeshore Contractors Risk Retention Group, Inc.",
+      "registered_states": [
+        "IN",
+        "KY",
+        "MI",
+        "OH",
+        "PA"
+      ],
+      "registrations": [
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 0,
+            "dwp_other_liability_occurrence": 0,
+            "dwp_state_total": 0
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 2,
+          "state": "VT",
+          "status": "active",
+          "type": "Charter (domestic)"
+        },
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 4000000,
+            "dwp_other_liability_occurrence": 10000000,
+            "dwp_state_total": 14000000
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 3,
+          "state": "OH",
+          "status": "active",
+          "type": "Registered RRG (non-domiciliary)"
+        },
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 2000000,
+            "dwp_other_liability_occurrence": 5000000,
+            "dwp_state_total": 7000000
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 4,
+          "state": "IN",
+          "status": "active",
+          "type": "Registered RRG (non-domiciliary)"
+        },
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 2000000,
+            "dwp_other_liability_occurrence": 4000000,
+            "dwp_state_total": 6000000
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 5,
+          "state": "KY",
+          "status": "active",
+          "type": "Registered RRG (non-domiciliary)"
+        },
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 2000000,
+            "dwp_other_liability_occurrence": 7000000,
+            "dwp_state_total": 9000000
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 6,
+          "state": "PA",
+          "status": "active",
+          "type": "Registered RRG (non-domiciliary)"
+        },
+        {
+          "dwp": {
+            "dwp_commercial_auto_liability": 2000000,
+            "dwp_other_liability_occurrence": 4000000,
+            "dwp_state_total": 6000000
+          },
+          "lines": [
+            "commercial_auto",
+            "other_liability"
+          ],
+          "row": 7,
+          "state": "MI",
+          "status": "active",
+          "type": "Registered RRG (non-domiciliary)"
+        }
+      ],
+      "relationship": "Affiliate",
+      "separate_filer": null,
+      "sources": [
+        {
+          "document": "legal_roster",
+          "locator": "row 4"
+        },
+        {
+          "document": "org_chart",
+          "locator": "line 8"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 2"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 3"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 4"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 5"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 6"
+        },
+        {
+          "document": "rrg_tracker",
+          "locator": "row 7"
+        },
+        {
+          "document": "email",
+          "locator": "with Lakeshore, our RRG in Vermont - con"
+        }
+      ],
+      "tracker_dwp": 42000000
+    }
+  ],
+  "currency": "USD",
+  "data_classification": "SYNTHETIC-DEMO",
+  "discrepancies": [
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D13",
+      "fields": [
+        "lines_authorized"
+      ],
+      "id": "DSC-15c8ca46",
+      "kind": "LICENSE_VS_PREMIUM_LINE",
+      "message": "Licensing matrix lists 'HO MP; CPP; WC' for MI; label(s) ['CPP'] are ambiguous and were not mapped. Finance extract shows commercial_auto premium 15,000,000.",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "Licensing to confirm authorized lines",
+        "value": null
+      },
+      "question": "Is commercial_auto authorized in MI?",
+      "resolution": null,
+      "scope": "MI",
+      "severity": "high",
+      "sources": [
+        {
+          "document": "01_licensing_matrix.csv",
+          "locator": "row 6",
+          "value": "HO MP; CPP; WC"
+        },
+        {
+          "document": "02_dwp_by_state_line_FY2025.csv",
+          "locator": "row 6",
+          "value": {
+            "commercial_auto": 15000000
+          }
+        }
+      ],
+      "status": "open",
+      "title": "MI: premium in commercial_auto but the licensing matrix does not clearly authorize it"
+    },
+    {
+      "affects": [
+        "holdings_domicile"
+      ],
+      "blocking": true,
+      "code": "D1",
+      "fields": [
+        "holdings_domicile"
+      ],
+      "id": "DSC-e820cbbc",
+      "kind": "FIELD_CONFLICT",
+      "message": "3 source statements for 'holdings_domicile' do not agree. Nothing was auto-corrected.",
+      "proposed": {
+        "action": "accept",
+        "rationale": "highest-precedence exact value (RC-4)",
+        "value": "OH"
+      },
+      "question": "Which value is correct for 'holdings_domicile'?",
+      "resolution": null,
+      "scope": null,
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "03_legal_entity_roster.csv",
+          "locator": "row 3 domicile",
+          "note": "rank 2, exact",
+          "value": "OH"
+        },
+        {
+          "document": "04_org_chart_schedule_Y_style.txt",
+          "locator": "line 4",
+          "note": "rank 2, exact",
+          "value": "OH"
+        },
+        {
+          "document": "07_cco_request_email.txt",
+          "locator": "sentence: \"Holdings is the parent - I think it's a Delaware company but...\"",
+          "note": "approximate",
+          "value": "DE"
+        }
+      ],
+      "status": "open",
+      "title": "Sources disagree on 'holdings_domicile'"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D10",
+      "fields": [
+        "mga_program"
+      ],
+      "id": "DSC-156858a3",
+      "kind": "MGA_PROGRAM",
+      "message": "Share: <5%. Review flag for market conduct; no determination is made.",
+      "proposed": {
+        "action": "accept",
+        "rationale": "review only",
+        "value": null
+      },
+      "question": "Does the MGA/program business change market conduct reporting?",
+      "resolution": null,
+      "scope": null,
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "06_compliance_intake_questionnaire.txt",
+          "locator": "line 16 (B3)",
+          "value": "<5%"
+        }
+      ],
+      "status": "open",
+      "title": "MGA / program business stated"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D11",
+      "fields": [
+        "entity_type"
+      ],
+      "id": "DSC-4c324c13",
+      "kind": "CONTROL_BASIS",
+      "message": "Roster shows a mutual insurer ('Alder Ridge Mutual Insurance Company') with parent 'Alder Ridge Holdings, Inc.'. Roster control basis: Policyholder-owned; relationship to Holdings per Form B (Legal to confirm). Legal to confirm the control basis.",
+      "proposed": {
+        "action": "accept",
+        "rationale": "review flag only",
+        "value": null
+      },
+      "question": "Legal: confirm the control structure (mutual holding company, stock parent, or other).",
+      "resolution": null,
+      "scope": null,
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "03_legal_entity_roster.csv",
+          "locator": "row 2",
+          "value": "Policyholder-owned; relationship to Holdings per Form B (Legal to confirm)"
+        },
+        {
+          "document": "03_legal_entity_roster.csv",
+          "locator": "row 3",
+          "value": "Ultimate controlling person"
+        }
+      ],
+      "status": "open",
+      "title": "Mutual company with a stock-style parent"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D13",
+      "fields": [
+        "lines_authorized"
+      ],
+      "id": "DSC-7f6b2252",
+      "kind": "AMBIGUOUS_LABEL",
+      "message": "CPP (Commercial Package Policy) bundles several commercial lines and does not map to exactly one annual-statement line. It was not mapped to a line (EX-6).",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "never guess an ambiguous label",
+        "value": null
+      },
+      "question": "What lines does 'CPP' authorize in MI?",
+      "resolution": null,
+      "scope": null,
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "01_licensing_matrix.csv",
+          "locator": "row 6",
+          "value": "CPP"
+        }
+      ],
+      "status": "open",
+      "title": "Ambiguous label 'CPP' (MI)"
+    },
+    {
+      "affects": [
+        "scope_rrg"
+      ],
+      "blocking": false,
+      "code": "D4",
+      "fields": [
+        "rrg_separate_filer"
+      ],
+      "id": "DSC-5e3b4446",
+      "kind": "SEPARATE_FILER_UNKNOWN",
+      "message": "Stated as TBD / unsure. The RRG calendar scope is shown as pending and its obligations stay 'Insufficient information' (FR-2).",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "do not assume",
+        "value": null
+      },
+      "question": "Does Lakeshore Contractors Risk Retention Group, Inc. file its own regulatory calendar items (yes/no)?",
+      "resolution": null,
+      "scope": "Lakeshore Contractors Risk Retention Group, Inc.",
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "06_compliance_intake_questionnaire.txt",
+          "locator": "line 34 (D6)",
+          "value": "TBD - confirm with RRG manager"
+        }
+      ],
+      "status": "open",
+      "title": "Lakeshore Contractors Risk Retention Group, Inc.: separate-filer status unknown"
+    },
+    {
+      "affects": [
+        "open_item:market_conduct_data_call"
+      ],
+      "blocking": false,
+      "code": "D9",
+      "fields": [],
+      "id": "DSC-549ce47b",
+      "kind": "OPEN_ITEM",
+      "message": "Related obligations are set to 'Insufficient information' until the state is identified (RC-7).",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "never guess",
+        "value": null
+      },
+      "question": "Which state sent the market conduct data call?",
+      "resolution": null,
+      "scope": null,
+      "severity": "medium",
+      "sources": [
+        {
+          "document": "07_cco_request_email.txt",
+          "locator": "sentence: \"Also - we got a note from a state about market conduct data \"",
+          "value": "Also - we got a note from a state about market conduct data call last year, not sure which state."
+        }
+      ],
+      "status": "open",
+      "title": "Market conduct data call from an unknown state"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D12",
+      "fields": [
+        "premium"
+      ],
+      "id": "DSC-a040fc15",
+      "kind": "COMBINED_LINE",
+      "message": "Line-level thresholds that depend on the split cannot be tested precisely; the combined figure is used and the result is marked for review.",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "finance to provide split",
+        "value": null
+      },
+      "question": "Please provide the commercial_auto split (commercial_auto_liability / commercial_auto_physical_damage) by state.",
+      "resolution": null,
+      "scope": null,
+      "severity": "low",
+      "sources": [
+        {
+          "document": "02_dwp_by_state_line_FY2025.csv",
+          "locator": "column commercial_auto",
+          "value": null
+        }
+      ],
+      "status": "open",
+      "title": "commercial_auto premium is reported combined (commercial_auto_liability + commercial_auto_physical_damage)"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D2",
+      "fields": [
+        "group_premium"
+      ],
+      "id": "DSC-1a8be7c4",
+      "kind": "AMBIGUOUS_UNIT",
+      "message": "no unit stated for '$890'. The raw statement is kept as a lower-confidence note; no value was derived from it. Suggested reading (NOT applied): 890,000,000. It does not block the run.",
+      "proposed": {
+        "action": "unknown",
+        "rationale": "never infer a unit; confirm with the author",
+        "value": null
+      },
+      "question": "What amount and unit does '$890-ish' mean for group_premium?",
+      "resolution": null,
+      "scope": null,
+      "severity": "low",
+      "sources": [
+        {
+          "document": "07_cco_request_email.txt",
+          "locator": "sentence: \"Group is \"$890-ish\" with Lakeshore, our RRG in Vermont - con...\"",
+          "value": "$890-ish"
+        }
+      ],
+      "status": "open",
+      "title": "'$890-ish' for 'group_premium' has no usable unit"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D5",
+      "fields": [
+        "runoff"
+      ],
+      "id": "DSC-8eb3a4a2",
+      "kind": "RUNOFF",
+      "message": "Stays in scope with a review flag (RC-8). License stated to remain active until runoff completes.",
+      "proposed": null,
+      "question": null,
+      "resolution": null,
+      "scope": "GA",
+      "severity": "low",
+      "sources": [
+        {
+          "document": "06_compliance_intake_questionnaire.txt",
+          "locator": "Section E",
+          "value": "GA homeowners is in non-renewal runoff"
+        }
+      ],
+      "status": "info",
+      "title": "GA homeowners is in runoff"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "OPEN_ITEM",
+      "fields": [],
+      "id": "DSC-8056b207",
+      "kind": "OPEN_ITEM",
+      "message": "Does the MGA program change anything for market conduct reporting?",
+      "proposed": null,
+      "question": null,
+      "resolution": null,
+      "scope": null,
+      "severity": "low",
+      "sources": [
+        {
+          "document": "06_compliance_intake_questionnaire.txt",
+          "locator": "Section E",
+          "value": "Need to confirm whether the MGA program changes anything for market conduct reporting."
+        }
+      ],
+      "status": "info",
+      "title": "Open question: does the MGA program change market conduct reporting?"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D3",
+      "fields": [
+        "premium_basis_year",
+        "reporting_year_premium_estimate"
+      ],
+      "id": "DSC-0436739e",
+      "kind": "BASIS_YEAR",
+      "message": "KB size-trigger rules use 'latest filed fiscal year' (KB-8), so FY2025 filed premium is used. A hedged estimate (875,500,000) exists and is never used for size triggers.",
+      "proposed": {
+        "action": "accept",
+        "rationale": "KB rule fixes the basis year to the latest filed fiscal year",
+        "value": 2025
+      },
+      "question": "Confirm that FY2025 filed premium is the basis year to test thresholds against.",
+      "resolution": null,
+      "scope": null,
+      "severity": "info",
+      "sources": [
+        {
+          "document": "07_cco_request_email.txt",
+          "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+          "value": 875500000
+        },
+        {
+          "document": "02_dwp_by_state_line_FY2025.csv",
+          "locator": "column fiscal_year",
+          "value": 2025
+        },
+        {
+          "document": "03_legal_entity_roster.csv",
+          "locator": "header dwp_fy2025_usd",
+          "value": 2025
+        },
+        {
+          "document": "07_cco_request_email.txt",
+          "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+          "value": 2025
+        }
+      ],
+      "status": "info",
+      "title": "Premium basis year is FY2025; a reporting-year estimate was also given"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "D8",
+      "fields": [],
+      "id": "DSC-7f0d431b",
+      "kind": "LICENSE_RENEWAL_PENDING",
+      "message": "KY stays licensed (status 'Active - renewal pending'); renewal due 2026-12-31.",
+      "proposed": null,
+      "question": null,
+      "resolution": null,
+      "scope": "KY",
+      "severity": "info",
+      "sources": [
+        {
+          "document": "01_licensing_matrix.csv",
+          "locator": "row 4",
+          "value": "Active - renewal pending"
+        }
+      ],
+      "status": "info",
+      "title": "KY: license renewal pending"
+    },
+    {
+      "affects": [],
+      "blocking": false,
+      "code": "DRAFT_SOURCE",
+      "fields": [],
+      "id": "DSC-c77279ad",
+      "kind": "DRAFT_SOURCE",
+      "message": "Org chart is marked DRAFT; values treated as unconfirmed corroboration",
+      "proposed": null,
+      "question": null,
+      "resolution": null,
+      "scope": null,
+      "severity": "info",
+      "sources": [
+        {
+          "document": "04_org_chart_schedule_Y_style.txt",
+          "locator": "header",
+          "value": null
+        }
+      ],
+      "status": "info",
+      "title": "Source marked DRAFT"
+    }
+  ],
+  "entities": [
+    {
+      "control_basis": "Policyholder-owned; relationship to Holdings per Form B (Legal to confirm)",
+      "domicile": "OH",
+      "dwp": 850000000,
+      "entity_id": "E1",
+      "entity_type": "mutual",
+      "entity_type_raw": "Mutual P&C",
+      "fein": "00-0000001",
+      "files_own_annual_statement": true,
+      "legal_name": "Alder Ridge Mutual Insurance Company",
+      "naic_company_code": "SYN-00001",
+      "naic_group_code": "SYN-0100",
+      "relationship": "Lead insurer",
+      "row": 2,
+      "sec_registrant": false
+    },
+    {
+      "control_basis": "Parent",
+      "domicile": "OH",
+      "dwp": 0,
+      "entity_id": "E2",
+      "entity_type": "holding_company",
+      "entity_type_raw": "Non-insurer holding company",
+      "fein": "00-0000002",
+      "files_own_annual_statement": false,
+      "legal_name": "Alder Ridge Holdings, Inc.",
+      "naic_company_code": null,
+      "naic_group_code": null,
+      "relationship": "Ultimate controlling person",
+      "row": 3,
+      "sec_registrant": false
+    },
+    {
+      "control_basis": "Management agreement",
+      "domicile": "VT",
+      "dwp": 42000000,
+      "entity_id": "E3",
+      "entity_type": "rrg",
+      "entity_type_raw": "RRG",
+      "fein": "00-0000003",
+      "files_own_annual_statement": true,
+      "legal_name": "Lakeshore Contractors Risk Retention Group, Inc.",
+      "naic_company_code": "SYN-00002",
+      "naic_group_code": "SYN-0100",
+      "relationship": "Affiliate",
+      "row": 4,
+      "sec_registrant": false
+    }
+  ],
+  "extraction": {
+    "backend": "rule-based",
+    "kb_version": "0.2.0-draft",
+    "model": null,
+    "prompt_version": "extract-v2",
+    "temperature": 0
+  },
+  "fields": {
+    "assumed_premium": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": null,
+      "provenance": [],
+      "status": "missing",
+      "value": null
+    },
+    "attested_nydfs_500": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 26,
+          "locator": "line 26 (C7)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Yes, per NY license",
+          "raw": "Yes, per NY license",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": true
+    },
+    "domiciliary_state": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "domicile",
+          "locator": "row 2 domicile",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "OH",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "column": "domestic_or_foreign",
+          "locator": "row 2 domestic_or_foreign",
+          "method": "parser",
+          "precedence_rank": 3,
+          "precision": "exact",
+          "raw": "OH",
+          "row": 2,
+          "source_document": "01_licensing_matrix.csv",
+          "source_type": "licensing_matrix"
+        },
+        {
+          "line": 8,
+          "locator": "line 8 (A3)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Ohio",
+          "raw": "Ohio",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 11,
+          "locator": "sentence: \"Quick facts: we're Alder Ridge Mutual, Ohio mutual, P&C....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "Ohio",
+          "raw": "Ohio",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": "OH"
+    },
+    "employees": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "note": "only hedged/low-precedence evidence; used as uncertain, listed for confirmation (RC-6)",
+      "precision": "approximate",
+      "provenance": [
+        {
+          "line": 10,
+          "locator": "line 10 (A5)",
+          "method": "rule",
+          "precedence_rank": 104,
+          "precision": "approximate",
+          "quote": "1,150",
+          "raw": "1,150",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "approximate",
+      "value": "1,150"
+    },
+    "entity_type": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "entity_type",
+          "locator": "row 2 entity_type",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "Mutual P&C",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 7,
+          "locator": "line 7 (A2)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Mutual",
+          "raw": "Mutual",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 11,
+          "locator": "sentence: \"Quick facts: we're Alder Ridge Mutual, Ohio mutual, P&C....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "mutual",
+          "raw": "mutual",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "normalized",
+      "value": "mutual"
+    },
+    "fiscal_year_end": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 9,
+          "locator": "line 9 (A4)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "December 31",
+          "raw": "December 31",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": "December 31"
+    },
+    "group_affiliation": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "locator": "3 entities with group codes",
+          "method": "derived",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": null,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 29,
+          "locator": "line 29 (D1)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Yes",
+          "raw": "Yes",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": true
+    },
+    "group_name": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 1,
+          "locator": "title line",
+          "method": "rule",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "quote": "ALDER RIDGE INSURANCE GROUP",
+          "raw": "ALDER RIDGE INSURANCE GROUP",
+          "source_document": "04_org_chart_schedule_Y_style.txt",
+          "source_type": "org_chart"
+        },
+        {
+          "line": 30,
+          "locator": "line 30 (D2)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Alder Ridge Insurance Group",
+          "raw": "Alder Ridge Insurance Group",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": "Alder Ridge Insurance Group"
+    },
+    "group_premium": {
+      "alternatives": [
+        {
+          "locator": "sentence: \"Group is \"$890-ish\" with Lakeshore, our RRG in Vermont - con...\"",
+          "method": "rule",
+          "precision": "unresolved",
+          "raw": "$890-ish",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email",
+          "unresolved": {
+            "hedged": true,
+            "high": null,
+            "kind": "single",
+            "low": null,
+            "reason": "no unit stated for '$890'",
+            "suggestion": 890000000
+          },
+          "value": null
+        }
+      ],
+      "discrepancy_ids": [
+        "DSC-1a8be7c4"
+      ],
+      "precision": "exact",
+      "provenance": [
+        {
+          "locator": "sum of dwp_fy2025_usd rows 2-4",
+          "method": "derived",
+          "note": "derived: sum of entity premium",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": null,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 33,
+          "locator": "line 33 (D5)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "$892,000,000",
+          "raw": "$892,000,000",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": 892000000
+    },
+    "holdings_domicile": {
+      "alternatives": [
+        {
+          "locator": "sentence: \"Holdings is the parent - I think it's a Delaware company but...\"",
+          "method": "rule",
+          "precision": "approximate",
+          "raw": "I think it's a Delaware company",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email",
+          "value": "DE"
+        }
+      ],
+      "discrepancy_ids": [
+        "DSC-e820cbbc"
+      ],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "domicile",
+          "locator": "row 3 domicile",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "OH",
+          "row": 3,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 4,
+          "locator": "line 4",
+          "method": "rule",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "quote": "(OH)",
+          "raw": "(OH)",
+          "source_document": "04_org_chart_schedule_Y_style.txt",
+          "source_type": "org_chart"
+        }
+      ],
+      "status": "conflicted",
+      "value": "OH"
+    },
+    "holdings_fein": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "fein",
+          "locator": "row 3 fein",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "00-0000002",
+          "row": 3,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        }
+      ],
+      "status": "extracted",
+      "value": "00-0000002"
+    },
+    "holdings_name": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "legal_name",
+          "locator": "row 3 legal_name",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "Alder Ridge Holdings, Inc.",
+          "row": 3,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 4,
+          "locator": "line 4",
+          "method": "rule",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "quote": "Alder Ridge Holdings, Inc.",
+          "raw": "Alder Ridge Holdings, Inc.",
+          "source_document": "04_org_chart_schedule_Y_style.txt",
+          "source_type": "org_chart"
+        },
+        {
+          "line": 31,
+          "locator": "line 31 (D3)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Alder Ridge Holdings, Inc.",
+          "raw": "Alder Ridge Holdings, Inc.",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": "Alder Ridge Holdings, Inc."
+    },
+    "legal_entity_name": {
+      "alternatives": [
+        {
+          "locator": "sentence: \"Quick facts: we're Alder Ridge Mutual, Ohio mutual, P&C....\"",
+          "method": "rule",
+          "precision": "informal",
+          "raw": "Alder Ridge Mutual",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email",
+          "value": "Alder Ridge Mutual"
+        }
+      ],
+      "discrepancy_ids": [],
+      "note": "approximate statements agree within tolerance; kept as lower-confidence alternatives (EX-8)",
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "legal_name",
+          "locator": "row 2 legal_name",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "Alder Ridge Mutual Insurance Company",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 6,
+          "locator": "line 6 (A1)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Alder Ridge Mutual Insurance Company",
+          "raw": "Alder Ridge Mutual Insurance Company",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": "Alder Ridge Mutual Insurance Company"
+    },
+    "licensed_states": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "locator": "rows 2-13 (status in ['active', 'active_renewal_pending'])",
+          "method": "parser",
+          "precedence_rank": 3,
+          "precision": "exact",
+          "raw": null,
+          "source_document": "01_licensing_matrix.csv",
+          "source_type": "licensing_matrix"
+        },
+        {
+          "line": 11,
+          "locator": "sentence: \"Licensed in OH, IN, KY, PA, MI, WV, IL, TN, GA, NC, FL and N...\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "OH, IN, KY, PA, MI, WV, IL, TN, GA, NC, FL and NY",
+          "raw": "OH, IN, KY, PA, MI, WV, IL, TN, GA, NC, FL and NY",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "normalized",
+      "value": [
+        "FL",
+        "GA",
+        "IL",
+        "IN",
+        "KY",
+        "MI",
+        "NC",
+        "NY",
+        "OH",
+        "PA",
+        "TN",
+        "WV"
+      ]
+    },
+    "lines_of_business": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "locator": "columns with premium > 0",
+          "method": "parser",
+          "precedence_rank": 1,
+          "precision": "exact",
+          "raw": null,
+          "source_document": "02_dwp_by_state_line_FY2025.csv",
+          "source_type": "dwp_extract"
+        },
+        {
+          "line": 14,
+          "locator": "line 14 (B1)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Homeowners; Commercial Auto; Workers' Comp",
+          "raw": "Homeowners; Commercial Auto; Workers' Comp",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 12,
+          "locator": "sentence: \"We write homeowners, commercial auto and WC....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "homeowners, commercial auto and WC",
+          "raw": "homeowners, commercial auto and WC",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "normalized",
+      "value": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ]
+    },
+    "medicare_rre_id": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 25,
+          "locator": "line 25 (C6)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "RRE ID SYN-RRE-77120",
+          "raw": "RRE ID SYN-RRE-77120",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": "SYN-RRE-77120"
+    },
+    "mga_program": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 16,
+          "locator": "line 16 (B3)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Yes - small commercial auto program (<5% of premium)",
+          "raw": "Yes - small commercial auto program (<5% of premium)",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": true
+    },
+    "mga_share": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "note": "only hedged/low-precedence evidence; used as uncertain, listed for confirmation (RC-6)",
+      "precision": "approximate",
+      "provenance": [
+        {
+          "line": 16,
+          "locator": "line 16 (B3)",
+          "method": "rule",
+          "precedence_rank": 104,
+          "precision": "approximate",
+          "quote": "<5%",
+          "raw": "<5%",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "approximate",
+      "value": "<5%"
+    },
+    "naic_company_code": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "naic_company_code",
+          "locator": "row 2 naic_company_code",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "SYN-00001",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        }
+      ],
+      "status": "extracted",
+      "value": "SYN-00001"
+    },
+    "naic_group_code": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "naic_group_code",
+          "locator": "row 2 naic_group_code",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "SYN-0100",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 12,
+          "locator": "line 12",
+          "method": "rule",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "quote": "Group NAIC code: SYN-0100",
+          "raw": "Group NAIC code: SYN-0100",
+          "source_document": "04_org_chart_schedule_Y_style.txt",
+          "source_type": "org_chart"
+        }
+      ],
+      "status": "extracted",
+      "value": "SYN-0100"
+    },
+    "participates_crop": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 37,
+          "locator": "Section E",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Crop answer confirmed \"No\"",
+          "raw": "Crop answer confirmed \"No\"",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 24,
+          "locator": "line 24 (C5)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "No",
+          "raw": "No",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": false
+    },
+    "participates_section111": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 25,
+          "locator": "line 25 (C6)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Yes - RRE ID SYN-RRE-77120",
+          "raw": "Yes - RRE ID SYN-RRE-77120",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 18,
+          "locator": "sentence: \"We do WYO flood and Section 111....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "Section 111",
+          "raw": "Section 111",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": true
+    },
+    "participates_wyo": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 23,
+          "locator": "line 23 (C4)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Yes",
+          "raw": "Yes",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 18,
+          "locator": "sentence: \"We do WYO flood and Section 111....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "WYO",
+          "raw": "WYO",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": true
+    },
+    "premium_basis_year": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "locator": "column fiscal_year",
+          "method": "parser",
+          "precedence_rank": 1,
+          "precision": "exact",
+          "raw": "2025",
+          "source_document": "02_dwp_by_state_line_FY2025.csv",
+          "source_type": "dwp_extract"
+        },
+        {
+          "locator": "header dwp_fy2025_usd",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "dwp_fy2025_usd",
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 13,
+          "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "FY25",
+          "raw": "FY25",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": 2025
+    },
+    "public_company": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "sec_registrant",
+          "locator": "row 2 sec_registrant",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "No",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 20,
+          "locator": "line 20 (C1)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "No",
+          "raw": "No",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 18,
+          "locator": "sentence: \"We are NOT public....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "We are NOT public",
+          "raw": "We are NOT public",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": false
+    },
+    "reporting_year": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 3,
+          "locator": "header Planning year",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "Planning year: 2027",
+          "raw": "Planning year: 2027",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 4,
+          "locator": "Subject",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "2027",
+          "raw": "2027",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": 2027
+    },
+    "reporting_year_premium_estimate": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "note": "only hedged/low-precedence evidence; used as uncertain, listed for confirmation (RC-6)",
+      "precision": "approximate",
+      "provenance": [
+        {
+          "line": 13,
+          "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+          "method": "rule",
+          "note": "derived: $850M x (1 +3%); hedged statement, never used for size triggers",
+          "precedence_rank": 105,
+          "precision": "approximate",
+          "quote": "3% higher",
+          "raw": "3% higher",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "approximate",
+      "value": 875500000
+    },
+    "rrg_separate_filer": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "note": "stated as unknown / TBD in the source; left null (EX-3)",
+      "precision": null,
+      "provenance": [
+        {
+          "line": 34,
+          "locator": "line 34 (D6)",
+          "method": "rule",
+          "precedence_rank": 0,
+          "precision": "unknown",
+          "quote": "TBD - confirm with RRG manager",
+          "raw": "TBD - confirm with RRG manager",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "missing",
+      "value": null
+    },
+    "total_dwp": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "column": "state_total",
+          "locator": "row 14 state_total (TOTAL row)",
+          "method": "parser",
+          "precedence_rank": 1,
+          "precision": "exact",
+          "raw": "850000000",
+          "row": 14,
+          "source_document": "02_dwp_by_state_line_FY2025.csv",
+          "source_type": "dwp_extract"
+        },
+        {
+          "column": "dwp_fy2025_usd",
+          "locator": "row 2 dwp_fy2025_usd",
+          "method": "parser",
+          "precedence_rank": 2,
+          "precision": "exact",
+          "raw": "850000000",
+          "row": 2,
+          "source_document": "03_legal_entity_roster.csv",
+          "source_type": "legal_roster"
+        },
+        {
+          "line": 13,
+          "locator": "sentence: \"FY25 DWP was $850M (that's the filed number, 2026 is trackin...\"",
+          "method": "rule",
+          "note": "stated as the filed number",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "$850M",
+          "raw": "$850M",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": 850000000
+    },
+    "writes_aml_products": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 22,
+          "locator": "line 22 (C3)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "No",
+          "raw": "No",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 18,
+          "locator": "sentence: \"No variable, no AML products....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "no AML",
+          "raw": "no AML",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": false
+    },
+    "writes_surplus_lines": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 15,
+          "locator": "line 15 (B2)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "No",
+          "raw": "No",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        }
+      ],
+      "status": "extracted",
+      "value": false
+    },
+    "writes_variable_products": {
+      "alternatives": [],
+      "discrepancy_ids": [],
+      "precision": "exact",
+      "provenance": [
+        {
+          "line": 21,
+          "locator": "line 21 (C2)",
+          "method": "rule",
+          "precedence_rank": 4,
+          "precision": "exact",
+          "quote": "No",
+          "raw": "No",
+          "source_document": "06_compliance_intake_questionnaire.txt",
+          "source_type": "questionnaire"
+        },
+        {
+          "line": 18,
+          "locator": "sentence: \"No variable, no AML products....\"",
+          "method": "rule",
+          "precedence_rank": 5,
+          "precision": "exact",
+          "quote": "No variable",
+          "raw": "No variable",
+          "source_document": "07_cco_request_email.txt",
+          "source_type": "email"
+        }
+      ],
+      "status": "extracted",
+      "value": false
+    }
+  },
+  "follow_ups": [
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-15c8ca46",
+      "field": "lines_authorized",
+      "id": "Q-66fc98",
+      "reason": "discrepancy",
+      "text": "Is commercial_auto authorized in MI?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-e820cbbc",
+      "field": "holdings_domicile",
+      "id": "Q-6f1eb0",
+      "reason": "discrepancy",
+      "text": "Which value is correct for 'holdings_domicile'?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-156858a3",
+      "field": "mga_program",
+      "id": "Q-4397dc",
+      "reason": "discrepancy",
+      "text": "Does the MGA/program business change market conduct reporting?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-4c324c13",
+      "field": "entity_type",
+      "id": "Q-82181b",
+      "reason": "discrepancy",
+      "text": "Legal: confirm the control structure (mutual holding company, stock parent, or other)."
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-7f6b2252",
+      "field": "lines_authorized",
+      "id": "Q-8697d8",
+      "reason": "discrepancy",
+      "text": "What lines does 'CPP' authorize in MI?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-5e3b4446",
+      "field": "rrg_separate_filer",
+      "id": "Q-501136",
+      "reason": "discrepancy",
+      "text": "Does Lakeshore Contractors Risk Retention Group, Inc. file its own regulatory calendar items (yes/no)?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-549ce47b",
+      "field": null,
+      "id": "Q-a87524",
+      "reason": "discrepancy",
+      "text": "Which state sent the market conduct data call?"
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-a040fc15",
+      "field": "premium",
+      "id": "Q-e569ab",
+      "reason": "discrepancy",
+      "text": "Please provide the commercial_auto split (commercial_auto_liability / commercial_auto_physical_damage) by state."
+    },
+    {
+      "answer_type": "text",
+      "discrepancy_id": "DSC-1a8be7c4",
+      "field": "group_premium",
+      "id": "Q-4c3e56",
+      "reason": "discrepancy",
+      "text": "What amount and unit does '$890-ish' mean for group_premium?"
+    }
+  ],
+  "intake": {
+    "injection_attempts": [],
+    "rejected_documents": [],
+    "rejected_files": [],
+    "rejected_values": [],
+    "unknown_types": [],
+    "warnings": [
+      {
+        "code": "SRC-5",
+        "message": "Documents carry different as-of dates: 04_org_chart_schedule_Y_style.txt=12/31/2025; 06_compliance_intake_questionnaire.txt=2026-11-12; 07_cco_request_email.txt=Mon, 16 Nov 2026 08:42"
+      }
+    ]
+  },
+  "licenses": [
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-OH-100234",
+      "domestic_or_foreign": "domestic",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners"
+      ],
+      "lines_raw": "HO MP; Comm Auto",
+      "renewal_due": "2027-06-30",
+      "row": 2,
+      "state": "OH",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-IN-204411",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-06-30",
+      "row": 3,
+      "state": "IN",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-KY-310872",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "Homeowners; Commercial Auto; Workers Comp",
+      "renewal_due": "2026-12-31",
+      "row": 4,
+      "state": "KY",
+      "status": "active_renewal_pending",
+      "status_raw": "Active - renewal pending",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-PA-402190",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-03-31",
+      "row": 5,
+      "state": "PA",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [
+        "CPP"
+      ],
+      "authority_number": "SYN-MI-518803",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; CPP; WC",
+      "renewal_due": "2027-06-30",
+      "row": 6,
+      "state": "MI",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-WV-606125",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; Workers Comp",
+      "renewal_due": "2027-06-30",
+      "row": 7,
+      "state": "WV",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-IL-713340",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-03-31",
+      "row": 8,
+      "state": "IL",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-TN-821567",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-04-30",
+      "row": 9,
+      "state": "TN",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-GA-934402",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-03-31",
+      "row": 10,
+      "state": "GA",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-NC-1045918",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-05-31",
+      "row": 11,
+      "state": "NC",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-FL-1150772",
+      "domestic_or_foreign": "foreign",
+      "license_type": "Certificate of Authority",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-03-01",
+      "row": 12,
+      "state": "FL",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    },
+    {
+      "ambiguous_labels": [],
+      "authority_number": "SYN-NY-1267310",
+      "domestic_or_foreign": "foreign",
+      "license_type": "License",
+      "lines_authorized": [
+        "commercial_auto",
+        "homeowners",
+        "workers_comp"
+      ],
+      "lines_raw": "HO MP; Comm Auto; WC",
+      "renewal_due": "2027-06-30",
+      "row": 13,
+      "state": "NY",
+      "status": "active",
+      "status_raw": "Active",
+      "unmapped_labels": []
+    }
+  ],
+  "notes": [],
+  "open_questions": [
+    {
+      "document": "07_cco_request_email.txt",
+      "locator": "sentence: \"I'm honestly not sure whether Lakeshore files its own stuff \"",
+      "raw": "I'm honestly not sure whether Lakeshore files its own stuff or the VT manager does all of it.",
+      "related_fields": [
+        "rrg_separate_filer"
+      ],
+      "text": "Email: unsure whether the RRG files its own items or the Vermont manager does. Confirm with the RRG manager.",
+      "topic": "rrg_separate_filer"
+    },
+    {
+      "document": "07_cco_request_email.txt",
+      "locator": "sentence: \"Also - we got a note from a state about market conduct data \"",
+      "raw": "Also - we got a note from a state about market conduct data call last year, not sure which state.",
+      "related_fields": [],
+      "text": "A state sent a market conduct data call, but the sender is not known. Which state?",
+      "topic": "market_conduct_data_call",
+      "year_hint": "last year"
+    },
+    {
+      "document": "06_compliance_intake_questionnaire.txt",
+      "locator": "line 34 (D6)",
+      "raw": "TBD - confirm with RRG manager",
+      "related_fields": [
+        "rrg_separate_filer"
+      ],
+      "text": "Questionnaire says filing responsibility for the RRG is 'TBD - confirm with RRG manager'. Does the RRG file its own regulatory items?",
+      "topic": "rrg_separate_filer"
+    },
+    {
+      "document": "06_compliance_intake_questionnaire.txt",
+      "locator": "Section E",
+      "raw": "Need to confirm whether the MGA program changes anything for market conduct reporting.",
+      "related_fields": [
+        "mga_program"
+      ],
+      "text": "Does the MGA program change anything for market conduct reporting?",
+      "topic": "mga_program_review"
+    }
+  ],
+  "org_notes": {
+    "affiliates_public": false,
+    "intercompany_pooling": false,
+    "last_form_b": "FY2024",
+    "status": "DRAFT"
+  },
+  "premium": {
+    "by_state": {
+      "FL": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 10000000,
+          "homeowners": 10000000,
+          "workers_comp": 25000000
+        },
+        "row": 12,
+        "state_total": 45000000
+      },
+      "GA": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 20000000,
+          "homeowners": 15000000,
+          "workers_comp": 30000000
+        },
+        "row": 10,
+        "state_total": 65000000
+      },
+      "IL": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 20000000,
+          "homeowners": 20000000,
+          "workers_comp": 35000000
+        },
+        "row": 8,
+        "state_total": 75000000
+      },
+      "IN": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 20000000,
+          "homeowners": 40000000,
+          "workers_comp": 35000000
+        },
+        "row": 3,
+        "state_total": 95000000
+      },
+      "KY": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 15000000,
+          "homeowners": 30000000,
+          "workers_comp": 30000000
+        },
+        "row": 4,
+        "state_total": 75000000
+      },
+      "MI": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 15000000,
+          "homeowners": 20000000,
+          "workers_comp": 30000000
+        },
+        "row": 6,
+        "state_total": 65000000
+      },
+      "NC": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 15000000,
+          "homeowners": 15000000,
+          "workers_comp": 25000000
+        },
+        "row": 11,
+        "state_total": 55000000
+      },
+      "NY": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 10000000,
+          "homeowners": 5000000,
+          "workers_comp": 0
+        },
+        "row": 13,
+        "state_total": 15000000
+      },
+      "OH": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 40000000,
+          "homeowners": 120000000,
+          "workers_comp": 0
+        },
+        "row": 2,
+        "state_total": 160000000
+      },
+      "PA": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 25000000,
+          "homeowners": 35000000,
+          "workers_comp": 45000000
+        },
+        "row": 5,
+        "state_total": 105000000
+      },
+      "TN": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 15000000,
+          "homeowners": 20000000,
+          "workers_comp": 30000000
+        },
+        "row": 9,
+        "state_total": 65000000
+      },
+      "WV": {
+        "fiscal_year": 2025,
+        "lines": {
+          "commercial_auto": 5000000,
+          "homeowners": 10000000,
+          "workers_comp": 15000000
+        },
+        "row": 7,
+        "state_total": 30000000
+      }
+    },
+    "fiscal_years": [
+      2025
+    ],
+    "line_columns": {
+      "commercial_auto": "commercial_auto",
+      "homeowners_mp": "homeowners",
+      "workers_comp": "workers_comp"
+    },
+    "scale_cue": false,
+    "scale_factor": 1,
+    "stated_totals": {
+      "fiscal_year": 2025,
+      "lines": {
+        "commercial_auto": 210000000,
+        "homeowners": 340000000,
+        "workers_comp": 300000000
+      },
+      "row": 14,
+      "state_total": 850000000
+    }
+  },
+  "profile_id": "PRF-79fcbf5505",
+  "profile_state": "candidate",
+  "profile_version": 1,
+  "runoff": [
+    {
+      "document": "06_compliance_intake_questionnaire.txt",
+      "license_stays_active": true,
+      "line": "homeowners",
+      "locator": "Section E",
+      "raw": "GA homeowners is in non-renewal runoff",
+      "state": "GA"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "as_of": null,
+      "detected_type": "licensing_matrix",
+      "detection": "headers contain ['license_type', 'lines_authorized', 'state', 'status']",
+      "injection_attempts": 0,
+      "name": "01_licensing_matrix.csv",
+      "sha256": "364bd81c226a625f3369128065144dafd7b2315e76ff68baf249514c3914af9c",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "detected_type": "dwp_extract",
+      "detection": "headers contain ['fiscal_year', 'state', 'state_total']",
+      "injection_attempts": 0,
+      "name": "02_dwp_by_state_line_FY2025.csv",
+      "sha256": "9c54daad16477f7fb8cbe1d923e14aae937a6ad42c569312fcb782651ff8134e",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "detected_type": "legal_roster",
+      "detection": "headers contain ['domicile', 'entity_id', 'entity_type', 'legal_name']",
+      "injection_attempts": 0,
+      "name": "03_legal_entity_roster.csv",
+      "sha256": "1f8ec2f0faac11438895a7ff6b9afd687654e75132e8b03de20ef7b90a72862d",
+      "usage": "used"
+    },
+    {
+      "as_of": "12/31/2025",
+      "detected_type": "org_chart",
+      "detection": "1 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "04_org_chart_schedule_Y_style.txt",
+      "sha256": "067b81afd7f811432f2a80598970791c90f63f7add790d8ec8db255e5f0e957d",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "detected_type": "rrg_tracker",
+      "detection": "headers contain ['entity', 'registration_type', 'state', 'status']",
+      "injection_attempts": 0,
+      "name": "05_rrg_state_registrations.csv",
+      "sha256": "4de22bd21a25b5f3692547cc6519e261b7fc42ca49276e4c69da0aca91c2dd8c",
+      "usage": "used"
+    },
+    {
+      "as_of": "2026-11-12",
+      "detected_type": "questionnaire",
+      "detection": "1 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "06_compliance_intake_questionnaire.txt",
+      "sha256": "7f9470f5a4f10540e60a55b0d172fa844a239ae6691ad3158f3c9ad2e8177d4f",
+      "usage": "used"
+    },
+    {
+      "as_of": "Mon, 16 Nov 2026 08:42",
+      "detected_type": "email",
+      "detection": "3 marker(s) matched",
+      "injection_attempts": 0,
+      "name": "07_cco_request_email.txt",
+      "sha256": "b5dba32fce108b36b2a26272eb0c02ee2bb8f6866776f642f4e2a5488e2faf66",
+      "usage": "used"
+    },
+    {
+      "as_of": null,
+      "detected_type": "legacy_calendar",
+      "detection": "headers contain ['due_as_entered', 'item', 'owner_as_entered']",
+      "injection_attempts": 0,
+      "name": "08_legacy_calendar_2026.csv",
+      "sha256": "1beda53e12c315b60e1c812bdf4ba51c806f92c95f217ba97b1f781bf7a29ae8",
+      "usage": "comparison_only"
+    }
+  ],
+  "validation": {
+    "errors": [],
+    "schema_valid": true
+  },
+  "wc_statements": {
+    "dropped_lines": [
+      {
+        "document": "07_cco_request_email.txt",
+        "line": "workers_comp",
+        "raw": "dropped NY WC back in 2023",
+        "state": "NY",
+        "year": 2023
+      }
+    ],
+    "no_wc_states": [
+      {
+        "document": "07_cco_request_email.txt",
+        "raw": "No WC in Ohio",
+        "state": "OH"
+      }
+    ]
+  }
+}

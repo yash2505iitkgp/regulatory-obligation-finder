@@ -1,0 +1,805 @@
+{
+ "approved_by": null,
+ "approved_on": null,
+ "benchmark_id": "BENCH001-REGRESSION",
+ "expected_obligations": [
+  {
+   "category": "federal",
+   "citation_contains": "31 CFR 1025.210 (insurance company AML program)",
+   "dates": [],
+   "id": "AML-PROGRAM",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "31 CFR 1025.320",
+   "dates": [],
+   "id": "AML-SAR",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "NAIC Insurance Data Security Model Law (#668), s. 4(I); Ohio",
+   "dates": [
+    "2027-02-15"
+   ],
+   "id": "CY-668-CERT",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "NAIC Insurance Data Security Model Law (#668), s. 6",
+   "dates": [],
+   "id": "CY-668-EVENT",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "State data breach notification statutes (all states; deadlin",
+   "dates": [],
+   "id": "CY-BREACH",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "23 NYCRR 500.17(a)",
+   "dates": [],
+   "id": "CY-NYDFS-72H",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "23 NYCRR 500.17(b)",
+   "dates": [
+    "2027-04-15"
+   ],
+   "id": "CY-NYDFS-CERT",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "23 NYCRR 500.17(c)",
+   "dates": [],
+   "id": "CY-NYDFS-RANSOM",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "cyber",
+   "citation_contains": "Gramm-Leach-Bliley Act, 15 U.S.C. s. 6801 et seq.; NAIC Priv",
+   "dates": [],
+   "id": "CY-PRIVACY",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Climate Risk Disclosure Survey (participating states); ",
+   "dates": [
+    "2027-08-31"
+   ],
+   "id": "FED-CLIMATE",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "7 CFR Part 400; Standard Reinsurance Agreement",
+   "dates": [],
+   "id": "FED-CROP",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "42 U.S.C. s. 1395y(b)(8); CMS Section 111 NGHP User Guide",
+   "dates": [],
+   "id": "FED-S111",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "Terrorism Risk Insurance Act of 2002, as amended; 31 CFR Par",
+   "dates": [],
+   "id": "FED-TRIA",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "44 CFR Part 62, App. A (WYO Arrangement); NFIP Transaction R",
+   "dates": [],
+   "id": "FED-WYO",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Financial Reporting Model Regulation (#205), s. ",
+   "dates": [
+    "2027-06-01"
+   ],
+   "id": "FIN-AFR",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Financial Reporting Model Regulation (#205), s. ",
+   "dates": [
+    "2027-06-01"
+   ],
+   "id": "FIN-AFR",
+   "jurisdiction_level": "naic_model",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Property/Casualty; stat",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "FIN-AS",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Property/Casualty; stat",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "FIN-AS",
+   "jurisdiction_level": "state",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Financial Reporting Model Regulation (#205), s. ",
+   "dates": [
+    "2027-06-01"
+   ],
+   "id": "FIN-ICFR",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Management's Discussion",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "FIN-MDA",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Management's Discussion",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "FIN-MDA",
+   "jurisdiction_level": "state",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Quarterly Statement Instructions - Property/Casualty",
+   "dates": [
+    "2027-05-15",
+    "2027-08-15",
+    "2027-11-15"
+   ],
+   "id": "FIN-QS",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Quarterly Statement Instructions - Property/Casualty",
+   "dates": [
+    "2027-05-15",
+    "2027-08-15",
+    "2027-11-15"
+   ],
+   "id": "FIN-QS",
+   "jurisdiction_level": "state",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "Liability Risk Retention Act, 15 U.S.C. s. 3902(d) [verify];",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "FIN-RRG-COPY",
+   "jurisdiction_level": "federal",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Corporate Governance Annual Disclosure Model Act (#305)",
+   "dates": [
+    "2027-06-01"
+   ],
+   "id": "GOV-CGAD-ENT",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Corporate Governance Annual Disclosure Model Act (#305)",
+   "dates": [
+    "2027-06-01"
+   ],
+   "id": "GOV-CGAD-GRP",
+   "jurisdiction_level": "naic_model",
+   "scope": "group",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 4",
+   "dates": [],
+   "id": "GOV-GCC",
+   "jurisdiction_level": "naic_model",
+   "scope": "group",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Risk Management and Own Risk and Solvency Assessment Mo",
+   "dates": [],
+   "id": "GOV-ORSA-ENT",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Risk Management and Own Risk and Solvency Assessment Mo",
+   "dates": [],
+   "id": "GOV-ORSA-GRP",
+   "jurisdiction_level": "naic_model",
+   "scope": "group",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 4",
+   "dates": [],
+   "id": "HC-AMEND",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 3",
+   "dates": [],
+   "id": "HC-FORMA",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 4",
+   "dates": [
+    "2027-04-30"
+   ],
+   "id": "HC-FORMB",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 5",
+   "dates": [],
+   "id": "HC-FORMD",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Insurance Holding Company System Model Act (#440), s. 4",
+   "dates": [
+    "2027-04-30"
+   ],
+   "id": "HC-FORMF",
+   "jurisdiction_level": "naic_model",
+   "scope": "ucp",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "line-specific",
+   "citation_contains": "State workers' compensation statutes and regulations (deadli",
+   "dates": [],
+   "id": "LS-FROI",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "line-specific",
+   "citation_contains": "State rate and form filing statutes by line (prior-approval ",
+   "dates": [],
+   "id": "LS-RATEFORM",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "line-specific",
+   "citation_contains": "NCCI Statistical Plan; independent bureau plans (e.g., state",
+   "dates": [],
+   "id": "LS-WC-STAT",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "market conduct",
+   "citation_contains": "State market conduct statutes and examination authority (sta",
+   "dates": [],
+   "id": "MC-DATACALL",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "market conduct",
+   "citation_contains": "NAIC Market Conduct Annual Statement blanks and state bullet",
+   "dates": [
+    "2027-04-30"
+   ],
+   "id": "MC-MCAS-CA",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "market conduct",
+   "citation_contains": "NAIC Market Conduct Annual Statement blanks and state bullet",
+   "dates": [
+    "2027-04-30"
+   ],
+   "id": "MC-MCAS-HO",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "market conduct",
+   "citation_contains": "NAIC Market Conduct Annual Statement blanks and state bullet",
+   "dates": [
+    "2027-04-30"
+   ],
+   "id": "MC-MCAS-WC",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "31 CFR 501.603(b)(2)",
+   "dates": [
+    "2027-09-30"
+   ],
+   "id": "OFAC-ANNUAL",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Likely applies (review)"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "31 CFR 501.603",
+   "dates": [],
+   "id": "OFAC-BLOCK",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "31 CFR 501.604",
+   "dates": [],
+   "id": "OFAC-REJECT",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.310; Re",
+   "dates": [],
+   "id": "SEC-10K",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "Securities Exchange Act of 1934 s. 13(a); 17 CFR 249.308a",
+   "dates": [],
+   "id": "SEC-10Q",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "17 CFR 249.308 (Form 8-K)",
+   "dates": [],
+   "id": "SEC-8K",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "17 CFR 249.308 (Form 8-K, Item 1.05)",
+   "dates": [],
+   "id": "SEC-8K-CYBER",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "federal",
+   "citation_contains": "Securities Act of 1933; Investment Company Act of 1940; FINR",
+   "dates": [],
+   "id": "SEC-VP",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Does not apply"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Actuarial Opinion Summa",
+   "dates": [
+    "2027-03-15"
+   ],
+   "id": "SUP-AOS",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Insurance Expense Exhib",
+   "dates": [
+    "2027-04-01"
+   ],
+   "id": "SUP-IEE",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Risk-Based Capital for Insurers Model Act (#312); P&C R",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "SUP-RBC",
+   "jurisdiction_level": "naic_model",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Risk-Based Capital for Insurers Model Act (#312); P&C R",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "SUP-RBC",
+   "jurisdiction_level": "naic_model",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Statement of Actuarial ",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "SUP-SAO",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Statement of Actuarial ",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "SUP-SAO",
+   "jurisdiction_level": "state",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  },
+  {
+   "category": "financial",
+   "citation_contains": "NAIC Annual Statement Instructions - Supplemental Investment",
+   "dates": [
+    "2027-03-01"
+   ],
+   "id": "SUP-SIRI",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "tax",
+   "citation_contains": "IRC ss. 831, 6072(a); Form 1120-PC instructions",
+   "dates": [
+    "2027-04-15"
+   ],
+   "id": "TAX-1120PC",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "tax",
+   "citation_contains": "IRC s. 6655",
+   "dates": [
+    "2027-04-15",
+    "2027-06-15",
+    "2027-09-15",
+    "2027-12-15"
+   ],
+   "id": "TAX-EST",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "tax",
+   "citation_contains": "IRC ss. 6041, 6051, 6071; 1099-NEC / W-2 deadlines (other 10",
+   "dates": [
+    "2027-02-01"
+   ],
+   "id": "TAX-INFO",
+   "jurisdiction_level": "federal",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "tax",
+   "citation_contains": "State premium tax statutes (state-specific; verify)",
+   "dates": [],
+   "id": "TAX-PREM",
+   "jurisdiction_level": "state",
+   "scope": "lead",
+   "sme_comment": null,
+   "status": "Applies"
+  },
+  {
+   "category": "tax",
+   "citation_contains": "State premium tax statutes; Liability Risk Retention Act, 15",
+   "dates": [],
+   "id": "TAX-RRG-PREM",
+   "jurisdiction_level": "state",
+   "scope": "rrg:lakeshore",
+   "sme_comment": null,
+   "status": "Insufficient information"
+  }
+ ],
+ "expected_profile": {
+  "assumed_premium": {
+   "value": null
+  },
+  "attested_nydfs_500": {
+   "value": true
+  },
+  "domiciliary_state": {
+   "value": "OH"
+  },
+  "employees": {
+   "value": "1,150"
+  },
+  "entity_type": {
+   "value": "mutual"
+  },
+  "fiscal_year_end": {
+   "value": "December 31"
+  },
+  "group_affiliation": {
+   "value": true
+  },
+  "group_name": {
+   "value": "Alder Ridge Insurance Group"
+  },
+  "group_premium": {
+   "value": 892000000
+  },
+  "holdings_domicile": {
+   "value": "OH"
+  },
+  "holdings_fein": {
+   "value": "00-0000002"
+  },
+  "holdings_name": {
+   "value": "Alder Ridge Holdings, Inc."
+  },
+  "legal_entity_name": {
+   "value": "Alder Ridge Mutual Insurance Company"
+  },
+  "licensed_states": {
+   "value": [
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "MI",
+    "NC",
+    "NY",
+    "OH",
+    "PA",
+    "TN",
+    "WV"
+   ]
+  },
+  "lines_of_business": {
+   "value": [
+    "commercial_auto",
+    "homeowners",
+    "workers_comp"
+   ]
+  },
+  "medicare_rre_id": {
+   "value": "SYN-RRE-77120"
+  },
+  "mga_program": {
+   "value": true
+  },
+  "mga_share": {
+   "value": "<5%"
+  },
+  "naic_company_code": {
+   "value": "SYN-00001"
+  },
+  "naic_group_code": {
+   "value": "SYN-0100"
+  },
+  "participates_crop": {
+   "value": false
+  },
+  "participates_section111": {
+   "value": true
+  },
+  "participates_wyo": {
+   "value": true
+  },
+  "premium_basis_year": {
+   "value": 2025
+  },
+  "public_company": {
+   "value": false
+  },
+  "reporting_year": {
+   "value": 2027
+  },
+  "reporting_year_premium_estimate": {
+   "value": 875500000
+  },
+  "rrg_separate_filer": {
+   "value": null
+  },
+  "total_dwp": {
+   "value": 850000000
+  },
+  "writes_aml_products": {
+   "value": false
+  },
+  "writes_surplus_lines": {
+   "value": false
+  },
+  "writes_variable_products": {
+   "value": false
+  }
+ },
+ "holdout": false,
+ "instructions": "SME: correct every expected_obligations/expected_profile entry against the source documents and the law, then set sme_approved=true, approved_by and approved_on. Do not tune rules against holdout=true sets.",
+ "purpose": "REGRESSION SNAPSHOT of the supplied sample pack's output on 2026-12-02 (developer-generated, NOT SME-approved). It detects unintended changes; it says nothing about regulatory correctness.",
+ "sme_approved": false
+}

@@ -1,0 +1,33 @@
+{
+  "_doc": "Optional language-model support. Default is 'none' (fully deterministic). SPONSOR CONSTRAINT: no LLM/SLM with more than 1 billion parameters may be used. Only models listed in approved_models (parameter count taken from the model card and re-checked by counting weights when the model is loaded locally) can run. Hosted API providers (OpenRouter, Mistral, OpenAI) were removed because their models exceed the limit and cannot be verified. Keys/URLs are read ONLY from environment variables and never stored or logged.",
+  "max_params": 1000000000,
+  "providers": {
+    "compatible": {"base_url_env": "ROF_LLM_BASE_URL", "key_env": "ROF_LLM_API_KEY", "default_model": "qwen2.5:0.5b", "hosted": false,
+                   "note": "A local OpenAI-compatible server you control, e.g. Ollama (http://localhost:11434/v1) or llama.cpp server, running an approved model tag."},
+    "hf": {"hosted": false, "default_model": "Qwen/Qwen2.5-0.5B-Instruct",
+           "note": "Local Hugging Face model via 'transformers' (pip install transformers torch). Runs offline. Weights are counted after loading."}
+  },
+  "removed_providers": {
+    "openrouter": "hosted models (e.g. 70B) exceed the 1B-parameter limit and the served model cannot be verified",
+    "mistral": "hosted models exceed the 1B-parameter limit",
+    "openai": "hosted models exceed the 1B-parameter limit and parameter counts are not published"
+  },
+  "approved_models": {
+    "Qwen/Qwen2.5-0.5B-Instruct":           {"params": 494000000, "source": "Hugging Face model card: 0.49B parameters", "default": true},
+    "Qwen/Qwen3-0.6B":                      {"params": 600000000, "source": "Hugging Face model card: 0.6B parameters"},
+    "HuggingFaceTB/SmolLM2-360M-Instruct":  {"params": 362000000, "source": "Hugging Face model card: 360M parameters"},
+    "HuggingFaceTB/SmolLM2-135M-Instruct":  {"params": 135000000, "source": "Hugging Face model card: 135M parameters"},
+    "google/gemma-3-270m-it":               {"params": 270000000, "source": "Hugging Face model card: 270M parameters"},
+    "qwen2.5:0.5b":  {"params": 494000000, "source": "Ollama tag of Qwen2.5-0.5B-Instruct"},
+    "qwen3:0.6b":    {"params": 600000000, "source": "Ollama tag of Qwen3-0.6B"},
+    "smollm2:360m":  {"params": 362000000, "source": "Ollama tag of SmolLM2-360M"},
+    "smollm2:135m":  {"params": 135000000, "source": "Ollama tag of SmolLM2-135M"},
+    "gemma3:270m":   {"params": 270000000, "source": "Ollama tag of Gemma 3 270M"}
+  },
+  "not_approved_examples": {
+    "meta-llama/Llama-3.2-1B-Instruct": "about 1.24B parameters despite the '1B' name",
+    "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "1.1B parameters",
+    "google/gemma-3-1b-it": "about 1.0B; at the limit, not approved"
+  },
+  "timeout_seconds": 60
+}

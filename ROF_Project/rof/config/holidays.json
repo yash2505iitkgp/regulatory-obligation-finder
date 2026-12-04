@@ -1,0 +1,6 @@
+{
+  "_doc": "Holiday calendars used for rollover. 'us_federal' is computed in code. Add jurisdiction calendars here (extends_federal=true adds to the federal list). Rollover is applied ONLY where a KB entry carries a rollover_policy with a source.",
+  "calendars": {
+    "example_state": {"extends_federal": true, "dates": {"2027-04-16": "Example state-specific holiday (illustrative)"}}
+  }
+}

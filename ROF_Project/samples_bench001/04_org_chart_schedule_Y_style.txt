@@ -1,0 +1,15 @@
+ALDER RIDGE INSURANCE GROUP - ORGANIZATIONAL CHART
+As of 12/31/2025   |   Prepared by: Corporate Secretary   |   Status: DRAFT for Form B update
+
+Alder Ridge Holdings, Inc. (OH)  [Ultimate controlling person]
+  |
+  |-- Alder Ridge Mutual Insurance Company (OH)      NAIC SYN-00001   Mutual P&C
+  |
+  |-- Lakeshore Contractors Risk Retention Group, Inc. (VT)   NAIC SYN-00002   RRG
+        Affiliation: management agreement; member-owned by contractor insureds
+
+Notes:
+ 1. Group NAIC code: SYN-0100
+ 2. No affiliate is a publicly traded entity.
+ 3. No intercompany pooling agreement. Lakeshore cedes no business to the Mutual.
+ 4. Last Form B amendment filed: FY2024.

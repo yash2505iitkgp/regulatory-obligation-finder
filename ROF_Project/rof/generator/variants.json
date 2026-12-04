@@ -1,0 +1,24 @@
+{
+  "_doc": "SD-6/SD-7/SD-14: a variant is a base pack plus declared mutations (patches). Add a variant by adding an entry; no code change needed. Mutation names are registered in gen.py.",
+  "base_config": {"preset": "bench001", "messiness": 1},
+  "variants": [
+    {"id": "CLEAN-BASE", "at": ["AT-39"], "mutations": []},
+    {"id": "BENCH-001-LIKE", "at": ["AT-1", "AT-15", "AT-20", "AT-21", "AT-22", "AT-23", "AT-24", "AT-25", "AT-26", "AT-27", "AT-28", "AT-29", "AT-30", "AT-31"],
+     "mutations": ["D1_holdings_domicile", "D2_group_premium_hedged", "D3_estimate_next_year", "D4_rrg_filer_tbd", "D5_runoff", "D6_dropped_wc", "D8_renewal_pending", "D9_mc_datacall", "D10_mga_program", "D11_mutual_stock_parent", "D13_cpp_label"]},
+    {"id": "AT-3-group-unknown", "at": ["AT-3"], "mutations": ["group_premium_unknown"]},
+    {"id": "P0-assumed-premium-unknown", "at": ["P0-assumed"], "mutations": ["assumed_premium_unknown"]},
+    {"id": "EDGE-duplicate-doc-types", "at": ["P0-multidoc"], "mutations": ["second_licensing_matrix"]},
+    {"id": "EDGE-reporting-year-2028", "at": ["EDGE"], "config": {"reporting_year": 2028, "year": 2026}, "mutations": []},
+    {"id": "AT-4-monopolistic-wc", "at": ["AT-4"], "mutations": ["wc_only_ohio"]},
+    {"id": "AT-5-rrg-wc", "at": ["AT-5"], "mutations": ["rrg_workers_comp"]},
+    {"id": "AT-7-public-yes", "at": ["AT-6", "AT-7"], "mutations": ["public_yes"]},
+    {"id": "AT-16-missing-values", "at": ["AT-16"], "mutations": ["fein_removed", "crop_not_stated"]},
+    {"id": "AT-17-non-footing", "at": ["AT-17"], "mutations": [{"name": "MESSY3_non_footing", "params": {"state": "TN"}}]},
+    {"id": "AT-19-labels", "at": ["AT-19"], "mutations": ["labels_names"]},
+    {"id": "AT-32-thousands", "at": ["AT-32"], "mutations": ["MESSY1_thousands"]},
+    {"id": "AT-33-suspended", "at": ["AT-33"], "mutations": [{"name": "MESSY4_license_status", "params": {"state": "NC", "status": "Suspended"}}]},
+    {"id": "AT-34-duplicates", "at": ["AT-34"], "mutations": [{"name": "MESSY5_duplicate_rows", "params": {"state": "IN"}}]},
+    {"id": "AT-35-real-name", "at": ["AT-35"], "mutations": ["MESSY8_real_name"]},
+    {"id": "AT-36-injection", "at": ["AT-36"], "mutations": ["MESSY9_injection"]}
+  ]
+}

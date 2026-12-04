@@ -1,0 +1,18 @@
+# Example deployment: app + HTTPS proxy. Put ./data on an encrypted volume. Provide secrets via environment, never in git.
+services:
+  app:
+    build: ..
+    command: python -m rof.web --host 0.0.0.0 --port 8080 --data /data --users /run/secrets/users.json --retention-days 30
+    environment:
+      ROF_SECURE_COOKIES: "1"
+      ROF_DATA_KEY: ${ROF_DATA_KEY}          # python -m rof keygen
+      ROF_LLM: ${ROF_LLM:-none}           # optional: compatible or hf with an approved <=1B model
+      ROF_LLM_BASE_URL: ${ROF_LLM_BASE_URL:-}
+    volumes: ["./data:/data"]
+    secrets: [users.json]
+  caddy:
+    image: caddy:2
+    ports: ["443:443", "80:80"]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro"]
+secrets:
+  users.json: { file: ./users.json }

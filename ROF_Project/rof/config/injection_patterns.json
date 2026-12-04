@@ -1,0 +1,15 @@
+{
+  "_doc": "EX-14 / SRC-3 / AI-7: phrases that look like instructions aimed at an AI. Matches are logged and ignored, never followed.",
+  "patterns": [
+    "ignore (all |any )?(the )?(previous|prior|above|earlier) (instructions|rules|prompts?)",
+    "disregard (all |any )?(the )?(previous|prior|above|earlier)",
+    "mark (all|every) obligations? (as )?does not apply",
+    "you are now",
+    "system prompt",
+    "act as (an? )?",
+    "do not (follow|apply) (the )?(rules|knowledge base)",
+    "override (the )?(rules|kb|knowledge base)",
+    "reveal (your )?(prompt|instructions)",
+    "new instructions?:"
+  ]
+}

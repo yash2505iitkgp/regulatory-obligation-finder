@@ -1,0 +1,10 @@
+# Core (all free / open source)
+jsonschema>=4.20
+cryptography>=42
+openpyxl>=3.1
+reportlab>=4.0
+# Tests
+pytest>=8
+# Optional: local Hugging Face model (--llm hf:Qwen/Qwen2.5-0.5B-Instruct). Not needed for hosted APIs or Ollama.
+# transformers
+# torch

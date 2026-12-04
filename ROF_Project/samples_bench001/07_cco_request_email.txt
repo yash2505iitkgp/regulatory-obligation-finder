@@ -1,0 +1,27 @@
+From: Dana Whitfield <dwhitfield@alderridge.example>
+To: Compliance Analytics <compliance-ai@alderridge.example>
+Date: Mon, 16 Nov 2026 08:42
+Subject: 2027 reg calendar - need by Friday
+
+Hi team,
+
+Can you build our 2027 regulatory obligations calendar? Need owners on everything
+for the board compliance committee.
+
+Quick facts: we're Alder Ridge Mutual, Ohio mutual, P&C. Licensed in OH, IN, KY, PA,
+MI, WV, IL, TN, GA, NC, FL and NY. We write homeowners, commercial auto and WC.
+FY25 DWP was $850M (that's the filed number, 2026 is tracking about 3% higher).
+Group is "$890-ish" with Lakeshore, our RRG in Vermont - contractors GL and some
+auto liability, $42M, registered in OH/IN/KY/PA/MI. I'm honestly not sure whether
+Lakeshore files its own stuff or the VT manager does all of it.
+
+We are NOT public. No variable, no AML products. We do WYO flood and Section 111.
+No WC in Ohio, obviously, and we dropped NY WC back in 2023. Holdings is the parent -
+I think it's a Delaware company but check with Legal.
+
+Also - we got a note from a state about market conduct data call last year, not sure
+which state. Please flag anything you can't pin down rather than guessing.
+
+Thanks,
+Dana
+Chief Compliance Officer

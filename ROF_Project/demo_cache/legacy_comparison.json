@@ -1,0 +1,100 @@
+{
+  "comparison": [
+    {
+      "comparison": "owner role matches KB; KB due: Mar 01, 2027. Legacy value NOT used.",
+      "due_as_entered": "03-Jan",
+      "item": "Annual statement",
+      "kb_match": "FIN-AS",
+      "owner_as_entered": "Controller"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: May 15, 2027; Aug 15, 2027; Nov 15, 2027. Legacy value NOT used.",
+      "due_as_entered": "5/15, 8/15, 11/15",
+      "item": "Quarterly statements",
+      "kb_match": "FIN-QS",
+      "owner_as_entered": "Controller"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Jun 01, 2027. Legacy value NOT used.",
+      "due_as_entered": "06-Jan",
+      "item": "Audited financials",
+      "kb_match": "FIN-AFR",
+      "owner_as_entered": "Controller"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Annual; date set by the lead state / domiciliary commissioner (not fixed in the model). Legacy value NOT used.",
+      "due_as_entered": "Q4?",
+      "item": "ORSA summary report",
+      "kb_match": "GOV-ORSA-ENT",
+      "owner_as_entered": "CRO"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Apr 30, 2027. Legacy value NOT used.",
+      "due_as_entered": "6/30?",
+      "item": "Form B / holding co",
+      "kb_match": "HC-FORMB",
+      "owner_as_entered": "Corp Sec"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Apr 15, 2027. Legacy value NOT used.",
+      "due_as_entered": "Apr-15",
+      "item": "NYDFS cyber cert",
+      "kb_match": "CY-NYDFS-CERT",
+      "owner_as_entered": "CISO"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Feb 15, 2027. Legacy value NOT used.",
+      "due_as_entered": "Feb?",
+      "item": "OH cyber / data security",
+      "kb_match": "CY-668-CERT",
+      "owner_as_entered": "CISO"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Varies by state (commonly Mar 1 annual return with quarterly estimates) - verify per state. Legacy value NOT used.",
+      "due_as_entered": "3/1 + quarterly est.",
+      "item": "Premium tax",
+      "kb_match": "TAX-PREM",
+      "owner_as_entered": "Tax"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Apr 30, 2027. Legacy value NOT used.",
+      "due_as_entered": "",
+      "item": "Market conduct (MCAS)",
+      "kb_match": "MC-MCAS-HO",
+      "owner_as_entered": "Compliance"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Quarterly file submission in the window assigned to the RRE - verify with the CMS COBSW schedule. Legacy value NOT used.",
+      "due_as_entered": "per RRE schedule",
+      "item": "Section 111 reporting",
+      "kb_match": "FED-S111",
+      "owner_as_entered": "Claims"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Monthly (deadlines per TRRP Plan - verify). Legacy value NOT used.",
+      "due_as_entered": "monthly",
+      "item": "WYO flood reporting",
+      "kb_match": "FED-WYO",
+      "owner_as_entered": "Claims Ops"
+    },
+    {
+      "comparison": "owner role matches KB; KB due: Before use / on change. Legacy value NOT used.",
+      "due_as_entered": "ongoing",
+      "item": "Rate & form filings",
+      "kb_match": "LS-RATEFORM",
+      "owner_as_entered": "Product"
+    }
+  ],
+  "note": "Suggestions only (FR-18); nothing copied into results (EX-15).",
+  "owner_suggestions": {
+    "CISO": "CISO",
+    "CRO": "Chief Risk Officer",
+    "Claims": "Claims Operations",
+    "Claims Ops": "Claims Operations",
+    "Compliance": "Compliance",
+    "Controller": "Controller",
+    "Corp Sec": "Corporate Secretary / Legal",
+    "Product": "Product / Filings",
+    "Tax": "Tax"
+  }
+}

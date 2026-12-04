@@ -1,0 +1,6 @@
+{
+  "_doc": "RC-4 default source precedence (rank 1 = highest). Configuration, not a legal determination (A7).",
+  "ranking": ["finance_extract", "legal_roster", "licensing_matrix", "questionnaire", "email"],
+  "approximate_tolerance_pct": 5.0,
+  "demo_mode": true
+}

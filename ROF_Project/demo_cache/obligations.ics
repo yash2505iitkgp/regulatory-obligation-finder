@@ -1,0 +1,2067 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Regulatory Obligation Finder//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Regulatory obligations 2027
+X-WR-CALDESC:Run RUN-91e258bc003c | KB 0.2.0-draft (DRAFT - not approved b
+ y a named reviewer (KB-6)) | as of 2026-11-20 | This output is a planning
+  aid based on the profile provided and a curated knowledge base drafted 2
+ 026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-
+ 6)). It does not constitute legal advice and is not a filing. Confirm app
+ licability\, due dates\, formats\, and submission channels with counsel a
+ nd the relevant regulator.
+X-ROF-RUN-ID:RUN-91e258bc003c
+BEGIN:VEVENT
+UID:b376595c2a00262b783e-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Insurance Data Security annual certification to commissioner [Like
+ ly applies (review)] (verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: CISO (CISO)\nRecipient
+ : Domiciliary commissioner\nChannel: State-specified (verify)\nCitation: 
+ NAIC Insurance Data Security Model Law (#668)\, s. 4(I)\; Ohio R.C. ch. 3
+ 965 (verify section)\nConfidence: Verify\nVerify: KB entry is a DRAFT: no
+ t reviewed or approved by a named SME | Applies only where the domiciliar
+ y state adopted #668\; date varies (Feb 15 in many adopting states). | No
+ minal date 2027-02-15 is a Presidents' Day\; the KB has no sourced rollov
+ er rule - verify with the regulator | KB entry has never been verified (l
+ ast_verified is empty)\nReason: Likely applies (review): entity_type = mu
+ tual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type).\
+ nPrep class: Track only\n\nThis output is a planning aid based on the pro
+ file provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-d
+ raft\; DRAFT - not approved by a named reviewer (KB-6)). It does not cons
+ titute legal advice and is not a filing. Confirm applicability\, due date
+ s\, formats\, and submission channels with counsel and the relevant regul
+ ator.\nNominal date 2027-02-15 is a Presidents' Day\; the KB has no sourc
+ ed rollover rule - verify with the regulator
+CATEGORIES:cyber
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Data Security annual certification to commissioner d
+ ue in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Data Security annual certification to commissioner d
+ ue in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Data Security annual certification to commissioner d
+ ue in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:2ad963911528f6ffbdee-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Cybersecurity event notice to commissioner (Model #668 states) [Li
+ kely applies (review)] - event
+DESCRIPTION:Timing: Model: within 72 hours (some states differ\, e.g.\, 3 
+ business days) - verify per state\nStatus: Likely applies (review)\nOwner
+ : CISO (CISO)\nRecipient: Commissioner of domiciliary and affected states
+ \nChannel: State-specified\nCitation: NAIC Insurance Data Security Model 
+ Law (#668)\, s. 6\nConfidence: Verify\nVerify: KB entry is a DRAFT: not r
+ eviewed or approved by a named SME | KB marks this entry as unconfirmed -
+  verify | KB entry has never been verified (last_verified is empty)\nReas
+ on: Likely applies (review): entity_type = mutual\; licensed in 12 state(
+ s)\; 11 in scope for this obligation (fields: entity_type\, licensed_stat
+ es).\nPrep class: Track only\n\nThis output is a planning aid based on th
+ e profile provided and a curated knowledge base drafted 2026-11-20 (KB 0.
+ 2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not
+  constitute legal advice and is not a filing. Confirm applicability\, due
+  dates\, formats\, and submission channels with counsel and the relevant 
+ regulator.
+CATEGORIES:cyber
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:9139cf2f2a51cd5cf447-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:State consumer data-breach notification [Applies] - event
+DESCRIPTION:Timing: State-specific (commonly 30-60 days\; verify per state
+ )\nStatus: Applies\nOwner: Chief Privacy Officer / Legal (Chief Privacy O
+ fficer / Legal)\nRecipient: Affected consumers and state attorneys genera
+ l / regulators\nChannel: Per state statute\nCitation: State data breach n
+ otification statutes (all states\; deadlines and thresholds vary)\nConfid
+ ence: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a 
+ named SME | KB marks this entry as unconfirmed - verify | KB entry has ne
+ ver been verified (last_verified is empty)\nReason: Applies: entity_type 
+ = mutual\; licensed in 12 state(s)\; 12 in scope for this obligation (fie
+ lds: entity_type\, licensed_states).\nPrep class: Track only\n\nThis outp
+ ut is a planning aid based on the profile provided and a curated knowledg
+ e base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a nam
+ ed reviewer (KB-6)). It does not constitute legal advice and is not a fil
+ ing. Confirm applicability\, due dates\, formats\, and submission channel
+ s with counsel and the relevant regulator.
+CATEGORIES:cyber
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:227b203ee13ba09f3f2d-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:NYDFS cybersecurity event notice (72 hours) [Applies] - event
+DESCRIPTION:Timing: As promptly as possible\, within 72 hours of determina
+ tion\nStatus: Applies\nOwner: CISO (CISO)\nRecipient: NY Department of Fi
+ nancial Services\nChannel: NYDFS Portal\nCitation: 23 NYCRR 500.17(a)\nCo
+ nfidence: High\nVerify: KB entry is a DRAFT: not reviewed or approved by 
+ a named SME | KB entry has never been verified (last_verified is empty)\n
+ Reason: Applies: entity_type = mutual\; licensed in 12 state(s)\; 1 in sc
+ ope for this obligation\; licensed_states includes ['NY'] (fields: entity
+ _type\, licensed_states).\nPrep class: Track only\n\nThis output is a pla
+ nning aid based on the profile provided and a curated knowledge base draf
+ ted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer
+  (KB-6)). It does not constitute legal advice and is not a filing. Confir
+ m applicability\, due dates\, formats\, and submission channels with coun
+ sel and the relevant regulator.
+CATEGORIES:cyber
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:202f10e71973f134640e-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:NYDFS Cybersecurity annual certification (Part 500) [Applies] (ver
+ ify)
+DESCRIPTION:Status: Applies\nOwner: CISO (CISO)\nRecipient: NY Department 
+ of Financial Services\nChannel: NYDFS Portal\nCitation: 23 NYCRR 500.17(b
+ )\nConfidence: High\nVerify: KB entry is a DRAFT: not reviewed or approve
+ d by a named SME | KB entry has never been verified (last_verified is emp
+ ty)\nReason: Applies: entity_type = mutual\; licensed in 12 state(s)\; 1 
+ in scope for this obligation\; licensed_states includes ['NY'] (fields: e
+ ntity_type\, licensed_states).\nPrep class: Track only\n\nThis output is 
+ a planning aid based on the profile provided and a curated knowledge base
+  drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named rev
+ iewer (KB-6)). It does not constitute legal advice and is not a filing. C
+ onfirm applicability\, due dates\, formats\, and submission channels with
+  counsel and the relevant regulator.
+CATEGORIES:cyber
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYDFS Cybersecurity annual certification (Part 500) due in 30 
+ days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYDFS Cybersecurity annual certification (Part 500) due in 14 
+ days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYDFS Cybersecurity annual certification (Part 500) due in 7 d
+ ays
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:bf92d2eceecf59e6c372-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:NYDFS extortion payment notice and 30-day explanation [Applies] - 
+ event
+DESCRIPTION:Timing: Notice within 24 hours\; written explanation within 30
+  days\nStatus: Applies\nOwner: CISO (CISO)\nRecipient: NY Department of F
+ inancial Services\nChannel: NYDFS Portal\nCitation: 23 NYCRR 500.17(c)\nC
+ onfidence: Medium\nVerify: KB entry is a DRAFT: not reviewed or approved 
+ by a named SME | KB entry has never been verified (last_verified is empty
+ )\nReason: Applies: entity_type = mutual\; licensed in 12 state(s)\; 1 in
+  scope for this obligation\; licensed_states includes ['NY'] (fields: ent
+ ity_type\, licensed_states).\nPrep class: Track only\n\nThis output is a 
+ planning aid based on the profile provided and a curated knowledge base d
+ rafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named revie
+ wer (KB-6)). It does not constitute legal advice and is not a filing. Con
+ firm applicability\, due dates\, formats\, and submission channels with c
+ ounsel and the relevant regulator.
+CATEGORIES:cyber
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:e6ece98d6fbeb1a3a7ed-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Consumer privacy notices (GLBA / NAIC privacy model) [Applies] - o
+ ngoing
+DESCRIPTION:Timing: At relationship start and annually unless the exceptio
+ n applies\nStatus: Applies\nOwner: Compliance (Compliance)\nRecipient: Co
+ nsumers (initial and annual notice)\; opt-out handling\nChannel: Mail / e
+ lectronic delivery\nCitation: Gramm-Leach-Bliley Act\, 15 U.S.C. s. 6801 
+ et seq.\; NAIC Privacy of Consumer Financial and Health Information Regul
+ ation (#672)\nConfidence: Verify\nVerify: KB entry is a DRAFT: not review
+ ed or approved by a named SME | KB marks this entry as unconfirmed - veri
+ fy | KB entry has never been verified (last_verified is empty)\nReason: A
+ pplies: entity_type = mutual (fields: entity_type).\nPrep class: Track on
+ ly\n\nThis output is a planning aid based on the profile provided and a c
+ urated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not ap
+ proved by a named reviewer (KB-6)). It does not constitute legal advice a
+ nd is not a filing. Confirm applicability\, due dates\, formats\, and sub
+ mission channels with counsel and the relevant regulator.
+CATEGORIES:cyber
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:3d3ff09236c940453264-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:NAIC Climate Risk Disclosure Survey [Likely applies (review)] (ver
+ ify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Chief Risk Officer (Ch
+ ief Risk Officer)\nRecipient: Participating state insurance departments v
+ ia NAIC\nChannel: NAIC survey platform\nCitation: NAIC Climate Risk Discl
+ osure Survey (participating states)\; threshold: $100M national premium\n
+ Confidence: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved
+  by a named SME | Participating states\, threshold and date must be confi
+ rmed against the current NAIC survey notice. | KB entry has never been ve
+ rified (last_verified is empty)\nReason: Likely applies (review): entity_
+ type = mutual\; licensed in 12 state(s)\; 12 in scope for this obligation
+ \; entity-level premium $850\,000\,000 (FY2025) >= threshold $100\,000\,0
+ 00 (fields: entity_type\, licensed_states\, premium_basis_year\, total_dw
+ p).\nPrep class: Track only\n\nThis output is a planning aid based on the
+  profile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2
+ .0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not 
+ constitute legal advice and is not a filing. Confirm applicability\, due 
+ dates\, formats\, and submission channels with counsel and the relevant r
+ egulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAIC Climate Risk Disclosure Survey due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAIC Climate Risk Disclosure Survey due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAIC Climate Risk Disclosure Survey due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:98c961fe95afc0434580-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Medicare Section 111 mandatory reporting (RRE) [Applies] - recurri
+ ng
+DESCRIPTION:Timing: Quarterly file submission in the window assigned to th
+ e RRE - verify with the CMS COBSW schedule\nStatus: Applies\nOwner: Claim
+ s Operations (Claims Operations)\nRecipient: CMS Benefits Coordination & 
+ Recovery Center\nChannel: Section 111 COBSW\nCitation: 42 U.S.C. s. 1395y
+ (b)(8)\; CMS Section 111 NGHP User Guide\nConfidence: Verify\nVerify: KB 
+ entry is a DRAFT: not reviewed or approved by a named SME | No fixed date
+  in KB - confirm the due date | KB entry has never been verified (last_ve
+ rified is empty)\nReason: Applies: participates_section111 = True (fields
+ : participates_section111).\nPrep class: Track only\n\nThis output is a p
+ lanning aid based on the profile provided and a curated knowledge base dr
+ afted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named review
+ er (KB-6)). It does not constitute legal advice and is not a filing. Conf
+ irm applicability\, due dates\, formats\, and submission channels with co
+ unsel and the relevant regulator.
+CATEGORIES:federal
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:21bacea8f014d41deb72-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Terrorism Risk Insurance Act data call / policyholder disclosures 
+ [Applies] - ongoing
+DESCRIPTION:Timing: Annual data call (date set by Treasury each year) and 
+ policy disclosures\nStatus: Applies\nOwner: Compliance (Compliance)\nReci
+ pient: U.S. Treasury (Federal Insurance Office)\nChannel: Treasury data c
+ all portal\nCitation: Terrorism Risk Insurance Act of 2002\, as amended\;
+  31 CFR Part 50\nConfidence: Verify\nVerify: KB entry is a DRAFT: not rev
+ iewed or approved by a named SME | KB marks this entry as unconfirmed - v
+ erify | KB entry has never been verified (last_verified is empty)\nReason
+ : Applies: lines_of_business includes commercial_auto\; lines_of_business
+  includes workers_comp\; lines_of_business does not include commercial_mu
+ lti_peril (fields: lines_of_business).\nPrep class: Track only\n\nThis ou
+ tput is a planning aid based on the profile provided and a curated knowle
+ dge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a n
+ amed reviewer (KB-6)). It does not constitute legal advice and is not a f
+ iling. Confirm applicability\, due dates\, formats\, and submission chann
+ els with counsel and the relevant regulator.
+CATEGORIES:federal
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:dd32d5166b9a59a5ebde-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:NFIP Write-Your-Own: financial and transaction reporting [Applies]
+  - ongoing
+DESCRIPTION:Timing: Monthly (deadlines per TRRP Plan - verify)\nStatus: Ap
+ plies\nOwner: Claims Operations (Claims Operations)\nRecipient: FEMA / NF
+ IP Bureau\nChannel: NFIP bureau / WYO systems\nCitation: 44 CFR Part 62\,
+  App. A (WYO Arrangement)\; NFIP Transaction Record Reporting and Process
+ ing (TRRP) Plan\nConfidence: Verify\nVerify: KB entry is a DRAFT: not rev
+ iewed or approved by a named SME | KB marks this entry as unconfirmed - v
+ erify | KB entry has never been verified (last_verified is empty)\nReason
+ : Applies: participates_wyo = True (fields: participates_wyo).\nPrep clas
+ s: Track only\n\nThis output is a planning aid based on the profile provi
+ ded and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRA
+ FT - not approved by a named reviewer (KB-6)). It does not constitute leg
+ al advice and is not a filing. Confirm applicability\, due dates\, format
+ s\, and submission channels with counsel and the relevant regulator.
+CATEGORIES:federal
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:6a9760d92957eab6889d-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Annual Audited Financial Report (CPA audit) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator\nChannel: NAIC electronic filing (annual statem
+ ent filing system)\nCitation: NAIC Annual Financial Reporting Model Regul
+ ation (#205)\, s. 4 (Model Audit Rule)\nConfidence: High\nVerify: KB entr
+ y is a DRAFT: not reviewed or approved by a named SME | KB entry has neve
+ r been verified (last_verified is empty)\nReason: Applies: entity_type = 
+ mutual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type)
+ .\nPrep class: Track only\n\nThis output is a planning aid based on the p
+ rofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0
+ -draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not co
+ nstitute legal advice and is not a filing. Confirm applicability\, due da
+ tes\, formats\, and submission channels with counsel and the relevant reg
+ ulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e137d00603f15eee5d-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Annual Audited Financial Report (CPA audit) - Lakeshore Contractor
+ s Risk Retention Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator\nChannel: NAIC electronic fili
+ ng (annual statement filing system)\nCitation: NAIC Annual Financial Repo
+ rting Model Regulation (#205)\, s. 4 (Model Audit Rule)\nConfidence: High
+ \nVerify: KB entry is a DRAFT: not reviewed or approved by a named SME | 
+ KB entry has never been verified (last_verified is empty)\nReason: Cannot
+  be determined: entity_type = rrg\; domiciliary_state = VT\; filer scope 
+ pending: separate-filer status unknown (TBD) - confirm with the RRG manag
+ er (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Track o
+ nly\n\nThis output is a planning aid based on the profile provided and a 
+ curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not a
+ pproved by a named reviewer (KB-6)). It does not constitute legal advice 
+ and is not a filing. Confirm applicability\, due dates\, formats\, and su
+ bmission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) - Lakeshore Contra
+ ctors Risk Retention Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) - Lakeshore Contra
+ ctors Risk Retention Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Audited Financial Report (CPA audit) - Lakeshore Contra
+ ctors Risk Retention Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46921f93b2852576005c-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Annual Statement (P&C blank) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC (copy to each licensed state)\nChannel
+ : NAIC electronic filing (annual statement filing system)\nCitation: NAIC
+  Annual Statement Instructions - Property/Casualty\; state insurance code
+ s (state cites: verify)\nConfidence: High\nVerify: KB entry is a DRAFT: n
+ ot reviewed or approved by a named SME | KB entry has never been verified
+  (last_verified is empty)\nReason: Applies: entity_type = mutual\; domici
+ liary_state = OH (fields: domiciliary_state\, entity_type).\nPrep class: 
+ Track only\n\nThis output is a planning aid based on the profile provided
+  and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT 
+ - not approved by a named reviewer (KB-6)). It does not constitute legal 
+ advice and is not a filing. Confirm applicability\, due dates\, formats\,
+  and submission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0987044e8aeba9e3c7d1-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Annual Statement (P&C blank) - Lakeshore Contractors Risk Retentio
+ n Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC (copy to each license
+ d state)\nChannel: NAIC electronic filing (annual statement filing system
+ )\nCitation: NAIC Annual Statement Instructions - Property/Casualty\; sta
+ te insurance codes (state cites: verify)\nConfidence: High\nVerify: KB en
+ try is a DRAFT: not reviewed or approved by a named SME | KB entry has ne
+ ver been verified (last_verified is empty)\nReason: Cannot be determined:
+  entity_type = rrg\; domiciliary_state = VT\; filer scope pending: separa
+ te-filer status unknown (TBD) - confirm with the RRG manager (FR-2) (fiel
+ ds: domiciliary_state\, entity_type).\nPrep class: Track only\n\nThis out
+ put is a planning aid based on the profile provided and a curated knowled
+ ge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a na
+ med reviewer (KB-6)). It does not constitute legal advice and is not a fi
+ ling. Confirm applicability\, due dates\, formats\, and submission channe
+ ls with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Statement (P&C blank) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5065186bcefb22dc8042-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Management's Report of Internal Control over Financial Reporting [
+ Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator\nChannel: NAIC electronic filing (annual statem
+ ent filing system)\nCitation: NAIC Annual Financial Reporting Model Regul
+ ation (#205)\, s. 16 (premium >= $500M)\nConfidence: Verify\nVerify: KB e
+ ntry is a DRAFT: not reviewed or approved by a named SME | Threshold and 
+ due date per model\; confirm domiciliary state adoption. | KB entry has n
+ ever been verified (last_verified is empty)\nReason: Applies: entity_type
+  = mutual\; domiciliary_state = OH\; entity-level premium $850\,000\,000 
+ (FY2025) >= threshold $500\,000\,000 (fields: domiciliary_state\, entity_
+ type\, premium_basis_year\, total_dwp).\nPrep class: Track only\n\nThis o
+ utput is a planning aid based on the profile provided and a curated knowl
+ edge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a 
+ named reviewer (KB-6)). It does not constitute legal advice and is not a 
+ filing. Confirm applicability\, due dates\, formats\, and submission chan
+ nels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Report of Internal Control over Financial Reporti
+ ng due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Report of Internal Control over Financial Reporti
+ ng due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Report of Internal Control over Financial Reporti
+ ng due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb7cc97ba301319ddc2-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Management's Discussion and Analysis [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Annual Statement Instructions
+  - Management's Discussion and Analysis\nConfidence: Medium\nVerify: KB e
+ ntry is a DRAFT: not reviewed or approved by a named SME | KB entry has n
+ ever been verified (last_verified is empty)\nReason: Applies: entity_type
+  = mutual\; domiciliary_state = OH (fields: domiciliary_state\, entity_ty
+ pe).\nPrep class: Track only\n\nThis output is a planning aid based on th
+ e profile provided and a curated knowledge base drafted 2026-11-20 (KB 0.
+ 2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not
+  constitute legal advice and is not a filing. Confirm applicability\, due
+  dates\, formats\, and submission channels with counsel and the relevant 
+ regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b3e73d0ae4a34f43b773-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Management's Discussion and Analysis - Lakeshore Contractors Risk 
+ Retention Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC electr
+ onic filing (annual statement filing system)\nCitation: NAIC Annual State
+ ment Instructions - Management's Discussion and Analysis\nConfidence: Med
+ ium\nVerify: KB entry is a DRAFT: not reviewed or approved by a named SME
+  | KB entry has never been verified (last_verified is empty)\nReason: Can
+ not be determined: entity_type = rrg\; domiciliary_state = VT\; filer sco
+ pe pending: separate-filer status unknown (TBD) - confirm with the RRG ma
+ nager (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Trac
+ k only\n\nThis output is a planning aid based on the profile provided and
+  a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - no
+ t approved by a named reviewer (KB-6)). It does not constitute legal advi
+ ce and is not a filing. Confirm applicability\, due dates\, formats\, and
+  submission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis - Lakeshore Contractors R
+ isk Retention Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis - Lakeshore Contractors R
+ isk Retention Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Management's Discussion and Analysis - Lakeshore Contractors R
+ isk Retention Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd9d417efdc43b19b95-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Quarterly Statements (Q1-Q3) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Quarterly Statement Instructi
+ ons - Property/Casualty\nConfidence: Verify\nVerify: KB entry is a DRAFT:
+  not reviewed or approved by a named SME | Weekend/holiday rollover is no
+ t stated in the KB\; confirm with the domiciliary regulator. | Nominal da
+ te 2027-05-15 is a Saturday\; the KB has no sourced rollover rule - verif
+ y with the regulator | Nominal date 2027-08-15 is a Sunday\; the KB has n
+ o sourced rollover rule - verify with the regulator | KB entry has never 
+ been verified (last_verified is empty)\nReason: Applies: entity_type = mu
+ tual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type).\
+ nPrep class: Track only\n\nThis output is a planning aid based on the pro
+ file provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-d
+ raft\; DRAFT - not approved by a named reviewer (KB-6)). It does not cons
+ titute legal advice and is not a filing. Confirm applicability\, due date
+ s\, formats\, and submission channels with counsel and the relevant regul
+ ator.\nNominal date 2027-05-15 is a Saturday\; the KB has no sourced roll
+ over rule - verify with the regulator
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd9d417efdc43b19b95-1@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Quarterly Statements (Q1-Q3) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Quarterly Statement Instructi
+ ons - Property/Casualty\nConfidence: Verify\nVerify: KB entry is a DRAFT:
+  not reviewed or approved by a named SME | Weekend/holiday rollover is no
+ t stated in the KB\; confirm with the domiciliary regulator. | Nominal da
+ te 2027-05-15 is a Saturday\; the KB has no sourced rollover rule - verif
+ y with the regulator | Nominal date 2027-08-15 is a Sunday\; the KB has n
+ o sourced rollover rule - verify with the regulator | KB entry has never 
+ been verified (last_verified is empty)\nReason: Applies: entity_type = mu
+ tual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type).\
+ nPrep class: Track only\n\nThis output is a planning aid based on the pro
+ file provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-d
+ raft\; DRAFT - not approved by a named reviewer (KB-6)). It does not cons
+ titute legal advice and is not a filing. Confirm applicability\, due date
+ s\, formats\, and submission channels with counsel and the relevant regul
+ ator.\nNominal date 2027-08-15 is a Sunday\; the KB has no sourced rollov
+ er rule - verify with the regulator
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd9d417efdc43b19b95-2@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Quarterly Statements (Q1-Q3) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Quarterly Statement Instructi
+ ons - Property/Casualty\nConfidence: Verify\nVerify: KB entry is a DRAFT:
+  not reviewed or approved by a named SME | Weekend/holiday rollover is no
+ t stated in the KB\; confirm with the domiciliary regulator. | Nominal da
+ te 2027-05-15 is a Saturday\; the KB has no sourced rollover rule - verif
+ y with the regulator | Nominal date 2027-08-15 is a Sunday\; the KB has n
+ o sourced rollover rule - verify with the regulator | KB entry has never 
+ been verified (last_verified is empty)\nReason: Applies: entity_type = mu
+ tual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type).\
+ nPrep class: Track only\n\nThis output is a planning aid based on the pro
+ file provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-d
+ raft\; DRAFT - not approved by a named reviewer (KB-6)). It does not cons
+ titute legal advice and is not a filing. Confirm applicability\, due date
+ s\, formats\, and submission channels with counsel and the relevant regul
+ ator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:419f07b0278b9ae4b0b3-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Retentio
+ n Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC electr
+ onic filing (annual statement filing system)\nCitation: NAIC Quarterly St
+ atement Instructions - Property/Casualty\nConfidence: Verify\nVerify: KB 
+ entry is a DRAFT: not reviewed or approved by a named SME | Weekend/holid
+ ay rollover is not stated in the KB\; confirm with the domiciliary regula
+ tor. | Nominal date 2027-05-15 is a Saturday\; the KB has no sourced roll
+ over rule - verify with the regulator | Nominal date 2027-08-15 is a Sund
+ ay\; the KB has no sourced rollover rule - verify with the regulator | KB
+  entry has never been verified (last_verified is empty)\nReason: Cannot b
+ e determined: entity_type = rrg\; domiciliary_state = VT\; filer scope pe
+ nding: separate-filer status unknown (TBD) - confirm with the RRG manager
+  (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Track onl
+ y\n\nThis output is a planning aid based on the profile provided and a cu
+ rated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not app
+ roved by a named reviewer (KB-6)). It does not constitute legal advice an
+ d is not a filing. Confirm applicability\, due dates\, formats\, and subm
+ ission channels with counsel and the relevant regulator.\nNominal date 20
+ 27-05-15 is a Saturday\; the KB has no sourced rollover rule - verify wit
+ h the regulator
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:419f07b0278b9ae4b0b3-1@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Retentio
+ n Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC electr
+ onic filing (annual statement filing system)\nCitation: NAIC Quarterly St
+ atement Instructions - Property/Casualty\nConfidence: Verify\nVerify: KB 
+ entry is a DRAFT: not reviewed or approved by a named SME | Weekend/holid
+ ay rollover is not stated in the KB\; confirm with the domiciliary regula
+ tor. | Nominal date 2027-05-15 is a Saturday\; the KB has no sourced roll
+ over rule - verify with the regulator | Nominal date 2027-08-15 is a Sund
+ ay\; the KB has no sourced rollover rule - verify with the regulator | KB
+  entry has never been verified (last_verified is empty)\nReason: Cannot b
+ e determined: entity_type = rrg\; domiciliary_state = VT\; filer scope pe
+ nding: separate-filer status unknown (TBD) - confirm with the RRG manager
+  (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Track onl
+ y\n\nThis output is a planning aid based on the profile provided and a cu
+ rated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not app
+ roved by a named reviewer (KB-6)). It does not constitute legal advice an
+ d is not a filing. Confirm applicability\, due dates\, formats\, and subm
+ ission channels with counsel and the relevant regulator.\nNominal date 20
+ 27-08-15 is a Sunday\; the KB has no sourced rollover rule - verify with 
+ the regulator
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:419f07b0278b9ae4b0b3-2@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Retentio
+ n Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC electr
+ onic filing (annual statement filing system)\nCitation: NAIC Quarterly St
+ atement Instructions - Property/Casualty\nConfidence: Verify\nVerify: KB 
+ entry is a DRAFT: not reviewed or approved by a named SME | Weekend/holid
+ ay rollover is not stated in the KB\; confirm with the domiciliary regula
+ tor. | Nominal date 2027-05-15 is a Saturday\; the KB has no sourced roll
+ over rule - verify with the regulator | Nominal date 2027-08-15 is a Sund
+ ay\; the KB has no sourced rollover rule - verify with the regulator | KB
+  entry has never been verified (last_verified is empty)\nReason: Cannot b
+ e determined: entity_type = rrg\; domiciliary_state = VT\; filer scope pe
+ nding: separate-filer status unknown (TBD) - confirm with the RRG manager
+  (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Track onl
+ y\n\nThis output is a planning aid based on the profile provided and a cu
+ rated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not app
+ roved by a named reviewer (KB-6)). It does not constitute legal advice an
+ d is not a filing. Confirm applicability\, due dates\, formats\, and subm
+ ission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly Statements (Q1-Q3) - Lakeshore Contractors Risk Rete
+ ntion Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7713f39e357386b7287-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:RRG: copy of annual statement and actuarial opinion to each state 
+ where registered - Lakeshore Contractors Risk Retention Group\, Inc. [Ins
+ ufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: RRG Manager (RRG Mana
+ ger)\nRecipient: Insurance commissioner of each registered state\nChannel
+ : State portal / mail (verify per state)\nCitation: Liability Risk Retent
+ ion Act\, 15 U.S.C. s. 3902(d) [verify]\; state RRG registration statutes
+ \nConfidence: Medium\nVerify: KB entry is a DRAFT: not reviewed or approv
+ ed by a named SME | KB entry has never been verified (last_verified is em
+ pty)\nReason: Cannot be determined: entity_type = rrg\; registered in IN\
+ , KY\, MI\, OH\, PA\; filer scope pending: separate-filer status unknown 
+ (TBD) - confirm with the RRG manager (FR-2) (fields: entity_type).\nPrep 
+ class: Track only\n\nThis output is a planning aid based on the profile p
+ rovided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\;
+  DRAFT - not approved by a named reviewer (KB-6)). It does not constitute
+  legal advice and is not a filing. Confirm applicability\, due dates\, fo
+ rmats\, and submission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RRG: copy of annual statement and actuarial opinion to each st
+ ate where registered - Lakeshore Contractors Risk Retention Group\, Inc. 
+ due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RRG: copy of annual statement and actuarial opinion to each st
+ ate where registered - Lakeshore Contractors Risk Retention Group\, Inc. 
+ due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RRG: copy of annual statement and actuarial opinion to each st
+ ate where registered - Lakeshore Contractors Risk Retention Group\, Inc. 
+ due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf525bfca0bf790c4031-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Corporate Governance Annual Disclosure (CGAD) (entity-level trigge
+ r) [Likely applies (review)] (verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Corporate Secretary / 
+ Legal (Corporate Secretary / Legal)\nRecipient: Domiciliary commissioner\
+ nChannel: State-specified\nCitation: NAIC Corporate Governance Annual Dis
+ closure Model Act (#305) and Regulation (#306): $500M individual insurer 
+ premium threshold\nConfidence: Verify\nVerify: KB entry is a DRAFT: not r
+ eviewed or approved by a named SME | Due date and state adoption vary (mo
+ del default June 1) - verify. | KB entry has never been verified (last_ve
+ rified is empty)\nReason: Likely applies (review): entity_type = mutual\;
+  domiciliary_state = OH\; entity-level premium $850\,000\,000 (FY2025) >=
+  threshold $500\,000\,000 (fields: domiciliary_state\, entity_type\, prem
+ ium_basis_year\, total_dwp).\nPrep class: Track only\n\nThis output is a 
+ planning aid based on the profile provided and a curated knowledge base d
+ rafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named revie
+ wer (KB-6)). It does not constitute legal advice and is not a filing. Con
+ firm applicability\, due dates\, formats\, and submission channels with c
+ ounsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (entity-level tr
+ igger) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (entity-level tr
+ igger) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (entity-level tr
+ igger) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aec69c022f6fb8be21a2-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Corporate Governance Annual Disclosure (CGAD) (group-level trigger
+ ) [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Corporate Secretary /
+  Legal (Corporate Secretary / Legal)\nRecipient: Domiciliary commissioner
+ \nChannel: State-specified\nCitation: NAIC Corporate Governance Annual Di
+ sclosure Model Act (#305) and Regulation (#306): $1B group premium thresh
+ old\nConfidence: Verify\nVerify: KB entry is a DRAFT: not reviewed or app
+ roved by a named SME | Due date and state adoption vary (model default Ju
+ ne 1) - verify. | KB entry has never been verified (last_verified is empt
+ y)\nReason: Cannot be determined: entity_type = mutual\; domiciliary_stat
+ e = OH\; group-level direct premium $892\,000\,000 < $1\,000\,000\,000\, 
+ but the threshold counts assumed premium\, which is not in the profile (f
+ ields: assumed_premium\, domiciliary_state\, entity_type\, group_premium\
+ , premium_basis_year).\nPrep class: Track only\n\nThis output is a planni
+ ng aid based on the profile provided and a curated knowledge base drafted
+  2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (K
+ B-6)). It does not constitute legal advice and is not a filing. Confirm a
+ pplicability\, due dates\, formats\, and submission channels with counsel
+  and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (group-level tri
+ gger) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (group-level tri
+ gger) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate Governance Annual Disclosure (CGAD) (group-level tri
+ gger) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:16b47b7ca287dcd8831c-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Group Capital Calculation (GCC) [Insufficient information] - recur
+ ring
+DESCRIPTION:Timing: Annual\, filed by the ultimate controlling person\; da
+ te per lead state (commonly with the Form B cycle) - verify\nStatus: Insu
+ fficient information\nOwner: Chief Risk Officer (Chief Risk Officer)\nRec
+ ipient: Lead-state commissioner\nChannel: NAIC GCC template / state-speci
+ fied\nCitation: NAIC Insurance Holding Company System Model Act (#440)\, 
+ s. 4 (GCC amendments)\; exemption for groups under $1B premium\nConfidenc
+ e: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a nam
+ ed SME | Exemption conditions beyond the premium threshold (e.g.\, US-onl
+ y operations) need Legal review. | No fixed date in KB - confirm the due 
+ date | KB entry has never been verified (last_verified is empty)\nReason:
+  Cannot be determined: entity_type = mutual\; domiciliary_state = OH\; gr
+ oup_member = True\; group-level direct premium $892\,000\,000 < $1\,000\,
+ 000\,000\, but the threshold counts assumed premium\, which is not in the
+  profile (fields: assumed_premium\, domiciliary_state\, entity_type\, gro
+ up_affiliation\, group_premium\, premium_basis_year).\nPrep class: Track 
+ only\n\nThis output is a planning aid based on the profile provided and a
+  curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not 
+ approved by a named reviewer (KB-6)). It does not constitute legal advice
+  and is not a filing. Confirm applicability\, due dates\, formats\, and s
+ ubmission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:a45b08e32d5dadbe5ae7-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:ORSA Summary Report (entity-level trigger) [Likely applies (review
+ )] - recurring
+DESCRIPTION:Timing: Annual\; date set by the lead state / domiciliary comm
+ issioner (not fixed in the model)\nStatus: Likely applies (review)\nOwner
+ : Chief Risk Officer (Chief Risk Officer)\nRecipient: Lead-state commissi
+ oner\nChannel: State-specified (NAIC ORSA guidance manual)\nCitation: NAI
+ C Risk Management and Own Risk and Solvency Assessment Model Act (#505): 
+ $500M individual insurer premium threshold\nConfidence: Verify\nVerify: K
+ B entry is a DRAFT: not reviewed or approved by a named SME | ORSA filing
+  date is lead-state specific\; confirm date with the lead state. | No fix
+ ed date in KB - confirm the due date | KB entry has never been verified (
+ last_verified is empty)\nReason: Likely applies (review): entity_type = m
+ utual\; domiciliary_state = OH\; entity-level premium $850\,000\,000 (FY2
+ 025) >= threshold $500\,000\,000 (fields: domiciliary_state\, entity_type
+ \, premium_basis_year\, total_dwp).\nPrep class: Track only\n\nThis outpu
+ t is a planning aid based on the profile provided and a curated knowledge
+  base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a name
+ d reviewer (KB-6)). It does not constitute legal advice and is not a fili
+ ng. Confirm applicability\, due dates\, formats\, and submission channels
+  with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:469f30f94d4ded9bd2f2-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:ORSA Summary Report (group-level trigger) [Insufficient informatio
+ n] - recurring
+DESCRIPTION:Timing: Annual\; date set by the lead state / domiciliary comm
+ issioner (not fixed in the model)\nStatus: Insufficient information\nOwne
+ r: Chief Risk Officer (Chief Risk Officer)\nRecipient: Lead-state commiss
+ ioner\nChannel: State-specified (NAIC ORSA guidance manual)\nCitation: NA
+ IC Risk Management and Own Risk and Solvency Assessment Model Act (#505):
+  $1B group premium threshold\nConfidence: Verify\nVerify: KB entry is a D
+ RAFT: not reviewed or approved by a named SME | ORSA filing date is lead-
+ state specific\; confirm date with the lead state. | No fixed date in KB 
+ - confirm the due date | KB entry has never been verified (last_verified 
+ is empty)\nReason: Cannot be determined: entity_type = mutual\; domicilia
+ ry_state = OH\; group-level direct premium $892\,000\,000 < $1\,000\,000\
+ ,000\, but the threshold counts assumed premium\, which is not in the pro
+ file (fields: assumed_premium\, domiciliary_state\, entity_type\, group_p
+ remium\, premium_basis_year).\nPrep class: Track only\n\nThis output is a
+  planning aid based on the profile provided and a curated knowledge base 
+ drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named revi
+ ewer (KB-6)). It does not constitute legal advice and is not a filing. Co
+ nfirm applicability\, due dates\, formats\, and submission channels with 
+ counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:e083ed145afb19606220-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Form B amendment for material changes [Applies] - event
+DESCRIPTION:Timing: Within 15 days after the end of the month in which the
+  change occurs (model default\; verify)\nStatus: Applies\nOwner: Corporat
+ e Secretary / Legal (Corporate Secretary / Legal)\nRecipient: Domiciliary
+  commissioner\nChannel: State-specified\nCitation: NAIC Insurance Holding
+  Company System Model Act (#440)\, s. 4(C) [verify]\nConfidence: Verify\n
+ Verify: KB entry is a DRAFT: not reviewed or approved by a named SME | KB
+  marks this entry as unconfirmed - verify | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual\; dom
+ iciliary_state = OH\; group_member = True (fields: domiciliary_state\, en
+ tity_type\, group_affiliation).\nPrep class: Track only\n\nThis output is
+  a planning aid based on the profile provided and a curated knowledge bas
+ e drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named re
+ viewer (KB-6)). It does not constitute legal advice and is not a filing. 
+ Confirm applicability\, due dates\, formats\, and submission channels wit
+ h counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:65fe3e9a9c4690495f87-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Form A prior approval of acquisition of control [Applies] - event
+DESCRIPTION:Timing: Prior approval required before closing\nStatus: Applie
+ s\nOwner: Corporate Secretary / Legal (Corporate Secretary / Legal)\nReci
+ pient: Domiciliary commissioner\nChannel: State-specified\nCitation: NAIC
+  Insurance Holding Company System Model Act (#440)\, s. 3\; Form A\nConfi
+ dence: Medium\nVerify: KB entry is a DRAFT: not reviewed or approved by a
+  named SME | KB entry has never been verified (last_verified is empty)\nR
+ eason: Applies: entity_type = mutual\; domiciliary_state = OH\; group_mem
+ ber = True (fields: domiciliary_state\, entity_type\, group_affiliation).
+ \nPrep class: Track only\n\nThis output is a planning aid based on the pr
+ ofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-
+ draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not con
+ stitute legal advice and is not a filing. Confirm applicability\, due dat
+ es\, formats\, and submission channels with counsel and the relevant regu
+ lator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:0f0bac413e55164f9151-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Form B Insurance Holding Company System Annual Registration Statem
+ ent [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Corporate Secretary / Legal (Corporate
+  Secretary / Legal)\nRecipient: Domiciliary commissioner (and NAIC IRIS/O
+ FS where required)\nChannel: State-specified / NAIC filing system\nCitati
+ on: NAIC Insurance Holding Company System Model Act (#440)\, s. 4\; Model
+  Regulation (#450)\nConfidence: Verify\nVerify: KB entry is a DRAFT: not 
+ reviewed or approved by a named SME | Model: 120 days after FYE\; some st
+ ates differ (legacy sources disagreed). Confirm with the domiciliary regu
+ lator. | KB entry has never been verified (last_verified is empty)\nReaso
+ n: Applies: entity_type = mutual\; domiciliary_state = OH\; group_member 
+ = True (fields: domiciliary_state\, entity_type\, group_affiliation).\nPr
+ ep class: Track only\n\nThis output is a planning aid based on the profil
+ e provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draf
+ t\; DRAFT - not approved by a named reviewer (KB-6)). It does not constit
+ ute legal advice and is not a filing. Confirm applicability\, due dates\,
+  formats\, and submission channels with counsel and the relevant regulato
+ r.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form B Insurance Holding Company System Annual Registration St
+ atement due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form B Insurance Holding Company System Annual Registration St
+ atement due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form B Insurance Holding Company System Annual Registration St
+ atement due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:78fdd1ee430fb9a94d31-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Form D prior notice of affiliate transactions [Applies] - event
+DESCRIPTION:Timing: Notice at least 30 days before the transaction (unless
+  disapproved)\nStatus: Applies\nOwner: Corporate Secretary / Legal (Corpo
+ rate Secretary / Legal)\nRecipient: Domiciliary commissioner\nChannel: St
+ ate-specified\nCitation: NAIC Insurance Holding Company System Model Act 
+ (#440)\, s. 5\; Form D\nConfidence: Medium\nVerify: KB entry is a DRAFT: 
+ not reviewed or approved by a named SME | KB entry has never been verifie
+ d (last_verified is empty)\nReason: Applies: entity_type = mutual\; domic
+ iliary_state = OH\; group_member = True (fields: domiciliary_state\, enti
+ ty_type\, group_affiliation).\nPrep class: Track only\n\nThis output is a
+  planning aid based on the profile provided and a curated knowledge base 
+ drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named revi
+ ewer (KB-6)). It does not constitute legal advice and is not a filing. Co
+ nfirm applicability\, due dates\, formats\, and submission channels with 
+ counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:03d331b46451af52e0fa-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Form F Enterprise Risk Report - Alder Ridge Holdings\, Inc. [Appli
+ es] (verify)
+DESCRIPTION:Status: Applies\nOwner: Corporate Secretary / Legal (Corporate
+  Secretary / Legal)\nRecipient: Lead-state commissioner\nChannel: State-s
+ pecified\nCitation: NAIC Insurance Holding Company System Model Act (#440
+ )\, s. 4(L)\; Form F\nConfidence: Verify\nVerify: KB entry is a DRAFT: no
+ t reviewed or approved by a named SME | Filed by the ultimate controlling
+  person\; timing varies by lead state - verify. | KB entry has never been
+  verified (last_verified is empty)\nReason: Applies: entity_type = holdin
+ g_company\; domiciliary_state = OH\; group_member = True (fields: domicil
+ iary_state\, entity_type\, group_affiliation).\nPrep class: Track only\n\
+ nThis output is a planning aid based on the profile provided and a curate
+ d knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approve
+ d by a named reviewer (KB-6)). It does not constitute legal advice and is
+  not a filing. Confirm applicability\, due dates\, formats\, and submissi
+ on channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form F Enterprise Risk Report - Alder Ridge Holdings\, Inc. du
+ e in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form F Enterprise Risk Report - Alder Ridge Holdings\, Inc. du
+ e in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form F Enterprise Risk Report - Alder Ridge Holdings\, Inc. du
+ e in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:5d3981b9725cbcc5029e-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Workers' compensation First Report of Injury [Applies] - event
+DESCRIPTION:Timing: State-specific (commonly 7-14 days\; verify per state)
+ \nStatus: Applies\nOwner: Claims Operations (Claims Operations)\nRecipien
+ t: State workers' compensation agencies\nChannel: IAIABC EDI / state port
+ al\nCitation: State workers' compensation statutes and regulations (deadl
+ ines vary)\nConfidence: Verify\nVerify: KB entry is a DRAFT: not reviewed
+  or approved by a named SME | KB marks this entry as unconfirmed - verify
+  | KB entry has never been verified (last_verified is empty)\nReason: App
+ lies: entity_type = mutual\; licensed in 12 state(s)\; 10 in scope for th
+ is obligation\; lines_of_business includes workers_comp (fields: entity_t
+ ype\, licensed_states\, lines_of_business).\nPrep class: Track only\n\nTh
+ is output is a planning aid based on the profile provided and a curated k
+ nowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved b
+ y a named reviewer (KB-6)). It does not constitute legal advice and is no
+ t a filing. Confirm applicability\, due dates\, formats\, and submission 
+ channels with counsel and the relevant regulator.
+CATEGORIES:line-specific
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:a3768fbb3c3a1d1627b4-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Rate and form filings (SERFF) [Applies] - ongoing
+DESCRIPTION:Timing: Before use / on change\nStatus: Applies\nOwner: Produc
+ t / Filings (Product / Filings)\nRecipient: State insurance departments\n
+ Channel: SERFF\nCitation: State rate and form filing statutes by line (pr
+ ior-approval / file-and-use varies by state and line)\nConfidence: Verify
+ \nVerify: KB entry is a DRAFT: not reviewed or approved by a named SME | 
+ KB marks this entry as unconfirmed - verify | KB entry has never been ver
+ ified (last_verified is empty)\nReason: Applies: entity_type = mutual\; l
+ icensed in 12 state(s)\; 12 in scope for this obligation (fields: entity_
+ type\, licensed_states).\nPrep class: Track only\n\nThis output is a plan
+ ning aid based on the profile provided and a curated knowledge base draft
+ ed 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer 
+ (KB-6)). It does not constitute legal advice and is not a filing. Confirm
+  applicability\, due dates\, formats\, and submission channels with couns
+ el and the relevant regulator.
+CATEGORIES:line-specific
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:527e7d52a8fb963d755c-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:Workers' compensation unit statistical reports [Applies] - ongoing
+DESCRIPTION:Timing: Per policy: 18-\, 30-\, 42-month reports (verify)\nSta
+ tus: Applies\nOwner: Chief Actuary (Chief Actuary)\nRecipient: State rati
+ ng bureaus (NCCI or independent bureau)\nChannel: Bureau EDI\nCitation: N
+ CCI Statistical Plan\; independent bureau plans (e.g.\, state-specific) -
+  verify bureau by state\nConfidence: Verify\nVerify: KB entry is a DRAFT:
+  not reviewed or approved by a named SME | KB marks this entry as unconfi
+ rmed - verify | KB entry has never been verified (last_verified is empty)
+ \nReason: Applies: entity_type = mutual\; licensed in 12 state(s)\; 10 in
+  scope for this obligation\; lines_of_business includes workers_comp (fie
+ lds: entity_type\, licensed_states\, lines_of_business).\nPrep class: Tra
+ ck only\n\nThis output is a planning aid based on the profile provided an
+ d a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - n
+ ot approved by a named reviewer (KB-6)). It does not constitute legal adv
+ ice and is not a filing. Confirm applicability\, due dates\, formats\, an
+ d submission channels with counsel and the relevant regulator.
+CATEGORIES:line-specific
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:fed42f7c6b3097a1083a-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:State market conduct data call (ad hoc) [Insufficient information]
+  - event
+DESCRIPTION:Timing: As stated in the request (state-specific)\nStatus: Ins
+ ufficient information\nOwner: Compliance (Compliance)\nRecipient: Request
+ ing state insurance department\nChannel: Per data call instructions\nCita
+ tion: State market conduct statutes and examination authority (state spec
+ ific)\nConfidence: Verify\nVerify: KB entry is a DRAFT: not reviewed or a
+ pproved by a named SME | Applicability depends on an unresolved open item
+  (which state issued the data call). | KB entry has never been verified (
+ last_verified is empty)\nReason: Cannot be determined: entity_type = mutu
+ al\; licensed in 12 state(s)\; 0 in scope for this obligation\; open item
+  'market_conduct_data_call' is unresolved (fields: entity_type\, licensed
+ _states).\nPrep class: Track only\n\nThis output is a planning aid based 
+ on the profile provided and a curated knowledge base drafted 2026-11-20 (
+ KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It doe
+ s not constitute legal advice and is not a filing. Confirm applicability\
+ , due dates\, formats\, and submission channels with counsel and the rele
+ vant regulator.
+CATEGORIES:market conduct
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:b732587fd9d5d3213ded-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Market Conduct Annual Statement - Commercial Auto [Likely applies 
+ (review)] (verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Compliance (Compliance
+ )\nRecipient: State insurance departments participating in MCAS\nChannel:
+  NAIC MCAS electronic filing\nCitation: NAIC Market Conduct Annual Statem
+ ent blanks and state bulletins\; NAIC Market Regulation Handbook\nConfide
+ nce: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a n
+ amed SME | MCAS participation\, lines and thresholds are state-specific\;
+  confirm each state's bulletin. Date shown is a typical NAIC deadline. | 
+ KB entry has never been verified (last_verified is empty)\nReason: Likely
+  applies (review): entity_type = mutual\; licensed in 12 state(s)\; 12 in
+  scope for this obligation\; lines_of_business includes commercial_auto (
+ fields: entity_type\, licensed_states\, lines_of_business\, premium_by_st
+ ate_line).\nPrep class: Track only\n\nThis output is a planning aid based
+  on the profile provided and a curated knowledge base drafted 2026-11-20 
+ (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It do
+ es not constitute legal advice and is not a filing. Confirm applicability
+ \, due dates\, formats\, and submission channels with counsel and the rel
+ evant regulator.
+CATEGORIES:market conduct
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Commercial Auto due in 30 da
+ ys
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Commercial Auto due in 14 da
+ ys
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Commercial Auto due in 7 day
+ s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecd175c12641ec1d393a-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Market Conduct Annual Statement - Homeowners [Likely applies (revi
+ ew)] (verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Compliance (Compliance
+ )\nRecipient: State insurance departments participating in MCAS\nChannel:
+  NAIC MCAS electronic filing\nCitation: NAIC Market Conduct Annual Statem
+ ent blanks and state bulletins\; NAIC Market Regulation Handbook\nConfide
+ nce: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a n
+ amed SME | MCAS participation\, lines and thresholds are state-specific\;
+  confirm each state's bulletin. Date shown is a typical NAIC deadline. | 
+ KB entry has never been verified (last_verified is empty)\nReason: Likely
+  applies (review): entity_type = mutual\; licensed in 12 state(s)\; 12 in
+  scope for this obligation\; lines_of_business includes homeowners (field
+ s: entity_type\, licensed_states\, lines_of_business\, premium_by_state_l
+ ine).\nPrep class: Track only\n\nThis output is a planning aid based on t
+ he profile provided and a curated knowledge base drafted 2026-11-20 (KB 0
+ .2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does no
+ t constitute legal advice and is not a filing. Confirm applicability\, du
+ e dates\, formats\, and submission channels with counsel and the relevant
+  regulator.
+CATEGORIES:market conduct
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Homeowners due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Homeowners due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Homeowners due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a7b3dd531d74662aad-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Market Conduct Annual Statement - Workers' Compensation [Likely ap
+ plies (review)] (verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Compliance (Compliance
+ )\nRecipient: State insurance departments participating in MCAS\nChannel:
+  NAIC MCAS electronic filing\nCitation: NAIC Market Conduct Annual Statem
+ ent blanks and state bulletins\; NAIC Market Regulation Handbook\nConfide
+ nce: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a n
+ amed SME | MCAS participation\, lines and thresholds are state-specific\;
+  confirm each state's bulletin. Date shown is a typical NAIC deadline. | 
+ KB entry has never been verified (last_verified is empty)\nReason: Likely
+  applies (review): entity_type = mutual\; licensed in 12 state(s)\; 10 in
+  scope for this obligation\; lines_of_business includes workers_comp (fie
+ lds: entity_type\, licensed_states\, lines_of_business\, premium_by_state
+ _line).\nPrep class: Track only\n\nThis output is a planning aid based on
+  the profile provided and a curated knowledge base drafted 2026-11-20 (KB
+  0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does 
+ not constitute legal advice and is not a filing. Confirm applicability\, 
+ due dates\, formats\, and submission channels with counsel and the releva
+ nt regulator.
+CATEGORIES:market conduct
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Workers' Compensation due in
+  30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Workers' Compensation due in
+  14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Market Conduct Annual Statement - Workers' Compensation due in
+  7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd9b38acc9cf35dfa745-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:OFAC annual report of blocked property [Likely applies (review)] (
+ verify)
+DESCRIPTION:Status: Likely applies (review)\nOwner: Compliance (Compliance
+ )\nRecipient: OFAC (U.S. Treasury)\nChannel: OFAC Reporting System\nCitat
+ ion: 31 CFR 501.603(b)(2)\nConfidence: Verify\nVerify: KB entry is a DRAF
+ T: not reviewed or approved by a named SME | Applies only if blocked prop
+ erty is held as of June 30\; profile does not record this - confirm. | KB
+  entry has never been verified (last_verified is empty)\nReason: Likely a
+ pplies (review): entity_type = mutual (fields: entity_type). Review: Appl
+ ies only if blocked property is held as of June 30\; the profile does not
+  record this.\nPrep class: Track only\n\nThis output is a planning aid ba
+ sed on the profile provided and a curated knowledge base drafted 2026-11-
+ 20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It
+  does not constitute legal advice and is not a filing. Confirm applicabil
+ ity\, due dates\, formats\, and submission channels with counsel and the 
+ relevant regulator.
+CATEGORIES:federal
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFAC annual report of blocked property due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFAC annual report of blocked property due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OFAC annual report of blocked property due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:e9ab0887e1e64b0c25a6-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:OFAC blocked-property report [Applies] - event
+DESCRIPTION:Timing: Within 10 business days of blocking\nStatus: Applies\n
+ Owner: Compliance (Compliance)\nRecipient: OFAC (U.S. Treasury)\nChannel:
+  OFAC Reporting System\nCitation: 31 CFR 501.603\nConfidence: High\nVerif
+ y: KB entry is a DRAFT: not reviewed or approved by a named SME | KB entr
+ y has never been verified (last_verified is empty)\nReason: Applies: enti
+ ty_type = mutual (fields: entity_type).\nPrep class: Track only\n\nThis o
+ utput is a planning aid based on the profile provided and a curated knowl
+ edge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a 
+ named reviewer (KB-6)). It does not constitute legal advice and is not a 
+ filing. Confirm applicability\, due dates\, formats\, and submission chan
+ nels with counsel and the relevant regulator.
+CATEGORIES:federal
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:c8a187cc47e9098c521b-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:OFAC rejected-transaction report [Applies] - event
+DESCRIPTION:Timing: Within 10 business days of the rejection\nStatus: Appl
+ ies\nOwner: Compliance (Compliance)\nRecipient: OFAC (U.S. Treasury)\nCha
+ nnel: OFAC Reporting System\nCitation: 31 CFR 501.604\nConfidence: High\n
+ Verify: KB entry is a DRAFT: not reviewed or approved by a named SME | KB
+  entry has never been verified (last_verified is empty)\nReason: Applies:
+  entity_type = mutual (fields: entity_type).\nPrep class: Track only\n\nT
+ his output is a planning aid based on the profile provided and a curated 
+ knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved 
+ by a named reviewer (KB-6)). It does not constitute legal advice and is n
+ ot a filing. Confirm applicability\, due dates\, formats\, and submission
+  channels with counsel and the relevant regulator.
+CATEGORIES:federal
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VEVENT
+UID:3e492e48e055d207e0cf-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Actuarial Opinion Summary (AOS) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Chief Actuary (Chief Actuary)\nRecipie
+ nt: Domiciliary commissioner (confidential)\nChannel: State-specific / NA
+ IC filing channel (verify)\nCitation: NAIC Annual Statement Instructions 
+ - Actuarial Opinion Summary\nConfidence: Verify\nVerify: KB entry is a DR
+ AFT: not reviewed or approved by a named SME | Some states exempt small i
+ nsurers or set a different date - verify. | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual\; dom
+ iciliary_state = OH (fields: domiciliary_state\, entity_type).\nPrep clas
+ s: Track only\n\nThis output is a planning aid based on the profile provi
+ ded and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRA
+ FT - not approved by a named reviewer (KB-6)). It does not constitute leg
+ al advice and is not a filing. Confirm applicability\, due dates\, format
+ s\, and submission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Actuarial Opinion Summary (AOS) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Actuarial Opinion Summary (AOS) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Actuarial Opinion Summary (AOS) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d53fe3c06ef886a01dde-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Insurance Expense Exhibit (IEE) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Annual Statement Instructions
+  - Insurance Expense Exhibit\nConfidence: Medium\nVerify: KB entry is a D
+ RAFT: not reviewed or approved by a named SME | KB entry has never been v
+ erified (last_verified is empty)\nReason: Applies: entity_type = mutual\;
+  domiciliary_state = OH (fields: domiciliary_state\, entity_type).\nPrep 
+ class: Track only\n\nThis output is a planning aid based on the profile p
+ rovided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\;
+  DRAFT - not approved by a named reviewer (KB-6)). It does not constitute
+  legal advice and is not a filing. Confirm applicability\, due dates\, fo
+ rmats\, and submission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Expense Exhibit (IEE) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Expense Exhibit (IEE) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insurance Expense Exhibit (IEE) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a22e582c72dcffe1cd08-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Risk-Based Capital (RBC) Report [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Risk-Based Capital for Insure
+ rs Model Act (#312)\; P&C RBC Report Including Overview and Instructions\
+ nConfidence: High\nVerify: KB entry is a DRAFT: not reviewed or approved 
+ by a named SME | KB entry has never been verified (last_verified is empty
+ )\nReason: Applies: entity_type = mutual\; domiciliary_state = OH (fields
+ : domiciliary_state\, entity_type).\nPrep class: Track only\n\nThis outpu
+ t is a planning aid based on the profile provided and a curated knowledge
+  base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a name
+ d reviewer (KB-6)). It does not constitute legal advice and is not a fili
+ ng. Confirm applicability\, due dates\, formats\, and submission channels
+  with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a9445c0daea4344ebc5-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Risk-Based Capital (RBC) Report - Lakeshore Contractors Risk Reten
+ tion Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Controller (Controlle
+ r)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC electr
+ onic filing (annual statement filing system)\nCitation: NAIC Risk-Based C
+ apital for Insurers Model Act (#312)\; P&C RBC Report Including Overview 
+ and Instructions\nConfidence: High\nVerify: KB entry is a DRAFT: not revi
+ ewed or approved by a named SME | KB entry has never been verified (last_
+ verified is empty)\nReason: Cannot be determined: entity_type = rrg\; dom
+ iciliary_state = VT\; filer scope pending: separate-filer status unknown 
+ (TBD) - confirm with the RRG manager (FR-2) (fields: domiciliary_state\, 
+ entity_type).\nPrep class: Track only\n\nThis output is a planning aid ba
+ sed on the profile provided and a curated knowledge base drafted 2026-11-
+ 20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It
+  does not constitute legal advice and is not a filing. Confirm applicabil
+ ity\, due dates\, formats\, and submission channels with counsel and the 
+ relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report - Lakeshore Contractors Risk R
+ etention Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report - Lakeshore Contractors Risk R
+ etention Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Risk-Based Capital (RBC) Report - Lakeshore Contractors Risk R
+ etention Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f52ef6144d3e300d3f-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Statement of Actuarial Opinion [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Chief Actuary (Chief Actuary)\nRecipie
+ nt: Domiciliary state regulator and NAIC\nChannel: NAIC electronic filing
+  (annual statement filing system)\nCitation: NAIC Annual Statement Instru
+ ctions - Statement of Actuarial Opinion\nConfidence: High\nVerify: KB ent
+ ry is a DRAFT: not reviewed or approved by a named SME | KB entry has nev
+ er been verified (last_verified is empty)\nReason: Applies: entity_type =
+  mutual\; domiciliary_state = OH (fields: domiciliary_state\, entity_type
+ ).\nPrep class: Track only\n\nThis output is a planning aid based on the 
+ profile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.
+ 0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not c
+ onstitute legal advice and is not a filing. Confirm applicability\, due d
+ ates\, formats\, and submission channels with counsel and the relevant re
+ gulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb1587cbeddca1d27a34-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Statement of Actuarial Opinion - Lakeshore Contractors Risk Retent
+ ion Group\, Inc. [Insufficient information] (verify)
+DESCRIPTION:Status: Insufficient information\nOwner: Chief Actuary (Chief 
+ Actuary)\nRecipient: Domiciliary state regulator and NAIC\nChannel: NAIC 
+ electronic filing (annual statement filing system)\nCitation: NAIC Annual
+  Statement Instructions - Statement of Actuarial Opinion\nConfidence: Hig
+ h\nVerify: KB entry is a DRAFT: not reviewed or approved by a named SME |
+  KB entry has never been verified (last_verified is empty)\nReason: Canno
+ t be determined: entity_type = rrg\; domiciliary_state = VT\; filer scope
+  pending: separate-filer status unknown (TBD) - confirm with the RRG mana
+ ger (FR-2) (fields: domiciliary_state\, entity_type).\nPrep class: Track 
+ only\n\nThis output is a planning aid based on the profile provided and a
+  curated knowledge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not 
+ approved by a named reviewer (KB-6)). It does not constitute legal advice
+  and is not a filing. Confirm applicability\, due dates\, formats\, and s
+ ubmission channels with counsel and the relevant regulator.
+CATEGORIES:financial
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion - Lakeshore Contractors Risk Re
+ tention Group\, Inc. due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion - Lakeshore Contractors Risk Re
+ tention Group\, Inc. due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Statement of Actuarial Opinion - Lakeshore Contractors Risk Re
+ tention Group\, Inc. due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b281e77d26d06ec12da-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Supplemental Investment Risks Interrogatories [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Controller (Controller)\nRecipient: Do
+ miciliary state regulator and NAIC\nChannel: NAIC electronic filing (annu
+ al statement filing system)\nCitation: NAIC Annual Statement Instructions
+  - Supplemental Investment Risks Interrogatories\nConfidence: Medium\nVer
+ ify: KB entry is a DRAFT: not reviewed or approved by a named SME | KB en
+ try has never been verified (last_verified is empty)\nReason: Applies: en
+ tity_type = mutual\; domiciliary_state = OH (fields: domiciliary_state\, 
+ entity_type).\nPrep class: Track only\n\nThis output is a planning aid ba
+ sed on the profile provided and a curated knowledge base drafted 2026-11-
+ 20 (KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It
+  does not constitute legal advice and is not a filing. Confirm applicabil
+ ity\, due dates\, formats\, and submission channels with counsel and the 
+ relevant regulator.
+CATEGORIES:financial
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supplemental Investment Risks Interrogatories due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supplemental Investment Risks Interrogatories due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supplemental Investment Risks Interrogatories due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38684c7430e9811e826f-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Federal income tax return - Form 1120-PC [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS\nChannel: IR
+ S e-file (MeF)\nCitation: IRC ss. 831\, 6072(a)\; Form 1120-PC instructio
+ ns\nConfidence: Verify\nVerify: KB entry is a DRAFT: not reviewed or appr
+ oved by a named SME | Calendar-year taxpayer\; extension (Form 7004) shif
+ ts the filing date\, not the payment date. | KB entry has never been veri
+ fied (last_verified is empty)\nReason: Applies: entity_type = mutual (mat
+ ches ['stock'\, 'mutual'\, 'reciprocal'\, 'other']) (fields: entity_type)
+ .\nPrep class: Track only\n\nThis output is a planning aid based on the p
+ rofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0
+ -draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not co
+ nstitute legal advice and is not a filing. Confirm applicability\, due da
+ tes\, formats\, and submission channels with counsel and the relevant reg
+ ulator.
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal income tax return - Form 1120-PC due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal income tax return - Form 1120-PC due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal income tax return - Form 1120-PC due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d742134fca1a7e8fcd-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Federal estimated tax installments (Form 1120-W) [Applies] (verify
+ )
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS\nChannel: EF
+ TPS\nCitation: IRC s. 6655\nConfidence: High\nVerify: KB entry is a DRAFT
+ : not reviewed or approved by a named SME | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual (matc
+ hes ['stock'\, 'mutual'\, 'reciprocal'\, 'other']) (fields: entity_type).
+ \nPrep class: Track only\n\nThis output is a planning aid based on the pr
+ ofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-
+ draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not con
+ stitute legal advice and is not a filing. Confirm applicability\, due dat
+ es\, formats\, and submission channels with counsel and the relevant regu
+ lator.
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 30 day
+ s
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 14 day
+ s
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d742134fca1a7e8fcd-1@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Federal estimated tax installments (Form 1120-W) [Applies] (verify
+ )
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS\nChannel: EF
+ TPS\nCitation: IRC s. 6655\nConfidence: High\nVerify: KB entry is a DRAFT
+ : not reviewed or approved by a named SME | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual (matc
+ hes ['stock'\, 'mutual'\, 'reciprocal'\, 'other']) (fields: entity_type).
+ \nPrep class: Track only\n\nThis output is a planning aid based on the pr
+ ofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-
+ draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not con
+ stitute legal advice and is not a filing. Confirm applicability\, due dat
+ es\, formats\, and submission channels with counsel and the relevant regu
+ lator.
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 30 day
+ s
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 14 day
+ s
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d742134fca1a7e8fcd-2@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Federal estimated tax installments (Form 1120-W) [Applies] (verify
+ )
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS\nChannel: EF
+ TPS\nCitation: IRC s. 6655\nConfidence: High\nVerify: KB entry is a DRAFT
+ : not reviewed or approved by a named SME | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual (matc
+ hes ['stock'\, 'mutual'\, 'reciprocal'\, 'other']) (fields: entity_type).
+ \nPrep class: Track only\n\nThis output is a planning aid based on the pr
+ ofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-
+ draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not con
+ stitute legal advice and is not a filing. Confirm applicability\, due dat
+ es\, formats\, and submission channels with counsel and the relevant regu
+ lator.
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 30 day
+ s
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 14 day
+ s
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d742134fca1a7e8fcd-3@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Federal estimated tax installments (Form 1120-W) [Applies] (verify
+ )
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS\nChannel: EF
+ TPS\nCitation: IRC s. 6655\nConfidence: High\nVerify: KB entry is a DRAFT
+ : not reviewed or approved by a named SME | KB entry has never been verif
+ ied (last_verified is empty)\nReason: Applies: entity_type = mutual (matc
+ hes ['stock'\, 'mutual'\, 'reciprocal'\, 'other']) (fields: entity_type).
+ \nPrep class: Track only\n\nThis output is a planning aid based on the pr
+ ofile provided and a curated knowledge base drafted 2026-11-20 (KB 0.2.0-
+ draft\; DRAFT - not approved by a named reviewer (KB-6)). It does not con
+ stitute legal advice and is not a filing. Confirm applicability\, due dat
+ es\, formats\, and submission channels with counsel and the relevant regu
+ lator.
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 30 day
+ s
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 14 day
+ s
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal estimated tax installments (Form 1120-W) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:567d8fd45e228b2c872c-0@rof.example
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Information returns (Forms 1099 / W-2) [Applies] (verify)
+DESCRIPTION:Status: Applies\nOwner: Tax (Tax)\nRecipient: IRS and recipien
+ ts\nChannel: IRS FIRE/IRIS\nCitation: IRC ss. 6041\, 6051\, 6071\; 1099-N
+ EC / W-2 deadlines (other 1099 types differ)\nConfidence: Medium\nVerify:
+  KB entry is a DRAFT: not reviewed or approved by a named SME | KB entry 
+ has never been verified (last_verified is empty)\nReason: Applies: entity
+ _type = mutual (fields: entity_type).\nPrep class: Track only\n\nThis out
+ put is a planning aid based on the profile provided and a curated knowled
+ ge base drafted 2026-11-20 (KB 0.2.0-draft\; DRAFT - not approved by a na
+ med reviewer (KB-6)). It does not constitute legal advice and is not a fi
+ ling. Confirm applicability\, due dates\, formats\, and submission channe
+ ls with counsel and the relevant regulator.\n2027-01-31 is a Sunday - rol
+ led to the next business day per IRC s. 7503
+CATEGORIES:tax
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Information returns (Forms 1099 / W-2) due in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Information returns (Forms 1099 / W-2) due in 14 days
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Information returns (Forms 1099 / W-2) due in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VTODO
+UID:7c6c177d0bf3968fc693-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:State premium tax returns and prepayments [Applies] - recurring
+DESCRIPTION:Timing: Varies by state (commonly Mar 1 annual return with qua
+ rterly estimates) - verify per state\nStatus: Applies\nOwner: Tax (Tax)\n
+ Recipient: State departments of insurance / revenue\nChannel: State porta
+ ls\nCitation: State premium tax statutes (state-specific\; verify)\nConfi
+ dence: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by a
+  named SME | KB marks this entry as unconfirmed - verify | No fixed date 
+ in KB - confirm the due date | KB entry has never been verified (last_ver
+ ified is empty)\nReason: Applies: entity_type = mutual\; licensed in 12 s
+ tate(s)\; 12 in scope for this obligation (fields: entity_type\, licensed
+ _states).\nPrep class: Track only\n\nThis output is a planning aid based 
+ on the profile provided and a curated knowledge base drafted 2026-11-20 (
+ KB 0.2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It doe
+ s not constitute legal advice and is not a filing. Confirm applicability\
+ , due dates\, formats\, and submission channels with counsel and the rele
+ vant regulator.
+CATEGORIES:tax
+STATUS:NEEDS-ACTION
+END:VTODO
+BEGIN:VTODO
+UID:9eaa5e4800e76084273c-t@rof.example
+DTSTAMP:20261120T000000Z
+SUMMARY:RRG: state premium tax returns in registered states - Lakeshore Co
+ ntractors Risk Retention Group\, Inc. [Insufficient information] - recurr
+ ing
+DESCRIPTION:Timing: Varies by state (commonly Mar 1 annual with quarterly 
+ estimates) - verify per state\nStatus: Insufficient information\nOwner: R
+ RG Manager (RRG Manager)\nRecipient: State departments of insurance / rev
+ enue\nChannel: State portal (verify)\nCitation: State premium tax statute
+ s\; Liability Risk Retention Act\, 15 U.S.C. s. 3902(a)(1) [verify]\nConf
+ idence: Verify\nVerify: KB entry is a DRAFT: not reviewed or approved by 
+ a named SME | KB marks this entry as unconfirmed - verify | No fixed date
+  in KB - confirm the due date | KB entry has never been verified (last_ve
+ rified is empty)\nReason: Cannot be determined: entity_type = rrg\; regis
+ tered in IN\, KY\, MI\, OH\, PA\; filer scope pending: separate-filer sta
+ tus unknown (TBD) - confirm with the RRG manager (FR-2) (fields: entity_t
+ ype).\nPrep class: Track only\n\nThis output is a planning aid based on t
+ he profile provided and a curated knowledge base drafted 2026-11-20 (KB 0
+ .2.0-draft\; DRAFT - not approved by a named reviewer (KB-6)). It does no
+ t constitute legal advice and is not a filing. Confirm applicability\, du
+ e dates\, formats\, and submission channels with counsel and the relevant
+  regulator.
+CATEGORIES:tax
+STATUS:NEEDS-ACTION
+END:VTODO
+END:VCALENDAR

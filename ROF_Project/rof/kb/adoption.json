@@ -1,0 +1,483 @@
+{
+  "_doc": "State adoption of NAIC models. Unknown/absent/unverified = unknown (never assumed true or false).",
+  "datasets": {
+    "CLIMATE_SURVEY": {
+      "name": "NAIC Climate Risk Disclosure Survey participation",
+      "records": {}
+    },
+    "MCAS": {
+      "name": "NAIC Market Conduct Annual Statement participation",
+      "records": {}
+    },
+    "MODEL_305": {
+      "name": "NAIC Corporate Governance Annual Disclosure Model Act (#305)",
+      "records": {}
+    },
+    "MODEL_440_GCC": {
+      "name": "NAIC Holding Company Act (#440) GCC amendments",
+      "records": {}
+    },
+    "MODEL_505": {
+      "name": "NAIC Risk Management and ORSA Model Act (#505)",
+      "records": {
+        "AK": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "AL": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "AR": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "AZ": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "CA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "CO": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "CT": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "DE": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "FL": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "GA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "HI": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "IA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "ID": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "IL": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "IN": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "KS": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "KY": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "LA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MD": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "ME": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MI": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MN": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MO": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MS": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MT": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NC": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "ND": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NE": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NH": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NJ": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NM": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NV": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NY": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "OH": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "OK": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "OR": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "PA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "RI": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "SC": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "SD": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "TN": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "TX": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "UT": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "VA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "VT": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "WA": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "WI": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "WV": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "WY": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        }
+      }
+    },
+    "MODEL_668": {
+      "name": "NAIC Insurance Data Security Model Law (#668)",
+      "own_rule_citation": {
+        "NY": "23 NYCRR 500"
+      },
+      "records": {
+        "IN": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "KY": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "MI": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "NY": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "own_rule",
+          "verified": false
+        },
+        "OH": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        },
+        "TN": {
+          "claimed_by": "developer draft",
+          "effective_date": null,
+          "last_checked": null,
+          "source": null,
+          "status": "adopted",
+          "verified": false
+        }
+      }
+    }
+  },
+  "version": "0.1.0-draft"
+}
